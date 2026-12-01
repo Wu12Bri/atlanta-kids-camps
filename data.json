@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-11-26",
+  "verified_date": "2026-12-01",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -750,9 +750,9 @@
    "price_low": 415,
    "price_note": "Bus included; extended care $30/day. Page still shows a leftover 2026 'registration is now open' heading alongside 2027 sessions.",
    "dates": "Summer 2027: ten sessions June 1–Aug 6 (Session 1 June 1–4 and Session 6 July 6–9 are 4-day weeks)",
-   "registration": "JPC Outpost (ages 9–12) early registration is open now and closes Tuesday, December 1, 2026. Summer 2027 registration for all campers (including Classic) opens Thursday, January 21, 2027 at noon (provider announcement bar).",
+   "registration": "JPC Outpost early registration (ages 9–12) closed December 1, 2026. Summer 2027 registration, including JPC Outpost for ages 9 to 12, opens Thursday, January 21, 2027 at noon (provider announcement bar).",
    "source_url": "https://www.joshpowellcamp.com/summer-camp-atlanta",
-   "last_checked": "2026-11-26",
+   "last_checked": "2026-12-01",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -814,7 +814,7 @@
    "reg_dates": [
     {
      "date": "2026-12-01",
-     "label": "Outpost early registration closes"
+     "label": "Outpost early registration closed"
     },
     {
      "date": "2027-01-21",
@@ -1399,26 +1399,27 @@
    "slug": "camp-autrey-mill-nature-history-and-live-animals"
   },
   {
-   "name": "Wylde Center Thanksgiving Week Nature Day Camp",
+   "name": "Wylde Center Holiday Break Day Camp",
    "provider": "Wylde Center",
    "area": "Oakhurst Garden, 435 Oakview Rd, Decatur",
-   "category": "Garden & nature school-break camp (creek, pumpkin cooking, crafts)",
+   "category": "Garden & nature school-break camp",
    "ages": "4–10",
-   "price_week": "$125 for the day",
-   "price_low": 125,
-   "price_note": "Snacks provided. Wylde Center also runs summer garden camps (2027 not yet posted).",
-   "dates": "Mon Nov 23, 2026, 8:30 a.m.–5 p.m.",
-   "registration": "SOLD OUT",
+   "price_week": "Price not listed on the official camps page",
+   "price_low": null,
+   "price_note": "Snacks provided; send a labeled water bottle. Optional aftercare 3–5 p.m. is listed for the December 21 and January 4 sessions. Wylde Center also runs summer garden camps (2027 summer dates not yet posted).",
+   "dates": "Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5 p.m.); December 22, 2026, 8:30 a.m.–1 p.m.; December 30, 2026, 8:30 a.m.–1 p.m.; January 4, 2027, 8:30 a.m.–3 p.m. (optional aftercare 3–5 p.m.).",
+   "registration": "Registration opens December 5, 2026 (official camps page).",
    "source_url": "https://www.wyldecenter.org/camps/",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-01",
    "free_low_cost": false,
-   "status_flag": "Nov 23, 2026 session has passed (it sold out)",
+   "status_flag": null,
    "county": "atlanta",
    "interests": [
     "garden",
     "nature",
     "break",
-    "unusual"
+    "unusual",
+    "day"
    ],
    "age_min": 4,
    "age_max": 10,
@@ -1430,9 +1431,14 @@
    "sessions": null,
    "summer": false,
    "overnight": false,
-   "reg_dates": null,
+   "reg_dates": [
+    {
+     "date": "2026-12-05",
+     "label": "Registration opens"
+    }
+   ],
    "type": "camp",
-   "slug": "wylde-center-thanksgiving-week-nature-day-camp"
+   "slug": "wylde-center-holiday-break-day-camp"
   },
   {
    "name": "Atlanta Botanical Garden Winter Break Garden Camps",
@@ -3960,11 +3966,11 @@
    "ages": "Young creators aged 6–18; camps are grouped as grades 1–4, 5–8, and 9–12.",
    "price_week": "2027 price not announced (see provider page for member discounts)",
    "price_low": null,
-   "price_note": "A dollar amount is not shown on the Design Camp 2027 page. The page says MODA offers installment options and sibling discounts, and that Family & Friends members and above receive discounts.",
+   "price_note": "A weekly dollar amount is not shown on the Design Camp 2027 page. Family & Friends members and above receive a $100 discount and priority registration from December 1, 2026 through January 4, 2027; qualifying members should email education@museumofdesign.org for the discount code. The page also mentions installment options and sibling discounts.",
    "dates": "Summer 2027, Monday–Friday 9:00am–4:00pm (drop-off 8:45–9:00am; pickup 4:00–4:30pm). Weeks listed include June 7–11, June 14–18, June 21–25, June 28–July 2, July 12–16, July 19–23, and July 26–30, 2027 (themes vary by grade band; high-school architecture weeks include June 28–July 2, 2027).",
    "registration": "Priority registration for MODA members at the Family & Friends level and above opens December 1, 2026. Registration for future members opens January 4, 2027.",
    "source_url": "https://www.museumofdesign.org/design-camp-27",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-01",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -5468,10 +5474,10 @@
    "price_week": "$60 for the week",
    "price_low": 60,
    "price_note": "Includes a t-shirt and daily snacks. Scholarships available by application. Half-day, so no early drop-off or late pick-up.",
-   "dates": "2027: June 7–11, 2027, 8am–12pm (arrival 7:45, pickup 12–12:15).",
+   "dates": "2027: June 7–11, 2027, 9am–1pm (arrival 8:45–9:00, pickup 1–1:15).",
    "registration": "Registration date not announced yet (the official page says to save the date to be the first to register).",
    "source_url": "https://mercyhill.com/campdiscover/",
-   "last_checked": "2026-11-26",
+   "last_checked": "2026-12-01",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -5483,8 +5489,8 @@
    ],
    "age_min": 3,
    "age_max": 11,
-   "hours_start": "08:00",
-   "hours_end": "12:00",
+   "hours_start": "09:00",
+   "hours_end": "13:00",
    "before_care": null,
    "after_care": null,
    "hours_year": 2027,

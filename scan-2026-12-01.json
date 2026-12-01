@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-01",
+  "live_commit_at_scan": "0bad454",
+  "listings": 146,
+  "compared_to": "/workspace/scan1130/",
+  "new_or_changed": [
+    {
+      "name": "Wylde Center Holiday Break Day Camp",
+      "change": "new_announcement",
+      "source_url": "https://www.wyldecenter.org/camps/",
+      "details": "Official camps page replaced the sold-out Nov 23 Thanksgiving session with Holiday Break Day Camp at Oakhurst Garden, ages 4-10: Dec 21 (8:30am-3pm, optional aftercare 3-5pm), Dec 22 (8:30am-1pm), Dec 30 (8:30am-1pm), Jan 4 (8:30am-3pm, optional aftercare 3-5pm). Registration opens December 5, 2026. No price listed on the page.",
+      "alert_queued": false,
+      "matched_subscribers": 0,
+      "alert_note": "No segment contact matched (exact watched_camp, or topic + season + area). The one non-E2E contact is Cobb + Summer only."
+    },
+    {
+      "name": "Josh Powell Camp Summer Day Camp",
+      "change": "registration_bar_updated",
+      "source_url": "https://www.joshpowellcamp.com/summer-camp-atlanta",
+      "details": "Announcement bar no longer says Outpost early registration is open / closes December 1. It now says Summer 2027 registration, including JPC Outpost for ages 9 to 12, opens January 21 at noon.",
+      "alert_queued": false
+    },
+    {
+      "name": "Mercy Hill Camp Discover (Marietta)",
+      "change": "hours_corrected",
+      "source_url": "https://mercyhill.com/campdiscover/",
+      "details": "Official hours changed from 8am-12pm (arrival 7:45, pickup 12-12:15) to 9am-1pm (arrival 8:45-9:00, pickup 1-1:15). Dates June 7-11, 2027 and $60 unchanged. Registration date still not announced.",
+      "alert_queued": false
+    },
+    {
+      "name": "MODA Design Camp 2027",
+      "change": "price_note",
+      "source_url": "https://www.museumofdesign.org/design-camp-27",
+      "details": "Page now states a $100 discount for Family & Friends members and above during priority registration December 1, 2026-January 4, 2027. Member/future-member open dates were already listed.",
+      "alert_queued": false
+    }
+  ],
+  "watch_unchanged_highlights": [
+    "Johnson Ferry youth sports page still lists Upward Baseball/Softball as Opens Dec 1! (no year printed; already recorded 2026-11-23). Special Needs Bowling and girls volleyball still say registration opens in December with no specific date. 2027 golf camp dates are not announced.",
+    "Camp Sparkles winter 2027 registration still listed as opening 12/4/26; spring/summer TBA.",
+    "YMCA metro Atlanta day camp: 2027 on-sale date still coming soon.",
+    "Cobb PARKS news/parks/school-break pages: no 2027 summer or spring-break kids-camp registration announcement (a Dec 14 winter class registration notice is for Senior Services).",
+    "Woodward, Galloway: no 2027 summer brochure/dates posted. Art Barn summer 2027 still TBD. Walker still says registration opens early 2027. SailATL still registration will open soon. Atlanta Juniors still 2027 dates coming soon. Mt Bethel page unchanged (prior-season dates, not labeled 2027).",
+    "Camp Smyrna winter/spring 2027 break camps already recorded; no summer 2027 announcement."
+  ],
+  "could_not_verify": [
+    {
+      "url": "https://zooatlanta.org/program/summer-camp/",
+      "reason": "HTTP 403 after Playwright; not bypassed"
+    },
+    {
+      "url": "https://zooatlanta.org/camps/",
+      "reason": "HTTP 403 after Playwright; not bypassed"
+    },
+    {
+      "url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+      "reason": "HTTP 202 / challenge page, thin Playwright text"
+    },
+    {
+      "url": "https://eksartbarn.com/ekab-summer-camp",
+      "reason": "connection closed on curl and Playwright"
+    },
+    {
+      "url": "https://eksartbarn.com/kids-art-classes",
+      "reason": "connection closed on curl and Playwright"
+    },
+    {
+      "url": "https://mariettapal.org/pal-summer-camp-2",
+      "reason": "connection closed on curl and Playwright"
+    },
+    {
+      "url": "http://sandyspringstennis.com/summer-camps",
+      "reason": "HTTP failure on curl and Playwright"
+    }
+  ],
+  "notes": [
+    "Atlanta History Center page is still titled Summer Camp 2027 and lists June 1-5 / 8-12 / 15-18 / 22-26 weeks, but the grade language refers to the 2025-2026 school year and the weekday pattern matches 2026 (June 1, 2026 was a Monday; June 1, 2027 is a Tuesday). Same content as the 11/26-11/30 captures aside from a removed Thanksgiving closure banner. Not recorded as 2027 dates."
+  ]
+}
