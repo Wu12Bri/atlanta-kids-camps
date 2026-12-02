@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-02",
+  "live_commit_at_scan": "22d962a",
+  "listings": 146,
+  "compared_to": "/workspace/scan1201/",
+  "new_or_changed": [
+    {
+      "name": "iD Tech Summer Camps (Emory & Georgia Tech)",
+      "change": "listing_corrected",
+      "source_url": "https://www.idtech.com/locations/georgia-summer-camps/georgia-tech",
+      "also": "https://www.idtech.com/",
+      "details": "Live listing still said Georgia Tech showed 'Registration opens soon' and that the schedule was not posted (last_checked 2026-11-13). Official iD Tech homepage and the Georgia Tech location page already list Georgia Tech as Open, June 7\u2013July 23, with Summer '27 registration open. Day and overnight camps ages 7\u201317 starting at $1,109; Teen Academies ages 13\u201318 starting at $4,899. This wording has been on the homepage in scanner captures since at least 2026-11-19 (missed on later November and Dec 1 scans because the official page itself did not change). Not a new announcement today. No alert queued.",
+      "alert_queued": false,
+      "alert_note": "Registration has been shown as open on the official pages since at least 2026-11-19; not queued as a just-opened alert."
+    }
+  ],
+  "watch_unchanged_highlights": [
+    "Johnson Ferry youth sports page is unchanged: Upward Baseball/Softball still say Opens Dec 1! (no year printed) as of Wed Dec 2; Special Needs Bowling, girls volleyball, and special needs basketball still say registration opens in December with no specific date. 2027 golf camp dates are not announced (2026 session still listed as full).",
+    "Camp Sparkles winter 2027 registration still listed as opening 12/4/26; spring/summer TBA.",
+    "YMCA metro Atlanta day camp: 2027 on-sale date still coming soon.",
+    "Cobb PARKS news/parks/school-break pages: no 2027 summer or spring-break kids-camp registration announcement.",
+    "Woodward and Galloway: no 2027 summer brochure/dates posted (Playwright 200). Art Barn summer 2027 still TBD. Walker still says registration opens early 2027. SailATL still registration will open soon. Atlanta Juniors still 2027 dates coming soon. Mt Bethel page unchanged. Mount Paran still says 2027 registration opens February 1 (weeks shown as previous year's offerings).",
+    "Camp Smyrna winter/spring 2027 break camps already recorded; no summer 2027 announcement.",
+    "Wylde holiday break camps unchanged (registration still opens December 5, 2026). MODA member/priority dates unchanged. Mercy Hill hours/dates unchanged. Josh Powell unchanged vs the Dec 1 listing.",
+    "Trinity still says 2027 registration opens January 21 and '2027 Summer Camp Details - Coming in December 2026' (details not posted yet).",
+    "Fernbank official camps page still describes winter break camp only (registration opened Nov 3); summer 2027 not announced."
+  ],
+  "could_not_verify": [
+    {
+      "url": "https://zooatlanta.org/program/summer-camp/",
+      "reason": "HTTP 403 after Playwright; not bypassed"
+    },
+    {
+      "url": "https://zooatlanta.org/camps/",
+      "reason": "HTTP 403 after Playwright; not bypassed"
+    },
+    {
+      "url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+      "reason": "HTTP 202 / challenge page, thin Playwright text"
+    },
+    {
+      "url": "https://dunwoodynature.org/education/summer-camp/",
+      "reason": "connection closed on curl and Playwright; existing Feb 1, 2027 registration listing left unchanged"
+    },
+    {
+      "url": "https://dunwoodypreservationtrust.org/camp-flashback-summer-2026/",
+      "reason": "connection closed on curl and Playwright"
+    },
+    {
+      "url": "https://eastcobbstables.com/summer-camp/",
+      "reason": "connection closed on curl and Playwright"
+    },
+    {
+      "url": "http://sandyspringstennis.com/summer-camps",
+      "reason": "HTTP failure on curl and Playwright"
+    },
+    {
+      "url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/",
+      "reason": "HTTP2 protocol error / 202 challenge; not bypassed"
+    },
+    {
+      "url": "https://www.mariettaga.gov/1195/Custer-Park-Sports-and-Fitness-Center",
+      "reason": "curl failed (000)"
+    }
+  ],
+  "notes": [
+    "Atlanta History Center page is unchanged vs the Dec 1 capture (still titled Summer Camp 2027 with June weeks whose weekday pattern matches 2026, not 2027). Not recorded as 2027 dates.",
+    "Marietta PAL page fetched successfully today; still lists 2026 summer camp only (June 1\u2013July 10, 2026).",
+    "EK's Art Barn summer camp page fetched successfully today; registration still shown as open, session dates still unlabeled by year (same as the existing listing).",
+    "iD Tech Georgia Tech correction is a stale-listing fix, not a new announcement today."
+  ]
+}
