@@ -43,12 +43,13 @@ def filters(home, page="home"):
     opts = '<option value="all">All interests</option>' + "".join(f'<option value="{k}">{e(INTERESTS[k] if k!="free" else "Free programs")}</option>' for k in ORDER)
     ages = '<option value="">Any age</option><option value="0">Under 1</option>' + "".join(f'<option value="{i}">{i}</option>' for i in range(1, 19))
     area = ('<label>Area<select id="area"><option value="all">All areas</option>' + "".join(f'<option value="{k}">{e(v)}</option>' for k, v in COUNTY.items() if k != "metro") + '</select></label>') if home else ""
-    typ = "" if page == "classes" else '<label>Type<select id="type"><option value="all">Camps &amp; classes</option><option value="camp">Camps</option><option value="class">Classes</option></select></label>\n'
+    # "All types" stays short enough that the closed select does not clip to "Camps & clas…".
+    typ = "" if page == "classes" else '<label>Type<select id="type"><option value="all">All types</option><option value="camp">Camps</option><option value="class">Classes</option></select></label>\n'
     chips = [("outdoor","Outdoor & adventure"),("tennis","Tennis"),("farm","Farm & animals"),("horse","Horses"),("nature","Nature"),("unusual","Unusual & offbeat"),("ninja","Ninja & parkour"),("theatre","Theater"),("art","Art"),("music","Rock band"),("swim","Swim"),("dance","Dance"),("stem","LEGO / STEM"),("free","Free")]
     return ('<form class="filters" id="filters" role="search" aria-label="Filter programs" onsubmit="return false"><label>Search<input id="q" type="search" placeholder="Tennis, farm, swim, Smyrna…"></label>\n'
             f'{typ}<label>Interest<select id="cat">{opts}</select></label>\n<label>Child’s age<select id="age">{ages}</select></label>\n{area}'
-            '<label>Sort<select id="sort"><option value="name">Name A–Z</option><option value="price">Lowest listed price</option></select></label>\n'
-            '<label class="chk"><input id="low" type="checkbox"> Free / low-cost / aid only</label><button type="button" id="reset" class="btn ghost">Reset</button></form>\n'
+            '<label>Sort<select id="sort"><option value="soon" selected>Sign-up date</option><option value="name">Name A–Z</option><option value="price">Lowest price</option></select></label>\n'
+            '<div class="filter-actions"><label class="chk"><input id="low" type="checkbox"> Free / low-cost / aid only</label><button type="button" id="reset" class="btn ghost sm">Reset</button></div></form>\n'
             '<div class="chips" role="group" aria-label="Popular interests">' + "".join(f'<button type="button" class="chip" data-cat="{k}">{e(l)}</button>' for k, l in chips) + '</div>\n')
 
 def itemlist(name, items):
@@ -78,7 +79,7 @@ LAB = dict(INTERESTS); LAB["free"] = "Free programs"
 def card(c, show_county=True):
     tg = [k for k in c.get("interests", []) if k not in ("free", "unusual")][:4]
     price = "Price: see site" if c["price_low"] is None else ("Free" if c["price_low"] == 0 else f"From ${c['price_low']}")
-    b = f'<span class="badge price">{e(price)}</span><span class="badge">{e(ages_label(c))}</span>'
+    b = f'<span class="badge price">{e(price)}</span><span class="badge age">{e(ages_label(c))}</span>'
     if c.get("type") == "class": b += '<span class="badge kind">Class</span>'
     if c["free_low_cost"]: b += '<span class="badge ok">Free/low-cost/aid</span>'
     if "unusual" in c.get("interests", []): b += '<span class="badge odd">Unusual</span>'
@@ -91,28 +92,99 @@ def card(c, show_county=True):
             f'<p class="src"><a href="{e(camp_url(c))}">Full details</a> · <a href="{e(c["source_url"])}" target="_blank" rel="noopener">Provider page ↗</a> <span class="small">checked {e(c["last_checked"])}</span></p></article>')
 def static_grid(items, show_county=True):
     # Server-rendered copy of every listing so crawlers/AI and no-JS readers get full facts; app.js re-renders it with filters.
-    return '<div id="grid" class="grid">' + "".join(card(c, show_county) for c in sorted(items, key=lambda c: c["name"])) + '</div>'
+    # Default order matches app.js sort=soon (upcoming sign-up, then published 2027 sessions, then name).
+    return '<div id="grid" class="grid">' + "".join(card(c, show_county) for c in sorted(items, key=directory_key)) + '</div>'
 GRID_RE = r'<div id="grid" class="grid">.*?</div>(?=<div id="aff-slot">)'
 
-# ---- "Next sign-up dates" strip (top of homepage): the next 5 announced reg_dates, one per camp.
+# ---- "Next sign-up dates" strip (top of homepage): the next 5 announced reg_dates.
+# Repetitive same-provider winter-class notices share one slot so camp sign-ups stay visible.
 import datetime
 TODAY = datetime.date.today().isoformat()
+
+def directory_key(c):
+    """Upcoming sign-up first, then camps with published 2027 sessions, then name."""
+    regs = [r["date"] for r in (c.get("reg_dates") or []) if r.get("date") and r["date"] >= TODAY]
+    if regs:
+        return (0, min(regs), c["name"])
+    sess = [s["start"] for s in (c.get("sessions") or []) if s.get("start")]
+    if sess:
+        return (1, min(sess), c["name"])
+    return (2, "", c["name"])
+
+def short_label(label):
+    s = re.sub(r"\s+", " ", label or "").strip()
+    if re.search(r"windows vary by class", s, re.I):
+        return "Registration begins"
+    s = re.sub(r"(?i)^2027 summer camp registration opens$", "Summer registration opens", s)
+    if len(s) > 40:
+        s = s[:37].rsplit(" ", 1)[0].rstrip(" ,;:—-") + "…"
+    return s or "Sign-up date"
+
+def provider_key(c):
+    p = c.get("provider") or c["name"]
+    if re.match(r"(?i)cobb (?:county )?parks\b", p):
+        return "Cobb County PARKS"
+    return p
+
+def repetitive_class(c, label):
+    l = (label or "").lower()
+    if "windows vary by class" in l:
+        return True
+    return c.get("type") == "class" and "registration begins" in l and "winter" in l
+
 def next_deadlines(n=5):
-    rows = sorted((r["date"], c["name"], r["label"], c) for c in C for r in (c.get("reg_dates") or []) if r["date"] >= TODAY)
-    out, seen = [], set()
-    for d, name, label, c in rows:
-        if name in seen: continue
-        seen.add(name); out.append((d, label, c))
-        if len(out) == n: break
+    rows = []
+    for c in C:
+        for r in c.get("reg_dates") or []:
+            if r.get("date") and r["date"] >= TODAY:
+                rows.append((r["date"], r.get("label") or "", c))
+    rows.sort(key=lambda t: (t[0], t[2]["name"]))
+    groups = {}
+    for d, label, c in rows:
+        if repetitive_class(c, label):
+            groups.setdefault((d, provider_key(c), short_label(label)), []).append(c)
+    out, seen, emitted = [], set(), set()
+    for d, label, c in rows:
+        if c["name"] in seen:
+            continue
+        if repetitive_class(c, label):
+            key = (d, provider_key(c), short_label(label))
+            if key in emitted:
+                continue
+            emitted.add(key)
+            camps = []
+            for camp in groups[key]:
+                if camp["name"] not in seen:
+                    seen.add(camp["name"])
+                    camps.append(camp)
+            if not camps:
+                continue
+            sl = short_label(label)
+            if len(camps) == 1:
+                out.append({"date": d, "label": sl, "title": camps[0]["name"], "href": camp_url(camps[0])})
+            else:
+                pk = provider_key(camps[0])
+                who = "Cobb PARKS" if pk == "Cobb County PARKS" else pk
+                out.append({"date": d, "label": sl, "title": f"{who} classes ({len(camps)} programs)", "href": "/classes/"})
+        else:
+            seen.add(c["name"])
+            out.append({"date": d, "label": short_label(label), "title": c["name"], "href": camp_url(c)})
+        if len(out) == n:
+            break
     return out
+
 def nd_strip():
     items = next_deadlines()
     if not items: return '<!--nextdl--><!--/nextdl-->'
-    li = "".join(
-        f'<li data-date="{d}"><time datetime="{d}">{datetime.date.fromisoformat(d).strftime("%a %b ")}{datetime.date.fromisoformat(d).day}</time>'
-        f'<a href="{e(camp_url(c))}">{e(c["name"])}</a><span>{e(label)}</span></li>' for d, label, c in items)
+    li = []
+    for it in items:
+        d = it["date"]
+        dt = datetime.date.fromisoformat(d)
+        li.append(
+            f'<li data-date="{d}"><time datetime="{d}">{dt.strftime("%a %b ")}{dt.day}</time>'
+            f'<a href="{e(it["href"])}">{e(it["title"])}</a><span>{e(it["label"])}</span></li>')
     return ('<!--nextdl--><section class="wrap nextdl" aria-labelledby="nd-h"><div class="nd-head"><h2 id="nd-h">Next sign-up dates</h2>'
-            '<a href="#deadlines">All deadlines</a></div><ol class="nd-list">' + li + '</ol>'
+            '<a href="#deadlines">All deadlines</a></div><ol class="nd-list">' + "".join(li) + '</ol>'
             '<p class="small">Dates as published by each camp. We don’t hold spots; register with the camp.</p></section><!--/nextdl-->')
 
 HOME_TITLE = "Summer Camps 2027 in Atlanta & Cobb County — Prices, Ages & Deadlines"
@@ -127,7 +199,8 @@ s = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1
 s = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + e(HOME_DESC) + m.group(2), s, count=1)
 s = s.replace('<h1>Find Atlanta kids’ camps by price, age &amp; deadline</h1>', '<h1>Atlanta &amp; Cobb summer camps 2027: compare price, age &amp; deadline</h1>')
 if "<!--nextdl-->" in s: s = re.sub(r"<!--nextdl-->.*?<!--/nextdl-->", lambda m: nd_strip(), s, flags=re.S)
-else: s = s.replace('<section class="wrap planner-promo"', nd_strip() + '<section class="wrap planner-promo"', 1)
+else: s = s.replace('<section id="camps"', nd_strip() + '<section id="camps"', 1)
+s = re.sub(r'<section class="wrap planner-promo"[\s\S]*?</section>', '', s, count=1)
 s = sub_once(r'<form class="filters" id="filters".*?</div>\n(?=<div id="act-alert")', filters(True), s)
 s = sub_once(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "ItemList".*?</script>', '<script type="application/ld+json">' + itemlist("Atlanta kids' camps, classes and free programs", home_items) + '</script>', s)
 s = sub_once(r'<ul class="deadlines">.*?</ul>', deadlines, s)
@@ -216,3 +289,34 @@ print("landing pages:"); _bl.build()
 # ---- per-camp pages (/camps/<slug>/) and town pages (+ sitemap, llms.txt)
 _bp = _load("build_pages")
 _bp.build()
+
+def apply_nav(s):
+    """Rewrite the main nav in place so hand-maintained pages pick up the shared menu."""
+    m = re.search(r'<nav aria-label="Main".*?</nav>', s, re.S)
+    if not m:
+        return s
+    block = m.group(0)
+    hm = re.search(r'href="([^"]*)#camps"', block)
+    if not hm:
+        return s
+    current = None
+    cm = re.search(r'href="([^"]+)"[^>]*aria-current="page"|aria-current="page"[^>]*href="([^"]+)"', block)
+    if cm:
+        href = cm.group(1) or cm.group(2)
+        for key, bit in (("account", "account/"), ("planner", "planner/"), ("classes", "classes/"),
+                         ("cobb", "cobb/"), ("featured", "featured/"), ("camps", "#camps")):
+            if bit in href:
+                current = key
+                break
+    return s[:m.start()] + _bl.nav_html(hm.group(1), current) + s[m.end():]
+
+for root, dirs, files in os.walk(R):
+    dirs[:] = [d for d in dirs if not d.startswith(".") and d not in ("tools", "shots")]
+    for f in files:
+        if not f.endswith(".html"):
+            continue
+        p = os.path.join(root, f)
+        s0 = open(p).read()
+        s1 = apply_nav(s0)
+        if s1 != s0:
+            open(p, "w").write(s1)
