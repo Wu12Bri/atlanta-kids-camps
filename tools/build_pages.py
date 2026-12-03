@@ -17,8 +17,6 @@ assert all(c.get("slug") for c in C), "run tools/sync_pages.py (it assigns slugs
 
 OG = (f'<meta property="og:image" content="{BASE}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
       '<meta property="og:image:alt" content="Atlanta Kids Camps: summer camps 2027 in Atlanta and Cobb"><meta name="twitter:card" content="summary_large_image">')
-NAV = ('<nav aria-label="Main"><a href="/#camps">Camps</a><a href="/classes/">Classes</a><a href="/planner/" class="nav-hot">Summer planner</a>'
-       '<a href="/account/">My calendar</a><a href="/#deadlines">Deadlines</a><a href="/#free">Free &amp; low-cost</a><a href="/cobb/">Cobb</a><a href="/featured/">For camps</a></nav>')
 BRAND = ('<a class="brand" href="/"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#f2a541"/>'
          '<path d="M5 19 L11 10 L15 15 L18 11 L23 19Z" fill="#1f5f5b"/></svg><span>Atlanta Kids Camps</span></a>')
 
@@ -30,7 +28,7 @@ def head(title, desc, url, ld, og_type="website"):
             '<script>window.MOGUL_STATS={endpoint:(window.SITE_CONFIG&&window.SITE_CONFIG.statsEndpoint)||"",site:(window.SITE_CONFIG&&window.SITE_CONFIG.statsSite)||"kids-camps"};</script>'
             '<script src="/stats.js" defer></script><script src="/app.js" defer></script>'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script></head>'
-            f'<body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap nav">{BRAND}\n{NAV}</div></header><main id="main">\n')
+            f'<body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap nav">{BRAND}\n{bl.nav_html("/")}</div></header><main id="main">\n')
 
 def foot(V, dialog):
     return ('</main><footer class="foot"><div class="wrap"><p><strong>Affiliate disclosure:</strong> some links may earn us a commission at no extra cost to you, and “Featured” listings are paid placements that are always labeled. Neither affects the facts we publish. <a href="/privacy/">Privacy &amp; disclosures</a></p>\n'
@@ -85,6 +83,19 @@ def camp_ld(c, url, crumbs):
         graph.append(ev)
     return {"@context": "https://schema.org", "@graph": graph}
 
+# A clock time already printed in the dates text (8:30 a.m., 3 p.m., 10:30–11:30 AM).
+TIME_MENTION = re.compile(r"\b\d{1,2}(?::\d{2})?\s*(?:a\.?\s*m\.?|p\.?\s*m\.?)\b", re.I)
+
+def hours_fact(c):
+    """Hours row for a camp page. Omit it when structured hours are blank but the
+    dates sentence already states times, so the page does not say “not announced”
+    directly under a schedule that includes hours."""
+    if c.get("hours_start") and c.get("hours_end"):
+        return ("Hours", e(bl.hours_line(c)))
+    if TIME_MENTION.search(c.get("dates") or ""):
+        return None
+    return ("Hours", e(bl.hours_line(c)))
+
 def desc_for(c):
     bits = [bl.ages_label(c), c["price_week"]]
     if c.get("sessions"): bits.append("2027 sessions " + ", ".join(fmt_range(s["start"], s["end"]).replace(", 2027", "") for s in c["sessions"][:3]) + ("…" if len(c["sessions"]) > 3 else ""))
@@ -103,14 +114,16 @@ def camp_page(c, dialog):
     cl = COUNTY.get(c["county"], "")
     rows = [("Provider", e(c["provider"])),
             ("Where", e(c["area"]) + (f' · <strong>{e(cl)}</strong>' if cl else "")),
-            ("Ages", e(bl.ages_label(c)) + ('' if c.get("age_min") is None else f' <span class="small">(ages {c["age_min"]}–{c["age_max"]} for filters)</span>')),
+            ("Ages", e(bl.ages_label(c))),
             ("Price", e(c["price_week"]) + (f'<br><span class="small">{e(c["price_note"])}</span>' if c.get("price_note") else "")),
             ("Dates", e(c["dates"]))]
     if c.get("sessions"):
         rows.append(("2027 sessions", '<ul class="sessions">' + "".join(f'<li>{e(fmt_range(s["start"], s["end"]))}</li>' for s in c["sessions"]) + "</ul>"))
     elif c.get("summer"):
         rows.append(("2027 sessions", f"Week-by-week 2027 dates {NA}"))
-    rows.append(("Hours", e(bl.hours_line(c))))
+    hr = hours_fact(c)
+    if hr:
+        rows.append(hr)
     reg = e(c["registration"])
     if c.get("reg_dates"):
         reg += '<ul class="sessions">' + "".join(

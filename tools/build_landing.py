@@ -19,6 +19,46 @@ CAT_KEY_ORDER = ["tennis", "horse", "farm", "survival", "outdoor", "nature", "ni
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 NA = "not announced yet"
 
+def nav_html(prefix="", current=None):
+    """Top nav shared by every page. prefix is '', '../', or '/'.
+
+    Four primary links (Camps, Classes, Summer Planner, Saved camps) plus a More
+    menu. Summer Planner is the week-by-week gap planner; Saved camps is the
+    optional account calendar. A <details> drawer keeps phones to one header row.
+    """
+    def link(path, text, key, cls="", title=""):
+        attrs = []
+        if cls:
+            attrs.append(f'class="{cls}"')
+        if title:
+            attrs.append(f'title="{e(title)}"')
+        if current and current == key:
+            attrs.append('aria-current="page"')
+        attr = (" " + " ".join(attrs)) if attrs else ""
+        return f'<a href="{prefix}{path}"{attr}>{text}</a>'
+    more = (
+        '<details class="nav-more"><summary>More</summary><div class="nav-pop">'
+        + link("#deadlines", "Deadlines", "deadlines")
+        + link("#free", "Free &amp; low-cost", "free")
+        + link("cobb/", "Cobb", "cobb")
+        + link("featured/", "For camps", "featured")
+        + "</div></details>"
+    )
+    return (
+        '<nav aria-label="Main" class="site-nav">'
+        '<input type="checkbox" id="nav-open" class="nav-check" aria-label="Open menu">'
+        '<label for="nav-open" class="nav-burger"><span class="nav-burger-bars" aria-hidden="true"></span>'
+        '<span class="sr">Menu</span></label><div class="nav-links">'
+        + link("#camps", "Camps", "camps")
+        + link("classes/", "Classes", "classes")
+        + link("planner/", "Summer Planner", "planner", cls="nav-hot",
+               title="Plan which summer weeks you still need covered")
+        + link("account/", "Saved camps", "account", cls="nav-saved",
+               title="Camps you saved and your sign-up calendar")
+        + more
+        + "</div></nav>"
+    )
+
 def slugify(name):
     s = name.lower().replace("&", " and ").replace("’", "").replace("'", "")
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
@@ -82,7 +122,7 @@ def season_line(c):
 def card(c, extra=None):
     tg = [k for k in tags(c) if k not in ("free", "unusual")][:4]
     price = "Price: see site" if c["price_low"] is None else ("Free" if c["price_low"] == 0 else f"From ${c['price_low']}")
-    b = f'<span class="badge price">{e(price)}</span><span class="badge">{e(ages_label(c))}</span>'
+    b = f'<span class="badge price">{e(price)}</span><span class="badge age">{e(ages_label(c))}</span>'
     if c.get("type") == "class": b += '<span class="badge kind">Class</span>'
     if c["free_low_cost"]: b += '<span class="badge ok">Free/low-cost/aid</span>'
     if "unusual" in tags(c): b += '<span class="badge odd">Unusual</span>'
@@ -233,7 +273,7 @@ def page_html(p, items, items2, dialog):
 <title>{e(p["title"])}</title><meta name="description" content="{e(p["desc"])}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(p["title"])}"><meta property="og:description" content="{e(p["desc"])}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Atlanta Kids Camps: summer camps 2027 in Atlanta and Cobb"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../og.svg"><link rel="stylesheet" href="../styles.css"><script src="../config.js"></script><script>window.MOGUL_STATS={{endpoint:(window.SITE_CONFIG&&window.SITE_CONFIG.statsEndpoint)||"",site:(window.SITE_CONFIG&&window.SITE_CONFIG.statsSite)||"kids-camps"}};</script><script src="../stats.js" defer></script><script src="../app.js" defer></script><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap nav"><a class="brand" href="../"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#f2a541"/><path d="M5 19 L11 10 L15 15 L18 11 L23 19Z" fill="#1f5f5b"/></svg><span>Atlanta Kids Camps</span></a>
-<nav aria-label="Main"><a href="../#camps">Camps</a><a href="../classes/">Classes</a><a href="../planner/" class="nav-hot">Summer planner</a><a href="../account/">My calendar</a><a href="../#deadlines">Deadlines</a><a href="../#free">Free &amp; low-cost</a><a href="../cobb/">Cobb</a><a href="../featured/">For camps</a></nav></div></header><main id="main">
+{nav_html("../")}</div></header><main id="main">
 <nav class="wrap crumbs" aria-label="Breadcrumb"><a href="../">Home</a> › <span aria-current="page">{e(p["h1"])}</span></nav>
 <section class="hero slim"><div class="wrap"><p class="eyebrow">Popular search</p><h1>{e(p["h1"])}</h1><p class="lede">{e(p["intro"])}{intro_link}</p>
 <p class="lp-actions"><a class="btn ghost" href="../{p["directory"]}">See these in the full directory</a> <a class="btn ghost" href="../planner/">Plan summer weeks in the Planner</a></p></div></section>
