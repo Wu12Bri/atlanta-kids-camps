@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-03",
+ "live_commit_at_scan": "63634532e86e40dd66002af9f86b3f8a491a1475",
+ "listings": 146,
+ "compared_to": "/workspace/scan1202/",
+ "new_or_changed": [
+  {
+   "name": "Johnson Ferry Shine Bowling (Youth)",
+   "change": "registration_open",
+   "source_url": "https://www.johnsonferry.org/youthsports/",
+   "details": "Official youth sports page now lists Special Needs Bowling (the Shine Bowling listing) registration as CLICK HERE (open), season January–February, games at Stars & Strikes in Woodstock, GA, participants Kindergarten–adult, $65. Previously: registration opens in December; Lucky Strike in Marietta; 1st grade–adult. Years are not stated on the page.",
+   "alert_queued": false,
+   "alert_note": "No matching subscribers (the one parent-alert contact is summer-only; E2E Test excluded)."
+  },
+  {
+   "name": "Johnson Ferry Spring Youth Sports Leagues (Baseball, Softball, Volleyball, Special Needs Basketball)",
+   "change": "registration_open_and_changed",
+   "source_url": "https://www.johnsonferry.org/youthsports/",
+   "details": "Upward Baseball and Upward Softball now say Registration | NOW OPEN! (previously Opens Dec 1!). Upward Volleyball (title no longer Girl's Volleyball) is CLICK HERE; fee is now $130 early bird / $145 after January 10 (was $125 / $140 after January 15); practices 75 minutes (was 90). Special Needs Basketball registration now opens in January (previously December); not open yet; no specific date. Years are not stated on the page. 2027 golf camp dates are still not announced (2026 session still listed as FULL).",
+   "alert_queued": false,
+   "alert_note": "No matching subscribers (the one parent-alert contact is summer-only; E2E Test excluded)."
+  },
+  {
+   "name": "Cobb PARKS winter break camps and winter classes",
+   "change": "dates_announced",
+   "source_url": "https://www.cobbcounty.gov/news/find-your-winter-fun",
+   "also": "https://assets.cobbcounty.gov/files/2026-12/Winter%202026_2027%20ActivityGuide.pdf",
+   "details": "Cobb PARKS Winter 2026/2027 Activity Guide is now live (news article dated Tue Dec 1, 2026; PDF created Wed Dec 2, 2026 after yesterday morning's scan; parks homepage spotlight appeared in today's capture). Announced winter break camps: Basketball Training Camp at Milford, ages 7–12, Dec. 21–23, 2026 (58590); Holiday Break Camp at Boots Ward, ages 6–12, Dec. 21–31, 2026 (57912); Kidokinetics Sportsplay Camp at Fullers, ages 6–12, Feb. 15–19, 2027 (58847); Songwriting Camp at Mable House, ages 6–14, Feb. 15–19, 2027 (58111, 58112); Moana Jr. Winter Break Theatre Camp at Sewell Mill, ages 9–12, Feb. 6–20, 2027 (56436); POP STARS LIVE! Youth Theater Camp at Mable House, ages 5–12, Feb. 15–19, 2027 (58236). Camp cards do not print a registration-open date; register via Rec1 activity codes. Many winter arts and recreation-center classes list registration starting Dec. 7, 2026 (windows vary by class). 2027 summer camp registration is still not announced. A Dec. 14 senior-services registration item was not recorded as a kids program.",
+   "alert_queued": false,
+   "alert_note": "No matching subscribers (the one parent-alert contact is summer-only; E2E Test excluded)."
+  }
+ ],
+ "watch_unchanged_highlights": [
+  "Johnson Ferry 2027 golf camp dates are not announced (2026 Introductory Golf Camp June 15–18 still listed as FULL). Other 2027 JF summer camps also still unannounced.",
+  "Camp Sparkles winter 2027 registration still listed as opening 12/4/26; spring/summer TBA.",
+  "YMCA metro Atlanta day camp: 2027 on-sale date still coming soon.",
+  "Wylde holiday break camps unchanged (registration still opens December 5, 2026).",
+  "Woodward and Galloway: no 2027 summer brochure/dates posted (Playwright 200; Galloway still says Register for Summer Camps 2026). Art Barn summer 2027 still TBD. Walker still says registration opens early 2027. SailATL still registration will open soon. Atlanta Juniors still 2027 dates coming soon. Mt Bethel page added school Open House dates only; 2027 camp dates still not announced. Mount Paran still says 2027 registration opens February 1.",
+  "Trinity still says 2027 registration opens January 21 and '2027 Summer Camp Details - Coming in December 2026' (details not posted yet).",
+  "Fernbank official camps page still describes winter break camp only; summer 2027 not announced.",
+  "Josh Powell summer page unchanged (2027 registration still opens Jan 21 at noon). Spring break 2027 page still says registration is now open for April 5–9; this wording has been in scanner captures since at least 2026-11-19 and is not a new announcement today (no separate directory listing exists; left as-is, not treated as newly opened)."
+ ],
+ "could_not_verify": [
+  {
+   "url": "https://zooatlanta.org/program/summer-camp/",
+   "reason": "HTTP 403 after Playwright; not bypassed"
+  },
+  {
+   "url": "https://zooatlanta.org/camps/",
+   "reason": "HTTP 403 after Playwright; not bypassed"
+  },
+  {
+   "url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+   "reason": "curl 202; Playwright connection closed; not bypassed"
+  },
+  {
+   "url": "https://dunwoodynature.org/education/summer-camp/",
+   "reason": "connection closed on curl and Playwright; existing Feb 1, 2027 registration listing left unchanged"
+  },
+  {
+   "url": "https://dunwoodypreservationtrust.org/camp-flashback-summer-2026/",
+   "reason": "connection closed on curl and Playwright"
+  },
+  {
+   "url": "https://eastcobbstables.com/summer-camp/",
+   "reason": "HTTP 202 / Robot Challenge Screen after Playwright; not bypassed"
+  },
+  {
+   "url": "http://sandyspringstennis.com/summer-camps",
+   "reason": "HTTP failure on curl and Playwright"
+  },
+  {
+   "url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/",
+   "reason": "HTTP 202 / Robot Challenge Screen after Playwright; not bypassed"
+  },
+  {
+   "url": "https://eksartbarn.com/ekab-summer-camp",
+   "reason": "connection closed on curl and Playwright; theartbarn.com/camp still shows Summer Camp 2027 — TBD"
+  },
+  {
+   "url": "https://mariettapal.org/pal-summer-camp-2",
+   "reason": "connection closed on curl and Playwright today; listing left unchanged"
+  }
+ ],
+ "notes": [
+  "No alert templates or queue files were written: 0 matching subscribers after excluding the E2E Test contact.",
+  "Johnson Ferry Playwright capture did not include the program list (thin rendered shell); curl HTML text is the source of truth and was compared to the Dec 2 curl capture."
+ ]
+}

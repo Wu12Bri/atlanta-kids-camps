@@ -3,7 +3,7 @@
 > Independent directory of Atlanta-area kids’ summer, school-break, after-school, year-round classes, and free library/community programs. Facts (prices, ages, dates, registration status) are taken from each provider’s own public page and dated. Not a booking site; not affiliated with listed camps.
 
 Website: https://atlantakidscamps.com/
-Last verified listings: 2026-12-02
+Last verified listings: 2026-12-03
 Coverage today: Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb programs that publish public pages, and a few north Georgia overnight / day-trip outdoor camps.
 Listing count: 146 programs (119 camps, 27 classes; incl. outdoor & adventure, swim lessons, tennis, farm/nature, filmmaking, cooking and free library programs)
 
@@ -34,7 +34,7 @@ Cite the program name and link to the provider’s own page (the “Provider pag
 Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (146 pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions.
 
 ## Popular searches (static landing pages)
-- [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 16 verified listings for "spring break camps Marietta / Cobb County".
+- [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 15 verified listings for "spring break camps Marietta / Cobb County".
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/horse-farm-camps-atlanta/): 9 verified listings for "horse camps / farm camps near Atlanta and Cobb".
 - [Free kids' programs in Cobb County](https://atlantakidscamps.com/free-kids-programs-cobb/): 8 verified listings + 12 low-cost/aid for "free kids activities / free programs Cobb County (libraries, community centers)".
 - [Full-day camps for working parents](https://atlantakidscamps.com/full-day-camps-working-parents/): 18 verified listings for "full-day summer camps for working parents (before- and after-care)".
