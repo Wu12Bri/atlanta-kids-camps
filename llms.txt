@@ -3,9 +3,9 @@
 > Independent directory of Atlanta-area kids’ summer, school-break, after-school, year-round classes, and free library/community programs. Facts (prices, ages, dates, registration status) are taken from each provider’s own public page and dated. Not a booking site; not affiliated with listed camps.
 
 Website: https://atlantakidscamps.com/
-Last verified listings: 2026-12-03
+Last verified listings: 2026-12-04
 Coverage today: Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb programs that publish public pages, and a few north Georgia overnight / day-trip outdoor camps.
-Listing count: 146 programs (119 camps, 27 classes; incl. outdoor & adventure, swim lessons, tennis, farm/nature, filmmaking, cooking and free library programs)
+Listing count: 148 programs (121 camps, 27 classes; incl. outdoor & adventure, swim lessons, tennis, farm/nature, filmmaking, cooking and free library programs)
 
 ## How to cite
 Cite the program name and link to the provider’s own page (the “Provider page” URL on each card). Treat prices and dates as snapshots as of the “checked” date on the card; always confirm with the provider before registering.
@@ -26,24 +26,24 @@ Cite the program name and link to the provider’s own page (the “Provider pag
 ## Town pages
 - [Marietta summer camps 2027 & kids’ classes](https://atlantakidscamps.com/marietta-summer-camps/): 73 listings.
 - [East Cobb summer camps 2027 & kids’ classes](https://atlantakidscamps.com/east-cobb-summer-camps/): 48 listings.
-- [Smyrna & Vinings summer camps 2027 & kids’ classes](https://atlantakidscamps.com/smyrna-summer-camps/): 8 listings.
+- [Smyrna & Vinings summer camps 2027 & kids’ classes](https://atlantakidscamps.com/smyrna-summer-camps/): 9 listings.
 - [Kennesaw & Acworth summer camps 2027 & kids’ classes](https://atlantakidscamps.com/kennesaw-acworth-summer-camps/): 11 listings.
 - [Roswell summer camps 2027 & kids’ classes](https://atlantakidscamps.com/roswell-summer-camps/): 4 listings.
 
 ## Per-program pages
-Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (146 pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions.
+Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (148 pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions.
 
 ## Popular searches (static landing pages)
-- [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 15 verified listings for "spring break camps Marietta / Cobb County".
+- [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 16 verified listings for "spring break camps Marietta / Cobb County".
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/horse-farm-camps-atlanta/): 9 verified listings for "horse camps / farm camps near Atlanta and Cobb".
 - [Free kids' programs in Cobb County](https://atlantakidscamps.com/free-kids-programs-cobb/): 8 verified listings + 12 low-cost/aid for "free kids activities / free programs Cobb County (libraries, community centers)".
-- [Full-day camps for working parents](https://atlantakidscamps.com/full-day-camps-working-parents/): 18 verified listings for "full-day summer camps for working parents (before- and after-care)".
-- [Outdoor and survival camps near Atlanta](https://atlantakidscamps.com/outdoor-survival-camps-atlanta/): 18 verified listings for "outdoor / survival / wilderness camps near Atlanta".
+- [Full-day camps for working parents](https://atlantakidscamps.com/full-day-camps-working-parents/): 19 verified listings for "full-day summer camps for working parents (before- and after-care)".
+- [Outdoor and survival camps near Atlanta](https://atlantakidscamps.com/outdoor-survival-camps-atlanta/): 19 verified listings for "outdoor / survival / wilderness camps near Atlanta".
 - [Kids' tennis camps, lessons and clinics in Atlanta](https://atlantakidscamps.com/tennis-camps-atlanta/): 6 verified listings for "tennis camps for kids in Atlanta".
 - [Theater and acting camps for kids in Atlanta and Cobb](https://atlantakidscamps.com/theater-camps-atlanta/): 11 verified listings for "theater / musical theater / acting camps for kids in Atlanta, Marietta and East Cobb".
 - [Art camps for kids in Atlanta, Marietta and Smyrna](https://atlantakidscamps.com/art-camps-atlanta/): 17 verified listings for "art camps for kids in Atlanta, Marietta and Smyrna".
 - [Kids' art classes in Cobb County and Marietta](https://atlantakidscamps.com/kids-art-classes-cobb/): 5 verified listings for "kids art classes Cobb County / Marietta".
-- [Unique and offbeat camps near Atlanta](https://atlantakidscamps.com/unique-camps-atlanta/): 34 verified listings for "unique camps / hidden gem camps near Atlanta".
+- [Unique and offbeat camps near Atlanta](https://atlantakidscamps.com/unique-camps-atlanta/): 35 verified listings for "unique camps / hidden gem camps near Atlanta".
 
 ## Interest tags
 outdoor (Outdoor & adventure: bushcraft, wilderness, paddling, climbing, archery, fishing, mountain biking, scouting camps), ninja (Ninja & parkour: obstacle-course and parkour gyms), tennis, farm, horse, nature, garden, survival, trades, unusual (Unusual & offbeat, incl. filmmaking, cooking, circus and coding/game design), art, theatre (theater, musical theater, acting), music (rock band camps), dance, swim, sports, gym, stem, day, break, after, library, free. Area codes: cobb, north-fulton, atlanta, metro (metro-wide), day-trip (outside metro: north Georgia overnight camps and day-trip programs).

@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-04",
+ "zone": "America/New_York",
+ "live_baseline_commit": "92502a9481df4503e22864f3f3104407a33c73ac",
+ "listings_before": 146,
+ "listings_after": 148,
+ "new_or_changed": [
+  {
+   "name": "Center for Puppetry Arts Puppet Camp",
+   "change": "Registration is now open (was “Registration Information Coming Soon”). 2027 dates unchanged; spring break week April 5–9 added to sessions.",
+   "source_url": "https://puppet.org/workshops-classes/puppet-camp/",
+   "registration": "Puppet Camp 2027: Registration is Now Open"
+  },
+  {
+   "name": "Jitterbug Performing Arts Camps (Smyrna)",
+   "change": "Newly announced: spring 2027 camp registration opens Wednesday, December 16, 2026. Winter break registration remains open.",
+   "source_url": "https://www.jitterbugperformingarts.com/camps",
+   "registration": "Spring 2027 camp registration opens December 16, 2026"
+  },
+  {
+   "name": "Trees Atlanta Junior TreeKeeper Camps",
+   "change": "New directory listing. Official page now posts Summer 2027 session dates (June 1–July 30) and a Dec. 3, 2026 Schedule of Fees. Summer early-bird rates effective December 9, 2026–January 7, 2027. School-break full-week price is now $320 (was $295 on the prior page). Winter Break Camp registration opens January 11, 2027 via Doubleknot (official winter event page).",
+   "source_url": "https://www.treesatlanta.org/camp/",
+   "fees_pdf": "https://e1.nmcdn.io/assets/treesatl/wp-content/uploads/2026/12/JTK-Schedule-of-Fees-v.12.3.26.pdf",
+   "winter_event": "https://www.treesatlanta.org/get-involved/events/junior-treekeeper-winter-break-camp-2027-a2BUd000002zLRNMA2"
+  },
+  {
+   "name": "Camp Sparkles Smyrna",
+   "change": "New directory listing. Winter 2027 registration opens Friday, December 4, 2026; winter week Feb 15–19, 2027. Spring 2027 registration TBA; the page prints “WEEK OF: APRIL 5th -19” for spring. Summer 2027 TBA (2026 summer weeks not recorded as 2027 dates).",
+   "source_url": "https://sparklesatlanta.com/smyrna/s-camp-sparkles/"
+  },
+  {
+   "name": "Atlanta Botanical Garden Winter Break Garden Camps",
+   "change": "Dec 21 (Solstice in the Garden) and Dec 22 (Evergreen Wonders) are now sold out with a waitlist. Dec 23, 28, 29 and Jan 4 remain open. Deadline still Mon Dec 7, 2026.",
+   "source_url": "https://atlantabg.org/classes-education/garden-camps/"
+  },
+  {
+   "name": "Georgia Bushcraft Adventure Summer Camp",
+   "change": "Page label changed from Founders pre-sale to “Registration is Open.” Early $425 weekly rate still ends January 1, 2027, then $475. Not treated as a newly opened registration (already listed as open).",
+   "source_url": "https://www.georgiabushcraft.com/pages/summer-camp"
+  }
+ ],
+ "unchanged_priority": [
+  "Johnson Ferry 2027 golf and other summer camps still not announced; youth sports page identical to Dec 3.",
+  "YMCA Metro Atlanta day camp 2027 on-sale date still not posted (pages still describe 2026 summer day camp).",
+  "Fernbank official camps page still describes winter break camp only; summer 2027 not announced.",
+  "Woodward Academy still shows Summer 2026 offerings and a camp2026final.pdf flyer; 2027 not announced.",
+  "Galloway still “Register for Summer Camps 2026.”",
+  "Atlanta History Center, Mt Bethel, Mount Paran (2027 registration still February 1), Walker, Art Barn, AIS (2027 to be announced in January), SailATL (“Registration will open soon”), Camp Smyrna, Elachee, Spruill, Circus Camp, Dunwoody Nature Center (2027 registration still opens Feb 1, 2027; 2027 themes not posted), Camp Flashback (still 2026 page).",
+  "Library summer reading 2027 not announced for Cobb, Fulton, DeKalb, or Gwinnett."
+ ],
+ "could_not_verify": [
+  {
+   "url": "https://zooatlanta.org/program/summer-camp/",
+   "reason": "HTTP 403 after Playwright; not bypassed"
+  },
+  {
+   "url": "https://zooatlanta.org/camps/",
+   "reason": "HTTP 403 after Playwright; not bypassed"
+  },
+  {
+   "url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+   "reason": "HTTP 202 robot challenge after Playwright; not bypassed"
+  },
+  {
+   "url": "https://eastcobbstables.com/summer-camp/",
+   "reason": "Playwright net::ERR_HTTP2_PROTOCOL_ERROR; not bypassed"
+  },
+  {
+   "url": "http://sandyspringstennis.com/summer-camps",
+   "reason": "HTTP failure on curl and Playwright"
+  },
+  {
+   "url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/",
+   "reason": "HTTP 202 robot challenge after Playwright; not bypassed"
+  },
+  {
+   "url": "https://southernmuseum.org/event/model-train-summer-camp-8/",
+   "reason": "HTTP 202 robot challenge after Playwright; not bypassed"
+  },
+  {
+   "url": "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026",
+   "reason": "HTTP 202 after Playwright; not bypassed"
+  }
+ ],
+ "alerts": {
+  "queued": 0,
+  "matching_subscribers": 0,
+  "e2e_excluded_contact_id": "370401e5-f4bd-4229-8e58-3a3422fe637a",
+  "note": "The one real parent-alert subscriber is summer-only with preferred area Cobb and watched_camp Marietta PAL Summer Camp. No exact watched_camp match. Puppet and Trees Atlanta are Atlanta (not Cobb). Sparkles winter and Jitterbug spring do not match preferred_seasons=Summer. E2E Test excluded. No alert templates or queue files written. No email addresses in this file."
+ },
+ "notes": [
+  "Camp Sparkles Smyrna and Trees Atlanta were not in the live 146-listing directory; both are added from official pages checked today.",
+  "Trees Atlanta winter event page still showed older school-break prices; the listing uses the official Schedule of Fees dated Dec. 3, 2026 and notes the discrepancy.",
+  "Sparkles spring week is recorded as printed (“APRIL 5th -19”); the end date was not invented."
+ ]
+}

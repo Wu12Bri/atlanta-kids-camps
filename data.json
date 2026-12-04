@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-03",
+  "verified_date": "2026-12-04",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -1448,11 +1448,11 @@
    "ages": "6–8",
    "price_week": "$85 per day ($75 members)",
    "price_low": 75,
-   "price_note": "Max 12 campers per day with 2 teachers. Fall break camps (Oct 12–14, Nov 23–24) sold out.",
-   "dates": "Dec 21, 22, 23, 28, 29, 2026 and Jan 4, 2027 (9 a.m.–4 p.m.)",
-   "registration": "Open now; registration deadline Mon Dec 7, 2026",
+   "price_note": "Max 12 campers per day with 2 teachers. Fall break camps sold out. Winter: Dec 21 (Solstice in the Garden) and Dec 22 (Evergreen Wonders) sold out as of Dec 4, 2026; waitlist available.",
+   "dates": "Dec 21, 22, 23, 28, 29, 2026 and Jan 4, 2027 (9 a.m.–4 p.m.). As of Fri Dec 4, 2026, Dec 21 (Solstice in the Garden) and Dec 22 (Evergreen Wonders) are sold out with a waitlist; Dec 23, 28, 29 and Jan 4 remain open on the official page.",
+   "registration": "Open now for the sessions that are not sold out; registration deadline Mon Dec 7, 2026. Dec 21 and Dec 22 are sold out (join the waitlist on the official page).",
    "source_url": "https://atlantabg.org/classes-education/garden-camps/",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-04",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -1729,7 +1729,7 @@
   },
   {
    "status_flag": null,
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-04",
    "free_low_cost": false,
    "hours_start": "09:00",
    "hours_end": "16:00",
@@ -1765,7 +1765,7 @@
    "price_low": 425,
    "price_note": "Extended care 8–9 a.m. and 4–5 p.m., $75/week or $10/day. Firecraft, shelters, safe knife use, tracking, map & compass. 32 spots per week.",
    "dates": "2027: June 14–18, June 21–25, June 28–July 2, July 12–16 (off July 4 week); 9 a.m.–4 p.m.",
-   "registration": "Founders pre-sale open now (price rises Jan 1, 2027)",
+   "registration": "Registration is open (official page, checked Fri Dec 4, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027 can switch weeks for free, or cancel, under the terms on the official page.",
    "source_url": "https://www.georgiabushcraft.com/pages/summer-camp",
    "county": "day-trip",
    "interests": [
@@ -1777,7 +1777,12 @@
    ],
    "age_min": 6,
    "age_max": 12,
-   "reg_dates": null,
+   "reg_dates": [
+    {
+     "date": "2027-01-01",
+     "label": "Early $425 weekly rate ends"
+    }
+   ],
    "type": "camp",
    "slug": "georgia-bushcraft-adventure-summer-camp"
   },
@@ -2632,9 +2637,9 @@
    "price_low": null,
    "price_note": "Before care from 8am ($10/day); extended care to 5pm ($20/day). Small groups; most camps end with a child-led mini-performance.",
    "dates": "School-break camps: Nov 23–25, Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; summer 2027 camps not yet posted",
-   "registration": "Register on the Jitterbug camps page",
+   "registration": "Winter break camp registration is open now for Dec. 21–23, Dec. 28–31, 2026, and Mon Jan. 4, 2027. Spring 2027 camp registration opens Wednesday, December 16, 2026 (official camps page). Summer 2027 camps are not yet posted. Register on the Jitterbug camps page.",
    "source_url": "https://www.jitterbugperformingarts.com/camps",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-04",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -2655,7 +2660,12 @@
    "sessions": null,
    "summer": false,
    "overnight": false,
-   "reg_dates": null,
+   "reg_dates": [
+    {
+     "date": "2026-12-16",
+     "label": "Spring 2027 camp registration opens"
+    }
+   ],
    "type": "camp",
    "slug": "jitterbug-performing-arts-camps-smyrna"
   },
@@ -3915,10 +3925,10 @@
    "price_week": "2027 price not announced",
    "price_low": null,
    "price_note": "Price is not shown on the official Puppet Camp page.",
-   "dates": "2027 camp dates (official page, checked Nov 26): April 5–9 (grades 2–5 Spring Break STEAM, marked new); June 1–4 (grades K–1, 4-day Memorial Day week); June 7–11 (rising grades 2–3); June 14–18 (rising middle school 6–8 and rising 4–5); June 21–July 2 (high school intensive, now 2 weeks, and performance camp for middle school 6–8); July 9–11 (adult camp weekend, 18+, marked new); July 12–16 (rising middle school 6–8 and rising 4–5); July 19–23 (rising grades 2–3); July 26–30 (rising grades K–1 and rising grades 4–5).",
-   "registration": "The official page says “Puppet Camp 2027: Registration Information Coming Soon.”",
+   "dates": "2027 camp dates (official page, checked Dec 4, 2026): April 5–9 (grades 2–5 Spring Break STEAM, marked new); June 1–4 (grades K–1, 4-day Memorial Day week); June 7–11 (rising grades 2–3); June 14–18 (rising middle school 6–8 and rising 4–5); June 21–July 2 (high school intensive, now 2 weeks, and performance camp for middle school 6–8); July 9–11 (adult camp weekend, 18+, marked new); July 12–16 (rising middle school 6–8 and rising 4–5); July 19–23 (rising grades 2–3); July 26–30 (rising grades K–1 and rising grades 4–5).",
+   "registration": "The official page now says “Puppet Camp 2027: Registration is Now Open” (checked Fri Dec 4, 2026). Register on the official Puppet Camp page. Price is still not shown on that page.",
    "source_url": "https://puppet.org/workshops-classes/puppet-camp/",
-   "last_checked": "2026-11-26",
+   "last_checked": "2026-12-04",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -3937,6 +3947,10 @@
    "after_care": null,
    "hours_year": null,
    "sessions": [
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-09"
+    },
     {
      "start": "2027-06-01",
      "end": "2027-06-04"
@@ -5603,6 +5617,142 @@
    "reg_dates": null,
    "type": "camp",
    "slug": "strand-academy-summer-theatre-camps-marietta-square"
+  },
+  {
+   "name": "Trees Atlanta Junior TreeKeeper Camps",
+   "provider": "Trees Atlanta",
+   "area": "Kendeda TreeHouse, 825 Warner Street SW, Atlanta (Atlanta Beltline Arboretum)",
+   "category": "Nature day camp / school-break camp (urban forest, biking)",
+   "ages": "Rising 1st through rising 6th grade (school-break camps: current 1st–6th, one group). Rising 1st graders are a non-biking group in summer; all school-break campers must confidently ride a two-wheeled bicycle. A rising 7th-grade travel program is listed as more information coming soon.",
+   "price_week": "School-break full week $320 (Mon–Tue $140, Wed–Fri $210). Summer 5-day weeks $335–$385 standard / $302–$347 early bird, depending on grade group; 4-day weeks $268–$308 standard / $241–$277 early bird.",
+   "price_low": 241,
+   "price_note": "Official Schedule of Fees dated Dec. 3, 2026. Before care $50 (5-day) / $40 (4-day); after care $75 / $60. One camp shirt is included with summer registration. Limited need-based scholarships; a $25 registration fee is required to confirm a scholarship spot. The official winter event page still printed older school-break prices ($295 / $130 / $195); the dated fee schedule and main camp page list $320 / $140 / $210.",
+   "dates": "School-break camps (APS calendar): Winter Break Feb 15–19, 2027; Spring Break Apr 5–9, 2027. Summer 2027 weekly sessions June 1–July 30 (no camp the week of July 4): Session 1 June 1–4 (4-day, Monday off, Canopy Critters); Session 2 June 7–11 (Roots, Rocks, and Ridges); Session 3 June 14–17 (4-day, Friday off, Pollination Nation I); Session 4 June 21–25 (Aqua Adventure I); Session 5 June 28–July 2 (Forest Floor Friends); Session 6 July 12–16 (Urban Forest Investigators); Session 7 July 19–23 (Aqua Adventures II); Session 8 July 26–30 (4-day, Friday off, Pollination Nation II). Summer hours 9:00 a.m.–3:15 p.m.; before care 8:00–8:30 a.m.; after care 3:30–5:30 p.m.",
+   "registration": "Summer 2027 session dates and the official Schedule of Fees are now posted. Summer Camp Early Bird Rates are effective Wednesday, December 9, 2026 through Thursday, January 7, 2027 (official Schedule of Fees, version Dec. 3, 2026). Winter Break Camp 2027 registration opens Monday, January 11, 2027 via Doubleknot (official winter event page). Register and confirm current prices with Trees Atlanta.",
+   "source_url": "https://www.treesatlanta.org/camp/",
+   "last_checked": "2026-12-04",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "atlanta",
+   "interests": [
+    "nature",
+    "outdoor",
+    "day",
+    "break"
+   ],
+   "age_min": 6,
+   "age_max": 12,
+   "hours_start": "09:00",
+   "hours_end": "15:15",
+   "before_care": "08:00",
+   "after_care": "17:30",
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-02-15",
+     "end": "2027-02-19"
+    },
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-09"
+    },
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-04"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-17"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-23"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    }
+   ],
+   "summer": true,
+   "overnight": false,
+   "reg_dates": [
+    {
+     "date": "2026-12-09",
+     "label": "Summer early-bird rates begin"
+    },
+    {
+     "date": "2027-01-07",
+     "label": "Summer early-bird rates end"
+    },
+    {
+     "date": "2027-01-11",
+     "label": "Winter Break Camp registration opens"
+    }
+   ],
+   "type": "camp",
+   "slug": "trees-atlanta-junior-treekeeper-camps"
+  },
+  {
+   "name": "Camp Sparkles Smyrna",
+   "provider": "Sparkles Smyrna",
+   "area": "Smyrna (official Smyrna Camp Sparkles page)",
+   "category": "Skating and indoor-play school-break day camp",
+   "ages": "5–11",
+   "price_week": "$185 per week for fall, winter, and spring; $200 per week in summer (daily summer $60). Early drop-off and late pick-up $25 per week each.",
+   "price_low": 185,
+   "price_note": "Weekly rate includes breakfast, lunch, and two snacks. A $15 sibling discount is applied automatically. Payments are non-refundable but transferable within 90 days under the terms on the official page. All campers must be pre-registered, including dailies. Registration is due no later than the Wednesday before the camp week.",
+   "dates": "Winter Break February 2027, week of Feb 15–19. Spring Break April 2027 (the official page prints “WEEK OF: APRIL 5th -19”). Hours 9:00 a.m.–5:00 p.m. Monday–Friday; early drop-off as early as 7:30 a.m.; late pick-up until 6:00 p.m. Summer 2027 dates are listed as TBA; the weeks printed under “SUMMER BREAK May – July 2026” are not recorded as 2027 dates.",
+   "registration": "Winter 2027 registration opens Friday, December 4, 2026 (official Registration FAQ). Spring 2027 registration opens TBA; Summer 2027 registration is listed as TBA. Register on the official Smyrna Camp Sparkles page. A facility waiver is required.",
+   "source_url": "https://sparklesatlanta.com/smyrna/s-camp-sparkles/",
+   "last_checked": "2026-12-04",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "cobb",
+   "interests": [
+    "sports",
+    "day",
+    "break",
+    "unusual"
+   ],
+   "age_min": 5,
+   "age_max": 11,
+   "hours_start": "09:00",
+   "hours_end": "17:00",
+   "before_care": "07:30",
+   "after_care": "18:00",
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-02-15",
+     "end": "2027-02-19"
+    }
+   ],
+   "summer": false,
+   "overnight": false,
+   "reg_dates": [
+    {
+     "date": "2026-12-04",
+     "label": "Winter 2027 registration opens"
+    }
+   ],
+   "type": "camp",
+   "slug": "camp-sparkles-smyrna"
   }
  ]
 }
