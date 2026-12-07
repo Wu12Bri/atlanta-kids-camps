@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-04",
+  "verified_date": "2026-12-07",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -867,9 +867,9 @@
    "price_low": null,
    "price_note": "Themes include Summer in December, Winter Holidays, Safari Animals. Contact Camps@FernbankMuseum.org or 404.929.6311.",
    "dates": "2026 winter break (exact session days on Fernbank camps page)",
-   "registration": "Opened Tue Nov 3, 2026 at 12 p.m.",
+   "registration": "Opened Tue Nov 3, 2026 at 12 p.m. The official camps page now says “2027 Camps Coming soon! Look out for more information on Tuesday, December 15, 2026.” (checked Mon Dec 7, 2026).",
    "source_url": "https://www.fernbankmuseum.org/camps",
-   "last_checked": "2026-11-13",
+   "last_checked": "2026-12-07",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -891,7 +891,11 @@
    "reg_dates": [
     {
      "date": "2026-11-03",
-     "label": "Registration opened (12 p.m.)"
+     "label": "Winter break registration opened (12 p.m.)"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Provider says more information on 2027 camps"
     }
    ],
    "type": "camp",
@@ -4522,14 +4526,14 @@
    "provider": "EK's Art Barn",
    "area": "Dallas, GA (420 Ponderosa Trail, Paulding County), west of Cobb / near Powder Springs, on a family farm (per the studio home page)",
    "category": "Pottery and mixed-media classes (farm studio)",
-   "ages": "Classes are grouped as ages 5–6, 6–9, 7–9, 10–13, 10–14, and a Friday homeschool mixed-media class ages 5+.",
-   "price_week": "2027 class prices not announced (Fall 2026 examples: 6-week sessions $90 plus $25 supply fee)",
-   "price_low": null,
-   "price_note": "Fall 2026 class examples: 6-week sessions $90 plus $25 supply fee; 5-week sessions $75 plus $25 supply fee; a 9-week wheel course $205 with $35 supply fee. Specific fall class prices include F1 $115 / F2 $100 for several 1-hour classes, and F1 $240 for a 9-week ages 10–13 Wednesday wheel class.",
-   "dates": "2027 class term dates not announced. (Fall 2026 sessions were listed: Fall 1 starts the week of Aug 24, 2026; Fall 2 starts the week of Oct 12, 2026.)",
-   "registration": "Pre-registration is required for all classes (official classes page). 2027 term registration is not announced yet. Watch the official page.",
+   "ages": "Official Winter & Spring 2027 classes: Beginner Pottery ages 7–9 (Monday 6:00–7:00 p.m.) and ages 10–14 (Wednesday 5:30–6:30 p.m.); Intermediate Pottery ages 10–14 (Wednesday 7:00–8:30 p.m.); Mixed Media ages 7–9 (Monday 4:30–5:30 p.m.) and ages 10–14 (Monday 7:30–8:30 p.m.); Homeschool Mixed Media ages 8–11 (Friday 2:00–3:00 p.m.).",
+   "price_week": "$150 for most 8-week 1-hour classes; Intermediate Pottery $215 (8-week 1.5-hour class). Supplies included.",
+   "price_low": 150,
+   "price_note": "Official Winter & Spring 2027 prices (eight-week sessions, supplies included): $150 for Beginner Pottery and Mixed Media classes; $215 for Intermediate Pottery (Wednesday 7:00–8:30 p.m.).",
+   "dates": "Winter 2027 classes begin the week of January 11, 2027 and end the week of March 1, 2027, with makeup week March 8–12, 2027. Spring 2027 classes begin the week of March 22, 2027 and end the week of May 10, 2027, with makeup week May 17–21, 2027. Both sessions are eight weeks of instruction.",
+   "registration": "Pre-registration for Winter and Spring 2027 is open now on the official classes page (checked Mon Dec 7, 2026). Pre-registration is required for all classes. After registering, the studio asks parents to text 404-444-7937 with the child's name, age, class, and session (Winter or Spring).",
    "source_url": "https://eksartbarn.com/kids-art-classes",
-   "last_checked": "2026-11-17",
+   "last_checked": "2026-12-07",
    "free_low_cost": false,
    "status_flag": null,
    "county": "day-trip",
@@ -4537,7 +4541,7 @@
     "art",
     "farm"
    ],
-   "age_min": 5,
+   "age_min": 7,
    "age_max": 14,
    "hours_start": null,
    "hours_end": null,
@@ -5717,10 +5721,10 @@
    "price_week": "$185 per week for fall, winter, and spring; $200 per week in summer (daily summer $60). Early drop-off and late pick-up $25 per week each.",
    "price_low": 185,
    "price_note": "Weekly rate includes breakfast, lunch, and two snacks. A $15 sibling discount is applied automatically. Payments are non-refundable but transferable within 90 days under the terms on the official page. All campers must be pre-registered, including dailies. Registration is due no later than the Wednesday before the camp week.",
-   "dates": "Winter Break February 2027, week of Feb 15–19. Spring Break April 2027 (the official page prints “WEEK OF: APRIL 5th -19”). Hours 9:00 a.m.–5:00 p.m. Monday–Friday; early drop-off as early as 7:30 a.m.; late pick-up until 6:00 p.m. Summer 2027 dates are listed as TBA; the weeks printed under “SUMMER BREAK May – July 2026” are not recorded as 2027 dates.",
-   "registration": "Winter 2027 registration opens Friday, December 4, 2026 (official Registration FAQ). Spring 2027 registration opens TBA; Summer 2027 registration is listed as TBA. Register on the official Smyrna Camp Sparkles page. A facility waiver is required.",
+   "dates": "Winter Break February 2027, week of Feb 15–19. Spring Break April 2027, week of Apr 5–9 (the official page now prints “WEEK OF: APRIL 5TH-9TH”). Hours 9:00 a.m.–5:00 p.m. Monday–Friday; early drop-off as early as 7:30 a.m.; late pick-up until 6:00 p.m. Summer 2027 dates are listed as TBA.",
+   "registration": "The official Registration FAQ still lists Winter 2027 as opening Friday, December 4, 2026, and Spring 2027 and Summer 2027 as TBA. A heading on the same official page now says “Winter REGISTRATION OPENS December 21st!” (Monday, December 21, 2026; checked Mon Dec 7, 2026). The “Register Your Camper - Fall, Winter, Spring” button on that page pointed to a booking URL that returned 404 on Dec 7. Register and confirm current availability on the official Smyrna Camp Sparkles page. A facility waiver is required.",
    "source_url": "https://sparklesatlanta.com/smyrna/s-camp-sparkles/",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-07",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -5741,6 +5745,10 @@
     {
      "start": "2027-02-15",
      "end": "2027-02-19"
+    },
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-09"
     }
    ],
    "summer": false,
@@ -5748,7 +5756,11 @@
    "reg_dates": [
     {
      "date": "2026-12-04",
-     "label": "Winter 2027 registration opens"
+     "label": "Winter 2027 registration opens (Registration FAQ)"
+    },
+    {
+     "date": "2026-12-21",
+     "label": "Page heading: Winter registration opens"
     }
    ],
    "type": "camp",

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-07",
+  "zone": "America/New_York",
+  "live_baseline_commit": "831584a7324aa99a6845b5d7af20a485c2fe743d",
+  "listings_before": 148,
+  "listings_after": 148,
+  "new_or_changed": [
+    {
+      "name": "Fernbank Museum Winter Break Camp",
+      "change": "Official camps page now says 2027 camps are coming soon and to look out for more information on Tuesday, December 15, 2026. Winter break registration remains as previously listed (opened Nov 3, 2026).",
+      "source_url": "https://www.fernbankmuseum.org/camps",
+      "registration": "2027 Camps Coming soon! Look out for more information on 12/15."
+    },
+    {
+      "name": "Camp Sparkles Smyrna",
+      "change": "Spring 2027 week clarified to Apr 5–9 (page now prints WEEK OF: APRIL 5TH-9TH, was APRIL 5th -19). The Registration FAQ still lists Winter 2027 as opening Dec 4, 2026; a heading on the same page now says Winter REGISTRATION OPENS December 21st. The Fall/Winter/Spring booking button URL returned 404 today.",
+      "source_url": "https://sparklesatlanta.com/smyrna/s-camp-sparkles/",
+      "registration": "FAQ: Winter 2027 opens 12/4/26; page heading: Winter registration opens December 21st."
+    },
+    {
+      "name": "EK's Art Barn Kids Pottery and Mixed Media Classes",
+      "change": "Official Winter and Spring 2027 class term dates and prices are now listed, and pre-registration is open. These official dates were already on the provider page during the Dec 4 scan and had not yet been copied into the directory.",
+      "source_url": "https://eksartbarn.com/kids-art-classes",
+      "registration": "PRE-REGISTRATION FOR WINTER & SPRING IS OPEN!!! Winter begins week of Jan 11, 2027; Spring begins week of March 22, 2027."
+    }
+  ],
+  "unchanged_priority": [
+    "Johnson Ferry 2027 golf (and 2027 dance, basketball, flag football, and soccer camps) still not announced; youth sports page still shows 2026 golf June 15–18 as FULL. Shine bowling and spring baseball/softball/volleyball registration remain listed as open; special needs basketball still opens in January.",
+    "YMCA Metro Atlanta day camp 2027 on-sale date still not posted.",
+    "Woodward Academy summer page and Galloway summer camp page still show 2026 (no 2027 session dates).",
+    "Mt Bethel Christian Academy page still lists prior-season camps as Registration CLOSED; no 2027 dates.",
+    "Atlanta History Center page heading still says Summer Camp 2027, but the body still dates sessions to June 19, 2026 (Juneteenth) and the 2025-2026 school year; not recorded as 2027 dates.",
+    "Trees Atlanta early-bird still begins Wednesday, December 9, 2026 (unchanged).",
+    "Jitterbug spring 2027 registration still opens Wednesday, December 16, 2026 (unchanged).",
+    "Wylde Center holiday camps page still says Registration opens December 5; it does not say registration is now open.",
+    "Atlanta Botanical Garden winter camps: Dec 21 and Dec 22 remain sold out/waitlist; Dec 23, 28, 29 and Jan 4 remain open; deadline still Mon Dec 7, 2026.",
+    "Cobb PARKS Winter 2026/2027 Activity Guide is unchanged; kids class registration was already listed as starting Dec 7. No new county news post announcing that registration is open today. A Dec 14 9 a.m. opening on the news page is for Senior Services winter classes, not kids PARKS camps."
+  ],
+  "could_not_verify": [
+    {
+      "url": "https://zooatlanta.org/program/summer-camp/",
+      "reason": "HTTP 403 after Playwright; not bypassed"
+    },
+    {
+      "url": "https://zooatlanta.org/camps/",
+      "reason": "HTTP 403 after Playwright; not bypassed"
+    },
+    {
+      "url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+      "reason": "Robot challenge / cookies screen after Playwright; not bypassed"
+    },
+    {
+      "url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/",
+      "reason": "HTTP 202 / protocol error after Playwright; not bypassed"
+    },
+    {
+      "url": "https://eastcobbstables.com/summer-camp/",
+      "reason": "HTTP 202 / protocol error after Playwright; not bypassed"
+    },
+    {
+      "url": "https://southernmuseum.org/event/model-train-summer-camp-8/",
+      "reason": "HTTP 202 / protocol error after Playwright; not bypassed"
+    },
+    {
+      "url": "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026",
+      "reason": "HTTP 202 / protocol error after Playwright; not bypassed"
+    },
+    {
+      "url": "http://sandyspringstennis.com/summer-camps",
+      "reason": "HTTP response code failure after Playwright; not bypassed"
+    }
+  ],
+  "alerts": {
+    "queued": 0,
+    "matching_subscribers": 0,
+    "e2e_excluded_contact_id": "370401e5-f4bd-4229-8e58-3a3422fe637a",
+    "note": "The one real parent-alert subscriber has watched_camp Marietta PAL Summer Camp, preferred_area Cobb, and preferred_seasons Summer (all category topics opted in). No exact watched_camp match. Fernbank is Atlanta and is an information date, not a registration opening. Sparkles winter/spring and EK Art Barn winter/spring classes do not match preferred_seasons=Summer. E2E Test excluded. No alert templates or queue files written. No email addresses in this file."
+  },
+  "notes": [
+    "148 listings before and after; no new listings added.",
+    "Cobb PARKS kids class registration starting Dec 7 was already published from the Winter Activity Guide on Dec 3; today added no new official 'now open' wording on the county pages checked."
+  ]
+}
