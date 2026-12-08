@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-08",
+  "zone": "America/New_York",
+  "live_baseline_commit": "5e6ca03d7da18e8b121071d7710d8b156f215332",
+  "listings_before": 148,
+  "listings_after": 148,
+  "new_or_changed": [
+    {
+      "name": "Atlanta Botanical Garden Winter Break Garden Camps",
+      "change": "Official garden camps page now marks Dec 23 (Cozy in the Garden) sold out with a waitlist, joining Dec 21 and Dec 22. The remaining open sessions (Dec 28 Magic in the Garden, Dec 29 New Years in the Garden, and Jan 4 Let It Snow!) now list Registration Deadline: Dec. 16, where those sessions previously listed Dec. 7.",
+      "source_url": "https://atlantabg.org/classes-education/garden-camps/",
+      "registration": "Open for Dec 28, Dec 29, and Jan 4; registration deadline Wed Dec 16, 2026. Dec 21, Dec 22, and Dec 23 sold out (waitlist)."
+    }
+  ],
+  "unchanged_priority": [
+    "Johnson Ferry youth sports page unchanged: 2027 golf still not announced; page still shows 2026 Introductory Golf Camp June 15-18 as FULL. Special Needs Bowling still says Registration: CLICK HERE; spring baseball/softball still NOW OPEN; special needs basketball still opens in January.",
+    "Fernbank camps page still says 2027 Camps Coming soon! Look out for more information on 12/15.",
+    "Camp Sparkles Smyrna unchanged: FAQ still says Winter 2027 opens 12/4/26; heading still says Winter REGISTRATION OPENS December 21st; spring week Apr 5-9.",
+    "YMCA Metro Atlanta day camp 2027 on-sale date still not posted.",
+    "Woodward and Galloway summer pages unchanged and still 2026.",
+    "Mt Bethel summer camps page unchanged; no 2027 dates.",
+    "Atlanta History Center summer camp page unchanged.",
+    "Trees Atlanta page only added nav labels June Sessions / July Sessions; early-bird still begins Wednesday, December 9, 2026.",
+    "Jitterbug spring 2027 registration still opens Wednesday, December 16, 2026.",
+    "Wylde Center still says Registration opens December 5; it does not say registration is now open.",
+    "Brittany Leazer Productions page unchanged: registration for all 2027 summer camps opens Monday, December 14, 2026.",
+    "Cobb County news page unchanged; no new kids PARKS camp registration announcement. Library summer reading 2027 not announced on Cobb, Fulton, DeKalb, or Gwinnett library pages checked."
+  ],
+  "could_not_verify": [
+    {
+      "url": "https://zooatlanta.org/program/summer-camp/",
+      "reason": "HTTP 403 after Playwright; not bypassed"
+    },
+    {
+      "url": "https://zooatlanta.org/camps/",
+      "reason": "HTTP 403 after Playwright; not bypassed"
+    },
+    {
+      "url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+      "reason": "Playwright navigation destroyed / robot challenge; not bypassed"
+    },
+    {
+      "url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/",
+      "reason": "Robot challenge screen; not bypassed"
+    },
+    {
+      "url": "https://eastcobbstables.com/summer-camp/",
+      "reason": "Robot challenge screen; not bypassed"
+    },
+    {
+      "url": "https://southernmuseum.org/event/model-train-summer-camp-8/",
+      "reason": "Robot challenge / thin response; not bypassed"
+    },
+    {
+      "url": "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026",
+      "reason": "Robot challenge screen; not bypassed"
+    },
+    {
+      "url": "http://sandyspringstennis.com/summer-camps",
+      "reason": "HTTP 500 / response code failure; not bypassed"
+    },
+    {
+      "url": "https://dunwoodypreservationtrust.org/camp-flashback-summer-2026/",
+      "reason": "Connection closed today; could not verify"
+    }
+  ],
+  "alerts": {
+    "queued": 0,
+    "matching_subscribers": 0,
+    "segment_contacts_excluding_e2e": 2,
+    "e2e_excluded_contact_id": "370401e5-f4bd-4229-8e58-3a3422fe637a",
+    "note": "Two real parent-alert subscribers. One watches Marietta PAL Summer Camp (Cobb, Summer). One new contact created 2026-12-08 01:17 UTC watches Brittany Leazer Productions Theatre Camps (East Cobb) (Cobb, Summer, Arts and theatre). No exact watched_camp match for Atlanta Botanical Garden. Botanical Garden is Atlanta and a winter-break availability/deadline change, not a new registration opening, and does not match preferred_seasons=Summer or Cobb area. E2E Test excluded. No alert templates or queue files written. No email addresses in this file."
+  }
+}
