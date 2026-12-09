@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "zone": "America/New_York",
+  "live_baseline_commit": "4defb322107a494cc221e9f64c08dab3fb087a9f",
+  "listings_before": 148,
+  "listings_after": 148,
+  "new_or_changed": [
+    {
+      "name": "Alliance Theatre Drama Camps (Midtown)",
+      "change": "Official Midtown drama camps page and the drama camps overview now list Returning Camper Priority Registration Tue Jan 12-Mon Jan 18, 2027, all drama camps on sale Tue Jan 19, 2027 (Early Access Week Jan 19-25), and One Day Sale Tue Jan 26, 2027 at 9am. Previously: on sale Wed Jan 13, 2027 (Early Access Week Jan 13-19); One Day Sale Wed Jan 20, 2027.",
+      "source_url": "https://www.alliancetheatre.org/classes/drama-camps/theater-camps-midtown/",
+      "also": "https://www.alliancetheatre.org/classes/drama-camps/"
+    },
+    {
+      "name": "Alliance Theatre Drama Camps (Marietta)",
+      "change": "The Marietta location page still shows the earlier dates (on sale Wed Jan 13, 2027; One Day Sale Wed Jan 20, 2027), while the Alliance main drama camps page now lists the new dates above. Listing now records both and tells parents to confirm with the Alliance Theatre.",
+      "source_url": "https://www.alliancetheatre.org/classes/drama-camps/theater-camps-marietta/"
+    },
+    {
+      "name": "Wylde Center Holiday Break Day Camp",
+      "change": "Official camps page replaced the note 'Registration opens December 5!' with a 'Register your child here' link to the camp's registration form (Google Form).",
+      "source_url": "https://www.wyldecenter.org/camps/"
+    },
+    {
+      "name": "Fernbank Museum Winter Break Camp",
+      "change": "Official camps page now marks the 2026 Winter Break Camp SOLD OUT and prints the session dates December 21-24, 2026 and December 28-30, 2026. Still says 2027 Camps Coming soon, more information on 12/15.",
+      "source_url": "https://www.fernbankmuseum.org/camps"
+    }
+  ],
+  "unchanged_priority": [
+    "Johnson Ferry youth sports page identical to Dec 8: 2027 golf still not announced (page still shows 2026 Introductory Golf Camp June 15-18 FULL); Special Needs Bowling and spring baseball/softball still open as recorded; special needs basketball opens in January.",
+    "Trees Atlanta page identical; Summer early-bird rates effective Dec 9, 2026 through Jan 7, 2027 already recorded on the site.",
+    "YMCA Metro Atlanta day camp 2027 on-sale date still coming soon.",
+    "Woodward, Galloway (Playwright) unchanged.",
+    "Mt Bethel summer camps unchanged.",
+    "Atlanta History Center unchanged.",
+    "Library pages (Cobb, Fulton, DeKalb, Gwinnett) no 2027 summer reading announcement.",
+    "Jitterbug spring 2027 registration still opens December 16."
+  ],
+  "could_not_verify": [
+    {"url": "https://zooatlanta.org/program/summer-camp/", "reason": "HTTP 403 after Playwright; not bypassed"},
+    {"url": "https://zooatlanta.org/camps/", "reason": "HTTP 403 after Playwright; not bypassed"},
+    {"url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/", "reason": "Robot challenge; not bypassed"},
+    {"url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/", "reason": "Robot challenge; not bypassed"},
+    {"url": "https://eastcobbstables.com/summer-camp/", "reason": "Robot challenge; not bypassed"},
+    {"url": "https://southernmuseum.org/event/model-train-summer-camp-8/", "reason": "Robot challenge; not bypassed"},
+    {"url": "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026", "reason": "Site unreachable / robot challenge; not bypassed"},
+    {"url": "http://sandyspringstennis.com/summer-camps", "reason": "HTTP 500 / response code failure; not bypassed"}
+  ],
+  "alerts": {
+    "queued": 0,
+    "matching_subscribers": 0,
+    "segment_contacts_excluding_e2e": 2,
+    "note": "Two real subscribers, both Cobb and Summer. One watches Marietta PAL Summer Camp; one watches Brittany Leazer Productions Theatre Camps (East Cobb) and is opted in to Arts and theatre. Alliance date change is a future January 2027 on-sale date change, not a registration opening, and the Marietta location page still shows the old dates, so no alert was queued. Wylde (Decatur holiday break) and Fernbank (Atlanta winter break, sold out) do not match area/season. E2E Test excluded. No email addresses in this file."
+  }
+}

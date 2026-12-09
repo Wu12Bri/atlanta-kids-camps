@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-08",
+  "verified_date": "2026-12-09",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -866,12 +866,12 @@
    "price_week": "See Fernbank camps page",
    "price_low": null,
    "price_note": "Themes include Summer in December, Winter Holidays, Safari Animals. Contact Camps@FernbankMuseum.org or 404.929.6311.",
-   "dates": "2026 winter break (exact session days on Fernbank camps page)",
-   "registration": "Opened Tue Nov 3, 2026 at 12 p.m. The official camps page now says “2027 Camps Coming soon! Look out for more information on Tuesday, December 15, 2026.” (checked Mon Dec 7, 2026).",
+   "dates": "2026 Winter Break Camp: December 21–24, 2026 and December 28–30, 2026 (dates now printed on the official camps page).",
+   "registration": "The official camps page now marks the 2026 Winter Break Camp “SOLD OUT” (sessions December 21–24, 2026 and December 28–30, 2026). Winter break registration had opened Tue Nov 3, 2026 at 12 p.m. It still says “2027 Camps Coming soon! Look out for more information on Tuesday, December 15, 2026.” (checked Wed Dec 9, 2026).",
    "source_url": "https://www.fernbankmuseum.org/camps",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-09",
    "free_low_cost": false,
-   "status_flag": null,
+   "status_flag": "2026 winter break camp sold out",
    "county": "atlanta",
    "interests": [
     "break",
@@ -1412,9 +1412,9 @@
    "price_low": null,
    "price_note": "Snacks provided; send a labeled water bottle. Optional aftercare 3–5 p.m. is listed for the December 21 and January 4 sessions. Wylde Center also runs summer garden camps (2027 summer dates not yet posted).",
    "dates": "Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5 p.m.); December 22, 2026, 8:30 a.m.–1 p.m.; December 30, 2026, 8:30 a.m.–1 p.m.; January 4, 2027, 8:30 a.m.–3 p.m. (optional aftercare 3–5 p.m.).",
-   "registration": "Registration opens December 5, 2026 (official camps page).",
+   "registration": "The official camps page now has a “Register your child here” link to the camp's registration form; the earlier note “Registration opens December 5, 2026” has been removed from the page (checked Wed Dec 9, 2026).",
    "source_url": "https://www.wyldecenter.org/camps/",
-   "last_checked": "2026-12-01",
+   "last_checked": "2026-12-09",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -2500,9 +2500,9 @@
    "price_low": 375,
    "price_note": "Tuition from Alliance camp class pages; $25 late fee within 7 days of start; max 16 per camp. Camps include acting, musical theater, camera acting, creative drama and design.",
    "dates": "2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6, 2027 (weekly session list still to come)",
-   "registration": "On sale Wed Jan 13, 2027 (Early Access Week Jan 13–19); One Day Sale Wed Jan 20, 2027 at 9am",
+   "registration": "Updated on the official drama camps pages: Returning Camper Priority Registration is Tue Jan 12–Mon Jan 18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale Tue Jan 19, 2027 (Early Access Week Jan 19–25); One Day Sale is Tue Jan 26, 2027 at 9am. These replace the previously posted on-sale date of Wed Jan 13, 2027 and One Day Sale of Wed Jan 20, 2027 (official Midtown drama camps page and drama camps overview, checked Wed Dec 9, 2026).",
    "source_url": "https://www.alliancetheatre.org/classes/drama-camps/theater-camps-midtown/",
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-09",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -2523,11 +2523,15 @@
    "overnight": false,
    "reg_dates": [
     {
-     "date": "2027-01-13",
-     "label": "On sale (Early Access Week starts)"
+     "date": "2027-01-12",
+     "label": "Returning Camper Priority Registration starts (through Mon Jan 18)"
     },
     {
-     "date": "2027-01-20",
+     "date": "2027-01-19",
+     "label": "On sale (Early Access Week Jan 19–25)"
+    },
+    {
+     "date": "2027-01-26",
      "label": "One Day Sale (9 a.m.)"
     }
    ],
@@ -2544,9 +2548,9 @@
    "price_low": 375,
    "price_note": "Aftercare is not available at the Marietta location. Camp day 9am–4pm (drop-off 8:30, pick-up 4:10–4:30). Max 16 per camp.",
    "dates": "2027: Spring Break Apr 5–9 (rising K–5); Summer 2027 weeks 'coming soon' (no summer session dates are posted on the official Marietta camps page; checked Mon Nov 23, 2026).",
-   "registration": "On sale Wed Jan 13, 2027 (Early Access Week Jan 13–19); One Day Sale Wed Jan 20, 2027 at 9am",
+   "registration": "The Alliance Theatre's main drama camps page now lists Returning Camper Priority Registration Tue Jan 12–Mon Jan 18, 2027 (for campers who joined Spring Break or Summer Camp in 2026), all drama camps on sale Tue Jan 19, 2027 (Early Access Week Jan 19–25), and a One Day Sale Tue Jan 26, 2027 at 9am. The official Marietta camps page still shows the earlier dates: on sale Wed Jan 13, 2027 (Early Access Week Jan 13–19) and One Day Sale Wed Jan 20, 2027 at 9am. Confirm with the Alliance Theatre (checked Wed Dec 9, 2026).",
    "source_url": "https://www.alliancetheatre.org/classes/drama-camps/theater-camps-marietta/",
-   "last_checked": "2026-11-23",
+   "last_checked": "2026-12-09",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -2567,12 +2571,24 @@
    "overnight": false,
    "reg_dates": [
     {
+     "date": "2027-01-12",
+     "label": "Returning Camper Priority Registration starts, per main drama camps page (through Mon Jan 18)"
+    },
+    {
+     "date": "2027-01-19",
+     "label": "On sale, per main drama camps page (Early Access Week Jan 19–25)"
+    },
+    {
+     "date": "2027-01-26",
+     "label": "One Day Sale (9 a.m.), per main drama camps page"
+    },
+    {
      "date": "2027-01-13",
-     "label": "On sale (Early Access Week starts)"
+     "label": "On sale, as still shown on the Marietta camps page"
     },
     {
      "date": "2027-01-20",
-     "label": "One Day Sale (9 a.m.)"
+     "label": "One Day Sale (9 a.m.), as still shown on the Marietta camps page"
     }
    ],
    "type": "camp",
