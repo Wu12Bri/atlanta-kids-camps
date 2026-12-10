@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-10",
+  "zone": "America/New_York",
+  "live_baseline_commit": "fd6c175",
+  "listings_before": 148,
+  "listings_after": 148,
+  "new_or_changed": [
+    {
+      "name": "Camp Invention at Sedalia Park Elementary (East Cobb)",
+      "change": "Official program page now lists 2027 Program Dates 6/7/2027 - 6/10/2027 (Monday-Thursday, 8:00 AM-4:00 PM), plus a note 'This is a 4 day program running Monday - Thursday.' On Dec 9 the same page listed 6/14/2027 - 6/17/2027. Directory updated: dates text and sessions.",
+      "source_url": "https://www.invent.org/program-search/camp-invention/ga22/17526"
+    },
+    {
+      "name": "Atlanta Botanical Garden Winter Break Garden Camps",
+      "change": "Dec 28 (Magic in the Garden) is now marked SOLD OUT with a waitlist. Dec 29 (New Years in the Garden) and Jan 4 (Let It Snow!) still show Member / Non-Member Registration with a Dec. 16 registration deadline.",
+      "source_url": "https://atlantabg.org/classes-education/garden-camps/"
+    },
+    {
+      "name": "SkateATL Skateboarding Summer Camp",
+      "change": "Official page (now titled 'Summer Camp Waiting List') says 'Summer Camp Registration is on hold. New dates and pricing will be announced when camp returns.' The 2026 week-by-week calendar was removed. No 2027 dates announced.",
+      "source_url": "https://www.skateatl.com/summer-camp"
+    }
+  ],
+  "minor_not_published": [
+    "Marietta Cobb Museum of Art: 2027 summer week themes now printed (Week 1 Science and Art ... Week 5 Art and Storytelling); dates unchanged.",
+    "iD Tech homepage: Georgia State University (Atlanta) added, June 7 - July 16, Open; not a directory listing.",
+    "Josh Powell Camp: summer page FAQ now says Classic welcomes ages 5 to 9 and JPC Outpost 9 to 12; spring page ages 5-9. Directory already lists Classic 5-9; Outpost 9-12."
+  ],
+  "unchanged_priority": [
+    "Johnson Ferry youth sports page identical to Dec 9: 2027 golf still not announced (2026 Introductory Golf Camp June 15-18 FULL); Special Needs Bowling still 'CLICK HERE'.",
+    "Fernbank still '2027 Camps Coming soon! Look out for more information on 12/15.'",
+    "Brittany Leazer: registration for all 2027 summer camps opens Monday, December 14, 2026 (already recorded).",
+    "YMCA day camp, Mt Bethel, Woodward, Galloway, Atlanta History Center, library pages (Cobb, Fulton, DeKalb, Gwinnett), Bricks 4 Kidz (Playwright): no new 2027 registration announcements."
+  ],
+  "could_not_verify": [
+    {"url": "https://zooatlanta.org/program/summer-camp/", "reason": "HTTP 403 after Playwright; not bypassed"},
+    {"url": "https://zooatlanta.org/camps/", "reason": "HTTP 403 after Playwright; not bypassed"},
+    {"url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/", "reason": "Robot challenge (202); not bypassed"},
+    {"url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/", "reason": "Unreachable (ERR_HTTP2_PROTOCOL_ERROR)"},
+    {"url": "https://eastcobbstables.com/summer-camp/", "reason": "Unreachable (ERR_HTTP2_PROTOCOL_ERROR)"},
+    {"url": "https://southernmuseum.org/event/model-train-summer-camp-8/", "reason": "Robot challenge (202); not bypassed"},
+    {"url": "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026", "reason": "Robot challenge (202); not bypassed"},
+    {"url": "http://sandyspringstennis.com/summer-camps", "reason": "No response / ERR_EMPTY_RESPONSE"}
+  ],
+  "alerts": {
+    "queued": 1,
+    "queue_file": "/workspace/alert-queue/campinvention-20261210.json",
+    "matching_subscribers": 1,
+    "note": "Camp Invention date change matches 1 real subscriber (Cobb + Summer + STEM opted in). Other real subscriber is Arts-only. E2E excluded. No email addresses in this file."
+  }
+}
