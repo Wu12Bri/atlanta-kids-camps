@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "zone": "America/New_York",
+  "live_baseline_commit": "32e5248",
+  "listings_before": 148,
+  "listings_after": 148,
+  "new_or_changed": [
+    {
+      "name": "Jitterbug Performing Arts Camps (Smyrna)",
+      "change": "Official camps page now says 'spring 2027 Camp Registration opens wednesday, december 16th at 10am' (previously 'opens december 16th!' with no time). The Dec. 21-23 winter break camp now shows 'monday & wednesday sold out!'. Directory updated: registration text, dates text, reg_dates label, last_checked.",
+      "source_url": "https://www.jitterbugperformingarts.com/camps"
+    }
+  ],
+  "minor_not_published": [
+    "Chattahoochee Nature Center: audio player shortcodes now render as players; registration dates unchanged (members Jan 5, general Jan 19, 2027).",
+    "Tellus ticket portal: package rows reordered; dates unchanged.",
+    "iD Tech homepage: displayed price changed ($380.72 to $410); no date change.",
+    "DeKalb library homepage, Cobb PARKS events, MODA banner, Etz Chaim date stamp: rotating content only."
+  ],
+  "unchanged_priority": [
+    "Johnson Ferry youth sports page identical to Dec 10: 2027 golf still not announced (2026 Introductory Golf Camp June 15-18 FULL); Special Needs Bowling still 'CLICK HERE'.",
+    "Fernbank still '2027 Camps Coming soon! Look out for more information on 12/15.'",
+    "Brittany Leazer: registration for all 2027 summer camps opens Monday, December 14, 2026 (already recorded).",
+    "YMCA day camp, Mt Bethel, Woodward, Galloway, Atlanta History Center, Camp Smyrna, library pages, Bricks 4 Kidz, Snapology, iD Tech: no new 2027 registration announcements."
+  ],
+  "could_not_verify": [
+    {"url": "https://zooatlanta.org/program/summer-camp/", "reason": "HTTP 403 after Playwright; not bypassed"},
+    {"url": "https://zooatlanta.org/camps/", "reason": "HTTP 403 after Playwright; not bypassed"},
+    {"url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/", "reason": "Robot challenge (202); not bypassed"},
+    {"url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/", "reason": "Robot challenge (202); not bypassed"},
+    {"url": "https://eastcobbstables.com/summer-camp/", "reason": "Unreachable (ERR_HTTP2_PROTOCOL_ERROR)"},
+    {"url": "https://southernmuseum.org/event/model-train-summer-camp-8/", "reason": "Unreachable (ERR_HTTP2_PROTOCOL_ERROR)"},
+    {"url": "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026", "reason": "Robot challenge (202); not bypassed"},
+    {"url": "http://sandyspringstennis.com/summer-camps", "reason": "No response / ERR_EMPTY_RESPONSE"}
+  ],
+  "alerts": {
+    "queued": 0,
+    "matching_subscribers": 0,
+    "note": "Jitterbug spring 2027 registration is a spring event; both real subscribers prefer Summer only and neither watches Jitterbug by name. E2E excluded. No email addresses in this file."
+  }
+}
