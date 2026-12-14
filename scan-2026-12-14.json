@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-14",
+ "zone": "America/New_York",
+ "live_baseline_commit": "4778a16",
+ "listings_before": 148,
+ "listings_after": 148,
+ "new_or_changed": [
+  {
+   "name": "Alliance Theatre Drama Camps (Marietta)",
+   "change": "Official Marietta (Cobb County) camps page now lists 2027 Summer Camp, rising grades k-8, June 14 - July 23 (was 'Summer Camp // rising Grades K-12 Coming Soon'). It now shows Returning Camper Priority Registration January 12-18, 2027, on sale January 19, 2027 (Early Access Week January 19-25), and One Day Sale January 26, 2027 at 9am; the earlier dates still shown on Dec 11 (on sale January 13, One Day Sale January 20) are gone. Directory updated: dates, registration, ages (Rising K-8), reg_dates (removed the stale Jan 13 / Jan 20 entries), last_checked.",
+   "source_url": "https://www.alliancetheatre.org/classes/drama-camps/theater-camps-marietta/"
+  },
+  {
+   "name": "SailATL Weekday Youth Sail Camp and Saturday Youth Sailing",
+   "change": "The 'Register Saturday Program' and 'Register Weekday Program' buttons now link to Summer 2027 registration forms (https://www.sailatl.org/junior-saturday-registration and https://www.sailatl.org/youth-sail-camp-registration); on Dec 11 they did not link to a form. Page text still says 'Registration for next season will open mid-December'. Saturday Youth Sailing 2027 now June 5, 12, 19, 26 and July 10 (was May 15, 22, June 5, 19, 26). Weekday Youth Sail Camp adds August 2-6 and August 9-13, 2027. Directory updated: dates, registration, sessions, status_flag, price_note, last_checked.",
+   "source_url": "https://www.sailatl.org/youthprograms"
+  },
+  {
+   "name": "Snapology of Kennesaw STEM & Robotics Camps",
+   "change": "Official camps page added 'Sign up for Christmas Break Camps HERE' (and 'Sign up for ASP Classes HERE'). The linked winter break page lists Christmas Break Camps ages 4-12 on December 21-23, 2026, December 28-30, 2026 and January 4, 2027 at Kennesaw Recreation Center and Woodstock (New Victoria Baptist Church), with registration links. Directory updated: dates, registration, last_checked.",
+   "source_url": "https://www.snapology.com/georgia-kennesaw/camps/",
+   "detail_url": "https://www.snapology.com/georgia-kennesaw/blog/winter-break-camps/"
+  }
+ ],
+ "announced_openings_checked": [
+  "Brittany Leazer Productions Theatre Camps: official page text identical to Dec 11 and still says 'Registration for all 2027 summer camps opens on Monday, December 14, 2026.' The iClassPro portal linked from the page did not show a public camp list (Registration menu goes to Classes: 'No classes found'; News: none). Not confirmed as opened today; listing left unchanged.",
+  "Jitterbug Performing Arts: page identical to Dec 11; spring 2027 registration opens Wednesday, December 16 at 10am (not yet)."
+ ],
+ "minor_not_published": [
+  "Alliance Theatre Midtown page: wording/layout only ('2027 Camp Dates', grade labels); on-sale dates unchanged (Jan 19).",
+  "Trees Atlanta: page now shows 'Get 10% off with our Early Bird Special until January 7' - already recorded in the directory (early-bird Dec 9, 2026 - Jan 7, 2027).",
+  "Wylde Center: site banner now 'Holiday Break Day Camp Registration is Now Open!' (Dec 21, 22, 30, Jan 4) - registration was already recorded as open.",
+  "Woodward Academy summer page: descriptive copy rewritten; no dates shown.",
+  "EK's Art Barn pages: curl got no response; Playwright loaded them; content same as Dec 11 apart from nav casing.",
+  "DeKalb library homepage, Cobb PARKS events, Fulton library summer reading page, MODA banner, museum hours, review counts, date stamps: rotating content only.",
+  "Cobb County news: 'Winter Registration Opens December 14 at 9:00AM' refers to Cobb Senior Services senior center classes (adults), not kids camps."
+ ],
+ "unchanged_priority": [
+  "Johnson Ferry youth sports page identical to Dec 10 and Dec 11: 2027 golf still not announced (Introductory Golf Camp '2026 Camp Dates: June 15-18', Registration: FULL); Special Needs Bowling (December Shine Bowling listing) still 'Registration: CLICK HERE', season January-February; spring leagues unchanged (Upward Baseball and Softball 'NOW OPEN!', Volleyball 'CLICK HERE', Special Needs Basketball 'Registration opens in January').",
+  "Fernbank still '2027 Camps Coming soon! Look out for more information on 12/15.'",
+  "YMCA day camp still 'The on-sale date for 2027 Y Day Camp is coming soon.'",
+  "Mt Bethel (only a 'FAQs' nav link added), Galloway, Atlanta History Center, Camp Smyrna, Cobb PARKS school-break camps, library pages, Bricks 4 Kidz, iD Tech: no new 2027 registration announcements."
+ ],
+ "could_not_verify": [
+  {"url": "https://zooatlanta.org/program/summer-camp/", "reason": "HTTP 403 after Playwright; not bypassed"},
+  {"url": "https://zooatlanta.org/camps/", "reason": "HTTP 403 after Playwright; not bypassed"},
+  {"url": "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/", "reason": "Robot challenge (202) / ERR_HTTP2_PROTOCOL_ERROR after Playwright; not bypassed"},
+  {"url": "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/", "reason": "Robot challenge (202) / ERR_HTTP2_PROTOCOL_ERROR after Playwright; not bypassed"},
+  {"url": "https://eastcobbstables.com/summer-camp/", "reason": "Robot challenge (202) / ERR_HTTP2_PROTOCOL_ERROR after Playwright; not bypassed"},
+  {"url": "https://southernmuseum.org/event/model-train-summer-camp-8/", "reason": "Robot challenge (202) / ERR_HTTP2_PROTOCOL_ERROR after Playwright; not bypassed"},
+  {"url": "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026", "reason": "Robot challenge (202) / ERR_HTTP2_PROTOCOL_ERROR after Playwright; not bypassed"},
+  {"url": "http://sandyspringstennis.com/summer-camps", "reason": "No response / ERR_EMPTY_RESPONSE"}
+ ],
+ "alerts": {
+  "queued": 2,
+  "queue_files": ["/workspace/alert-queue/alliance-marietta-20261214.json", "/workspace/alert-queue/sailatl-20261214.json"],
+  "matched_subscribers": {"alliance-marietta-20261214": 3, "sailatl-20261214": 1},
+  "note": "Snapology Christmas break camps: no match (winter break season; all three real subscribers prefer Summer, one also Spring break). E2E excluded. Nothing sent. No email addresses in this file."
+ }
+}
