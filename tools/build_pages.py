@@ -11,6 +11,8 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True
 _sp = importlib.util.spec_from_file_location("build_landing", f"{R}/tools/build_landing.py")
 bl = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(bl)
+_cw = importlib.util.spec_from_file_location("cal_weeks", f"{R}/tools/cal_weeks.py")
+cw = importlib.util.module_from_spec(_cw); _cw.loader.exec_module(cw)
 BASE = bl.BASE; D = bl.D; C = bl.C; COUNTY = bl.COUNTY; LAB = bl.LAB; NA = bl.NA
 e = bl.e
 assert all(c.get("slug") for c in C), "run tools/sync_pages.py (it assigns slugs)"
@@ -81,6 +83,62 @@ def gcal(c, r):
         dates = f"{d:%Y%m%d}/{d + datetime.timedelta(days=1):%Y%m%d}"
     return ("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + quote(f'{c["name"]}: {r["label"]}') +
             f"&dates={dates}&details=" + quote(f'{c["registration"]}\nOfficial page: {c["source_url"]}\nWe don’t hold spots; register with the camp.'))
+
+def week_section(c):
+    """Add-to-calendar + invite block for announced session weeks that have not ended.
+    Weekdays come from each session's start/end (weekends omitted). Hours are the camp's
+    published hours_start/hours_end, or the not-posted sentence when those are missing."""
+    weeks = cw.upcoming_weeks(c.get("sessions") or [])
+    if not weeks:
+        return ""
+    hours = cw.camp_hours(c)
+    note = (f"Camp day {cw.fmt_time(hours[0])}\u2013{cw.fmt_time(hours[1])} (America/New_York)" if hours else cw.HOURS_MISSING)
+    caveat = cw.hours_caveat(c, weeks[0]["year"])
+    static = '<ul class="week-static">' + "".join(
+        f'<li>{e(cw.day_span_label(w["days"]))} \u00b7 <a href="{e(cw.google_url(c, w))}" target="_blank" rel="noopener">Google Calendar</a></li>'
+        for w in weeks) + "</ul>"
+    opts = "".join(f'<option value="{e(w["start"])}">{e(cw.day_span_label(w["days"]))}</option>' for w in weeks)
+    payload = {
+        "slug": c["slug"], "name": c["name"], "area": c.get("area") or "",
+        "price_week": c.get("price_week") or "", "price_note": c.get("price_note") or "",
+        "source_url": c.get("source_url") or "", "last_checked": c.get("last_checked") or "",
+        "hours_start": hours[0] if hours else None, "hours_end": hours[1] if hours else None,
+        "hours_year": c.get("hours_year"),
+        "weeks": [{"start": w["start"], "end": w["end"], "days": w["days"], "byday": w["byday"], "year": w["year"]} for w in weeks],
+    }
+    raw = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+    first = cw.google_url(c, weeks[0])
+    caveat_html = f'<p class="small" id="week-hours-caveat">{e(caveat)}</p>' if caveat else ""
+    return (
+        '<section class="week-cal" id="week-cal" aria-labelledby="week-cal-h">'
+        '<h2 id="week-cal-h">Add a week to your calendar</h2>'
+        '<p class="small">Pick a published camp week. The days are the weekdays inside that session (weekends are not included). Times are the camp’s published hours, in Eastern time.</p>'
+        f'<p class="small" id="week-hours-note">{e(note)}</p>{caveat_html}{static}'
+        '<noscript><p class="small">Each Google Calendar link above works without JavaScript. Downloading an .ics file and Invite friends need JavaScript.</p></noscript>'
+        '<div class="week-tools" hidden>'
+        '<label for="week-pick">Week</label>'
+        f'<select id="week-pick">{opts}</select>'
+        '<div class="card-actions">'
+        f'<a class="btn sm" id="week-gcal" href="{e(first)}" target="_blank" rel="noopener">Google Calendar</a>'
+        '<button type="button" class="btn sm ghost" id="week-ics">Apple / Outlook (.ics)</button>'
+        '<button type="button" class="btn sm ghost" id="week-invite">Invite friends</button>'
+        '</div>'
+        '<form id="invite-form" hidden>'
+        '<p class="small">Create a link for this week and send it yourself. We don’t email your friends, and we don’t hold a spot.</p>'
+        '<label for="inv-name">Your first name or nickname</label>'
+        '<input id="inv-name" maxlength="40" autocomplete="given-name" required>'
+        '<label for="inv-note">Note for friends <span class="small">(optional)</span></label>'
+        '<textarea id="inv-note" maxlength="280" rows="2"></textarea>'
+        '<input class="hp" id="inv-honey" tabindex="-1" autocomplete="off" aria-hidden="true">'
+        '<button class="btn sm" type="submit">Create invite link</button>'
+        '<p id="inv-err" class="err" role="alert"></p>'
+        '</form>'
+        '<div id="invite-out" class="invite-out" hidden></div>'
+        '</div>'
+        f'<script type="application/json" id="week-data">{raw}</script>'
+        '</section>'
+    )
+
 def camp_ld(c, url, crumbs):
     graph = [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
              {"@type": "WebPage", "@id": url, "url": url, "name": c["name"], "dateModified": c["last_checked"], "isPartOf": {"@type": "WebSite", "name": "Atlanta Kids Camps", "url": BASE + "/"}}]
@@ -163,15 +221,19 @@ def camp_page(c, dialog):
     rel = related(c)
     relh = ('<section class="section" style="padding-left:0;padding-right:0"><h2>Similar programs</h2><ul class="related">' +
             "".join(f'<li><a href="/camps/{e(x["slug"])}/">{e(x["name"])}</a><span>{e(bl.ages_label(x))} · {e(x["price_week"])}</span></li>' for x in rel) + "</ul></section>") if rel else ""
+    cal = week_section(c)
     body = (f'<nav class="wrap crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="{crumbs[1][1].replace(BASE, "")}">{crumbs[1][0]}</a> › <span aria-current="page">{e(c["name"])}</span></nav>\n'
             f'<section class="hero slim"><div class="wrap"><p class="eyebrow">{e(c["category"])}</p><h1>{e(c["name"])}</h1>'
             f'<p class="lede">{e(c["provider"])} · {e(c["area"])}</p>{tg}{bl.flag_html(c)}{actions}</div></section>\n'
-            f'<section class="wrap section"><div class="camp-grid"><div>{facts}'
+            f'<section class="wrap section"><div class="camp-grid"><div>{facts}{cal}'
             '<p class="notice">We don’t hold spots — register with the camp itself. Facts are copied from the official page on the date shown; anything the camp hasn’t published is marked “not announced yet”. Always confirm before you register.</p>'
             f'<p><a class="btn" href="{e(c["source_url"])}" target="_blank" rel="noopener">Go to the official page ↗</a> <a class="btn ghost" href="/#camps">Back to all camps</a></p>'
             f'{relh}</div>{"".join(side)}</div></section>\n')
     title = f'{c["name"]} — 2027 Dates, Prices & Sign-up | Atlanta Kids Camps'
-    return head(title, desc_for(c), url, camp_ld(c, url, crumbs), og_type="article") + body + foot(c["last_checked"], dialog)
+    page = head(title, desc_for(c), url, camp_ld(c, url, crumbs), og_type="article") + body + foot(c["last_checked"], dialog)
+    if cal:
+        page = page.replace("</body>", '<script type="module" src="/calendar.js"></script></body>', 1)
+    return page
 
 def town_page(t, items, dialog):
     url = f'{BASE}/{t["slug"]}/'; town = t["town"]
@@ -238,7 +300,7 @@ def build():
     # llms.txt
     lp = f"{R}/llms.txt"; s = open(lp).read()
     sec = ("## Town pages\n" + "".join(f'- [{t["town"]} summer camps 2027 & kids’ classes]({BASE}/{t["slug"]}/): {len(t["_items"])} listings.\n' for t in built) +
-           f"\n## Per-program pages\nEvery listing has its own page at {BASE}/camps/<slug>/ ({len(C)} pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions.\n\n")
+           f"\n## Per-program pages\nEvery listing has its own page at {BASE}/camps/<slug>/ ({len(C)} pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing), and create an Invite friends link they share themselves. The site does not email invitees and does not hold spots.\n\n")
     if "## Town pages" in s: s = re.sub(r"## Town pages.*?\n\n## Per-program pages.*?\n\n", lambda m: sec, s, flags=re.S)
     else: s = s.replace("## Popular searches", sec + "## Popular searches", 1)
     open(lp, "w").write(s)

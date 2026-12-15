@@ -198,3 +198,19 @@ details.maybe-group{margin-top:.5em}details.maybe-group summary{cursor:pointer;f
 .pl-row>div{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
 .pl-row>div>label{margin:.25em 0 .3em;line-height:1.25}
 .pl-hint{display:block;font-weight:500;font-size:.78rem;line-height:1.2;color:var(--muted)}
+/* camp week calendar + group invites */
+.week-cal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.week-cal h2{font-size:1.25rem;margin:.1em 0 .35em}
+.week-cal label,.invite-card label{display:block;font-weight:600;font-size:.9rem;margin:8px 0 4px}
+.week-cal select,.week-cal input,.week-cal textarea,.invite-card input,.invite-card textarea,.invite-out input{width:100%;max-width:36rem;font:inherit}
+.week-static{padding-left:1.15em;margin:.3em 0}
+.invite-out{margin-top:12px;background:#fffaf1;border:1px solid #f3dfb8;border-radius:10px;padding:10px 12px}
+.invite-out input{margin:4px 0 8px}
+.invite-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.invite-card h2{font-size:1.35rem;margin:.2em 0}
+.rsvp-block{margin:8px 0 14px}
+.rsvp-block h3{font-size:1.05rem;margin:0 0 .25em}
+.rsvp-block ul{list-style:none;padding:0;margin:0}
+.rsvp-block li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.invite-card .note-text{white-space:pre-wrap}
+@media(max-width:599px){.week-cal .card-actions .btn,.invite-card .card-actions .btn{flex:1 1 calc(50% - 8px);text-align:center}}

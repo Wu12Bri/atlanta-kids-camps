@@ -75,7 +75,17 @@
     var ev = [];
     (me && me.camps || []).forEach(function (s) {
       var c = byName(s.camp); if (!c) return;
-      (c.sessions || []).forEach(function (x) { ev.push({ type: "session", start: x.start, end: x.end, title: c.name, camp: c }); });
+      if (window.AKCCal) {
+        var hrs = AKCCal.campHours(c);
+        var when = hrs ? AKCCal.fmtTime(hrs.start) + "–" + AKCCal.fmtTime(hrs.end) : "";
+        (c.sessions || []).forEach(function (x) {
+          AKCCal.campDays(x.start, x.end).forEach(function (day) {
+            ev.push({ type: "session", start: day, end: day, title: c.name, time: when, camp: c });
+          });
+        });
+      } else {
+        (c.sessions || []).forEach(function (x) { ev.push({ type: "session", start: x.start, end: x.end, title: c.name, camp: c }); });
+      }
       (c.reg_dates || []).forEach(function (r) { ev.push({ type: "signup", start: r.date, end: r.date, title: r.label + ": " + c.name, camp: c }); });
     });
     var p = planner(), pw = plannerWeeks(p);
@@ -93,7 +103,7 @@
     return d;
   }
   function chip(e, short) {
-    var lbl = e.type === "signup" ? "🔔 " + (short ? e.camp.name : e.title) : e.title;
+    var lbl = e.type === "signup" ? "🔔 " + (short ? e.camp.name : e.title) : e.title + (e.time && !short ? " · " + e.time : "");
     var href = e.camp ? ' href="' + esc(e.camp.source_url) + '" target="_blank" rel="noopener"' : (e.type === "gap" || e.type === "cov" ? ' href="../planner/"' : "");
     return '<a class="ev ev-' + e.type + '"' + href + ' title="' + esc(e.title) + '">' + esc(lbl) + "</a>";
   }
@@ -119,7 +129,7 @@
       // agenda for the month (shown under the grid on phones, where day cells only show coloured marks)
       var mStart = iso(first), mEnd = iso(new Date(Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + 1, 0)));
       var ag = ev.filter(function (e) { return e.start <= mEnd && e.end >= mStart; }).sort(function (a, b) { return a.start < b.start ? -1 : a.start > b.start ? 1 : PRI[a.type] - PRI[b.type]; });
-      html += '<ul class="cal-agenda">' + (ag.length ? ag.map(function (e) { var d1 = D(e.start), d2 = D(e.end); return "<li><span class=\"when\">" + (e.start === e.end ? short(d1) : short(d1) + "–" + short(d2)) + "</span>" + chip(e) + "</li>"; }).join("") : '<li class="small muted">Nothing on your calendar this month.</li>') + "</ul>";
+      html += '<ul class="cal-agenda">' + (ag.length ? ag.map(function (e) { var d1 = D(e.start), d2 = D(e.end); return "<li><span class=\"when\">" + (e.start === e.end ? short(d1) : short(d1) + "–" + short(d2)) + (e.time ? " · " + esc(e.time) : "") + "</span>" + chip(e) + "</li>"; }).join("") : '<li class="small muted">Nothing on your calendar this month.</li>') + "</ul>";
     } else {
       var ms = monday(cursor), me2 = add(ms, 6);
       $("cal-title").textContent = "Week of " + short(ms) + ", " + ms.getUTCFullYear();
@@ -174,16 +184,31 @@
 
   /* ---------- feed / ics ---------- */
   function icsText() {
-    var stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z", L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Atlanta Kids Camps//My camp calendar//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:My camp calendar (Atlanta Kids Camps)"];
-    function e(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
-    function icsFold(l){var o=[],cur="",n=0;Array.from(l).forEach(function(ch){var b=unescape(encodeURIComponent(ch)).length;if(n+b>75){o.push(cur);cur=" ";n=1}cur+=ch;n+=b});o.push(cur);return o.join("\r\n")}
-    events().forEach(function (x, i) {
-      L.push("BEGIN:VEVENT", "UID:acct-" + x.type + "-" + i + "-" + x.start + "@atlantakidscamps.com", "DTSTAMP:" + stamp, "DTSTART;VALUE=DATE:" + x.start.replace(/-/g, ""), "DTEND;VALUE=DATE:" + iso(add(D(x.end), 1)).replace(/-/g, ""),
-        "SUMMARY:" + e(x.type === "session" ? x.title + " (published 2027 dates)" : x.title));
-      if (x.camp) L.push("DESCRIPTION:" + e("From the provider page, checked " + x.camp.last_checked + ". Confirm with the provider."), "URL:" + x.camp.source_url);
-      L.push("END:VEVENT");
+    var C = window.AKCCal;
+    if (!C) return "";
+    var list = [];
+    (me && me.camps || []).forEach(function (s, i) {
+      var c = byName(s.camp); if (!c) return;
+      list = list.concat(C.sessionEvents(c, "acct" + i));
+      (c.reg_dates || []).forEach(function (r, k) {
+        list.push(C.allDaySpan({
+          uid: "acct-signup-" + i + "-" + k + "-" + r.date + "@atlantakidscamps.com",
+          summary: r.label + ": " + c.name,
+          description: "From the provider page, checked " + (c.last_checked || "") + ". Confirm with the provider.",
+          url: c.source_url, start: r.date, end: r.date
+        }));
+      });
     });
-    L.push("END:VCALENDAR"); return L.map(icsFold).join("\r\n") + "\r\n";
+    var p = planner(), pw = plannerWeeks(p);
+    if (p && ((p.covered || []).length || (p.needs && p.needs.age))) {
+      pw.covered.forEach(function (c, k) {
+        list.push(C.allDaySpan({ uid: "acct-cov-" + k + "-" + c.start + "@atlantakidscamps.com", summary: String(c.label || "Covered").slice(0, 60), description: "From your Summer Planner", start: c.start, end: c.end }));
+      });
+      pw.gaps.forEach(function (w) {
+        list.push(C.allDaySpan({ uid: "acct-gap-" + w + "@atlantakidscamps.com", summary: "Gap week: need camp", description: "Open week in your Summer Planner", start: w, end: iso(add(D(w), 4)) }));
+      });
+    }
+    return C.renderIcs(list, { calname: "My camp calendar (Atlanta Kids Camps)", prodid: "-//Atlanta Kids Camps//My camp calendar//EN", refresh: true });
   }
   $("ics-dl").onclick = function () {
     var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([icsText()], { type: "text/calendar" })); a.download = "my-camp-calendar.ics";

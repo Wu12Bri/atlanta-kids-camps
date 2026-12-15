@@ -72,7 +72,7 @@ function evaluate(c,wk){var n=st.needs,why=[],unk=[];
   if(sess)why.push("2027 session "+range(D(sess.start),D(sess.end)));
   if(n.max!==""){if(c.price_low==null)unk.push("price not listed");else if(c.price_low>+n.max)return null;else why.push("from $"+c.price_low)}
   return{c:c,why:why,unk:unk,ok:!unk.length}}
-function li(r){return '<li><a href="'+esc(r.c.source_url)+'" target="_blank" rel="noopener">'+esc(r.c.name)+'</a><span class="why'+(r.ok?"":" maybe")+'">'+(r.ok?"matches: ":"possible: ")+esc(r.why.join(", "))+(r.unk.length?" · "+esc(r.unk.join("; ")):"")+'</span></li>'}
+function li(r){var invite=r.c.slug?' · <a href="../camps/'+esc(r.c.slug)+'/#week-cal">Invite friends</a>':'';return '<li><a href="'+esc(r.c.source_url)+'" target="_blank" rel="noopener">'+esc(r.c.name)+'</a>'+invite+'<span class="why'+(r.ok?"":" maybe")+'">'+(r.ok?"matches: ":"possible: ")+esc(r.why.join(", "))+(r.unk.length?" · "+esc(r.unk.join("; ")):"")+'</span></li>'}
 var lastGaps=[];
 function render(){var html="",gaps=0,covd=0,withMatch=0;lastGaps=[];
   WEEKS.forEach(function(wk,i){var cv=coverage(wk),cls=cv.n===5?"cov":cv.n>0?"part gap":"gap",lab=range(wk.mon,wk.fri);
