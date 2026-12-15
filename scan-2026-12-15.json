@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-15",
+ "zone": "America/New_York",
+ "live_baseline_commit": "7c3634e",
+ "listings_before": 148,
+ "listings_after": 148,
+ "new_or_changed": [
+  {
+   "name": "Brittany Leazer Productions Theatre Camps (East Cobb)",
+   "change": "Registration for the 2027 summer camps is now open. The official camps page dropped 'Registration for all 2027 summer camps opens on Monday, December 14, 2026.' and added 'Details & Registration' links plus a CAMPS menu. The linked camp pages have Register Now / Register in TeamSnap buttons that lead to TeamSnap registration forms (Frozen KIDS, Alice in Wonderland JR, Triple Threat Elementary and MS: The Greatest Show). The June camps are now listed as June 7-12 and June 14-19, 2027 (were June 7-11 and June 14-18); the schedules show rehearsals Monday-Friday and performances Friday and Saturday.",
+   "source_url": "https://www.brittanyleazerproductions.com/copy-of-east-cobb-theatrical-501c3"
+  },
+  {
+   "name": "Atlanta International School Summer Camps (including language camps)",
+   "change": "The old URL now redirects to /community/summer-camps-2027, which shows the full 2027 schedule (Week 1 June 14-17 through Week 8 August 2-6, 2027) and links Rising 4K-5K and Rising 5K-Grade 10 registration to Veracross 2027 summer camp registration pages. On Dec 14 the page said 2027 camps would be announced and open for registration in January. No registration-open date is posted.",
+   "source_url": "https://www.aischool.org/community/summer-camps-2027"
+  },
+  {
+   "name": "McCleskey-East Cobb, Northeast Cobb and Cherokee Outdoor YMCA day/specialty camps",
+   "change": "The camp overview page headings now read '2027 Summer Day Camp' (they read '2026' on Dec 14). The weekly theme lists (Week 0 May 24-28 through Week 9 July 26-30) were already on the pages and are unchanged, and are now recorded as 2027 sessions. The YMCA day camp page still says the on-sale date for 2027 Y Day Camp is coming soon.",
+   "source_url": "https://www.ymcaatlanta.org/mccleskey-east-cobb-y-camp-overview"
+  },
+  {
+   "name": "Atlanta Botanical Garden Winter Break Garden Camps",
+   "change": "Jan 4, 2027 (Let It Snow!) is now marked SOLD OUT with Join the Waitlist. Dec 29 still shows registration buttons; deadline Dec 16.",
+   "source_url": "https://atlantabg.org/classes-education/garden-camps/"
+  }
+ ],
+ "announced_openings_checked": [
+  "Jitterbug: page identical to Dec 14; spring 2027 camp registration opens Wednesday, December 16 at 10am.",
+  "Fernbank: still '2027 Camps Coming soon! Look out for more information on 12/15.' on /camps and /learn/community-programs/fernbank-camps/ (checked morning of Dec 15)."
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: identical to Dec 14. 2027 golf not announced (Introductory Golf Camp 2026, Registration: FULL). Special Needs Bowling (Shine): Registration CLICK HERE, season January-February. Spring: Upward Baseball and Softball NOW OPEN!, Volleyball CLICK HERE, Special Needs Basketball opens in January."
+ ]
+}
