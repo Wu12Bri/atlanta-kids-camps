@@ -175,14 +175,15 @@
   /* ---------- feed / ics ---------- */
   function icsText() {
     var stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z", L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Atlanta Kids Camps//My camp calendar//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:My camp calendar (Atlanta Kids Camps)"];
-    function e(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n"); }
+    function e(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+    function icsFold(l){var o=[],cur="",n=0;Array.from(l).forEach(function(ch){var b=unescape(encodeURIComponent(ch)).length;if(n+b>75){o.push(cur);cur=" ";n=1}cur+=ch;n+=b});o.push(cur);return o.join("\r\n")}
     events().forEach(function (x, i) {
       L.push("BEGIN:VEVENT", "UID:acct-" + x.type + "-" + i + "-" + x.start + "@atlantakidscamps.com", "DTSTAMP:" + stamp, "DTSTART;VALUE=DATE:" + x.start.replace(/-/g, ""), "DTEND;VALUE=DATE:" + iso(add(D(x.end), 1)).replace(/-/g, ""),
         "SUMMARY:" + e(x.type === "session" ? x.title + " (published 2027 dates)" : x.title));
       if (x.camp) L.push("DESCRIPTION:" + e("From the provider page, checked " + x.camp.last_checked + ". Confirm with the provider."), "URL:" + x.camp.source_url);
       L.push("END:VEVENT");
     });
-    L.push("END:VCALENDAR"); return L.join("\r\n") + "\r\n";
+    L.push("END:VCALENDAR"); return L.map(icsFold).join("\r\n") + "\r\n";
   }
   $("ics-dl").onclick = function () {
     var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([icsText()], { type: "text/calendar" })); a.download = "my-camp-calendar.ics";

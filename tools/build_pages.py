@@ -63,11 +63,24 @@ def fmt_range(a, b):
     if x == y: return f"{x:%a %b} {x.day}, {x.year}"
     if x.month == y.month: return f"{x:%b} {x.day}–{y.day}, {y.year}"
     return f"{x:%b} {x.day} – {y:%b} {y.day}, {y.year}"
+_GTIME = re.compile(r"\b(noon|(\d{1,2})(?::(\d{2}))?\s?([ap])\.?m\.?)(?![a-z])", re.I)
 def gcal(c, r):
-    d = datetime.date.fromisoformat(r["date"]); d2 = d + datetime.timedelta(days=1)
+    """Google Calendar template link for one registration date, or None once that date has passed.
+    A time in the label ("10 a.m.", "noon") makes a 30-minute America/New_York event; otherwise all-day
+    (end date exclusive, so +1 day)."""
     from urllib.parse import quote
+    d = datetime.date.fromisoformat(r["date"])
+    if d < datetime.date.today(): return None
+    m = _GTIME.search(r["label"])
+    if m:
+        if m.group(1).lower() == "noon": h, mi = 12, 0
+        else: h, mi = int(m.group(2)) % 12 + (12 if m.group(4).lower() == "p" else 0), int(m.group(3) or 0)
+        a = datetime.datetime(d.year, d.month, d.day, h, mi); b = a + datetime.timedelta(minutes=30)
+        dates = f"{a:%Y%m%dT%H%M%S}/{b:%Y%m%dT%H%M%S}&ctz=America/New_York"
+    else:
+        dates = f"{d:%Y%m%d}/{d + datetime.timedelta(days=1):%Y%m%d}"
     return ("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + quote(f'{c["name"]}: {r["label"]}') +
-            f"&dates={d:%Y%m%d}/{d2:%Y%m%d}&details=" + quote(f'{c["registration"]}\nOfficial page: {c["source_url"]}\nWe don’t hold spots; register with the camp.'))
+            f"&dates={dates}&details=" + quote(f'{c["registration"]}\nOfficial page: {c["source_url"]}\nWe don’t hold spots; register with the camp.'))
 def camp_ld(c, url, crumbs):
     graph = [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
              {"@type": "WebPage", "@id": url, "url": url, "name": c["name"], "dateModified": c["last_checked"], "isPartOf": {"@type": "WebSite", "name": "Atlanta Kids Camps", "url": BASE + "/"}}]
@@ -127,7 +140,7 @@ def camp_page(c, dialog):
     reg = e(c["registration"])
     if c.get("reg_dates"):
         reg += '<ul class="sessions">' + "".join(
-            f'<li><strong>{e(fmt_range(r["date"], r["date"]))}</strong>: {e(r["label"])} · <a href="{e(gcal(c, r))}" target="_blank" rel="noopener">Add to Google Calendar</a></li>'
+            f'<li><strong>{e(fmt_range(r["date"], r["date"]))}</strong>: {e(r["label"])}' + (f' · <a href="{e(g)}" target="_blank" rel="noopener">Add to Google Calendar</a>' if (g := gcal(c, r)) else " (passed)") + '</li>'
             for r in c["reg_dates"]) + "</ul>"
     rows.append(("Sign-up", reg))
     rows.append(("Official page", f'<a href="{e(c["source_url"])}" target="_blank" rel="noopener">{e(re.sub(r"^https?://(www\\.)?", "", c["source_url"]).split("/")[0])} ↗</a>'))

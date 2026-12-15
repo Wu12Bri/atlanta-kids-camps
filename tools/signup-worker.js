@@ -515,7 +515,11 @@ async function handleMe(req, env, url, a, body) {
 function icsEsc(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
 function icsDay(iso) { return iso.replace(/-/g, ""); }
 function nextDay(iso) { const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); }
-function fold(line) { const out = []; while (line.length > 74) { out.push(line.slice(0, 74)); line = " " + line.slice(74); } out.push(line); return out.join("\r\n"); }
+function fold(line) { // RFC 5545: lines <= 75 octets (UTF-8), continuation lines start with one space; never split a character
+  const enc = new TextEncoder(), out = []; let cur = "", n = 0;
+  for (const ch of line) { const b = enc.encode(ch).length; if (n + b > 75) { out.push(cur); cur = " "; n = 1; } cur += ch; n += b; }
+  out.push(cur); return out.join("\r\n");
+}
 function plannerGaps(pl) {
   const cov = (pl && Array.isArray(pl.covered)) ? pl.covered.filter((c) => c && /^\d{4}-\d\d-\d\d$/.test(c.start) && /^\d{4}-\d\d-\d\d$/.test(c.end)) : [];
   const gaps = [];
