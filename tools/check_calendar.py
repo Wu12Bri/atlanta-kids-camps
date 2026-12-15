@@ -208,6 +208,26 @@ def main():
     long = cw.event_description({"name": "X", "last_checked": "2026-12-15", "source_url": "https://example.com/" + ("a" * 180), "hours_start": None, "hours_end": None}, False, "2027-06-14")
     if len(long.encode()) < 80:
         bad.append(("fold", "description unexpectedly short"))
+    # Invite friends points at the separate live site, with week only when a date is chosen.
+    invite_js = subprocess.run(
+        ["node", "--input-type=module", "-e",
+         'import { inviteUrl } from "./calendar.js";'
+         'const a = inviteUrl("school-of-rock-east-cobb-music-camps", "2027-06-21");'
+         'const b = inviteUrl("school-of-rock-east-cobb-music-camps", "");'
+         'if (a !== "https://akc-invites.atlantakidscamps.workers.dev/new?camp=school-of-rock-east-cobb-music-camps&week=2027-06-21") process.exit(2);'
+         'if (b !== "https://akc-invites.atlantakidscamps.workers.dev/new?camp=school-of-rock-east-cobb-music-camps") process.exit(3);'
+         'process.stdout.write(a + "\\n" + b);'],
+        cwd=R, capture_output=True, text=True)
+    if invite_js.returncode != 0:
+        bad.append(("invite", invite_js.stderr or invite_js.stdout or "invite url"))
+    else:
+        lines = invite_js.stdout.splitlines()
+        py_a = cw.invite_url("school-of-rock-east-cobb-music-camps", "2027-06-21")
+        py_b = cw.invite_url("school-of-rock-east-cobb-music-camps", None)
+        if lines[0] != py_a or lines[1] != py_b:
+            bad.append(("invite", f"py/js mismatch {py_a} {py_b} vs {lines}"))
+        if "week=" in py_b:
+            bad.append(("invite", "week param present when no week"))
     print(f"problems: {len(bad)}")
     for b in bad[:40]:
         print(" ", b)

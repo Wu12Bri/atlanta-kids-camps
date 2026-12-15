@@ -108,33 +108,24 @@ def week_section(c):
     }
     raw = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     first = cw.google_url(c, weeks[0])
+    invite = cw.invite_url(c["slug"], weeks[0]["start"])
     caveat_html = f'<p class="small" id="week-hours-caveat">{e(caveat)}</p>' if caveat else ""
     return (
         '<section class="week-cal" id="week-cal" aria-labelledby="week-cal-h">'
         '<h2 id="week-cal-h">Add a week to your calendar</h2>'
         '<p class="small">Pick a published camp week. The days are the weekdays inside that session (weekends are not included). Times are the camp’s published hours, in Eastern time.</p>'
         f'<p class="small" id="week-hours-note">{e(note)}</p>{caveat_html}{static}'
-        '<noscript><p class="small">Each Google Calendar link above works without JavaScript. Downloading an .ics file and Invite friends need JavaScript.</p></noscript>'
+        '<noscript><p class="small">Each Google Calendar link above works without JavaScript. Choosing another week and downloading an .ics file need JavaScript. Invite friends uses the first week listed until then.</p></noscript>'
         '<div class="week-tools" hidden>'
         '<label for="week-pick">Week</label>'
         f'<select id="week-pick">{opts}</select>'
+        '</div>'
         '<div class="card-actions">'
         f'<a class="btn sm" id="week-gcal" href="{e(first)}" target="_blank" rel="noopener">Google Calendar</a>'
         '<button type="button" class="btn sm ghost" id="week-ics">Apple / Outlook (.ics)</button>'
-        '<button type="button" class="btn sm ghost" id="week-invite">Invite friends</button>'
+        f'<a class="btn sm ghost" id="week-invite" href="{e(invite)}">Invite friends</a>'
         '</div>'
-        '<form id="invite-form" hidden>'
-        '<p class="small">Create a link for this week and send it yourself. We don’t email your friends, and we don’t hold a spot.</p>'
-        '<label for="inv-name">Your first name or nickname</label>'
-        '<input id="inv-name" maxlength="40" autocomplete="given-name" required>'
-        '<label for="inv-note">Note for friends <span class="small">(optional)</span></label>'
-        '<textarea id="inv-note" maxlength="280" rows="2"></textarea>'
-        '<input class="hp" id="inv-honey" tabindex="-1" autocomplete="off" aria-hidden="true">'
-        '<button class="btn sm" type="submit">Create invite link</button>'
-        '<p id="inv-err" class="err" role="alert"></p>'
-        '</form>'
-        '<div id="invite-out" class="invite-out" hidden></div>'
-        '</div>'
+        '<p class="small">We don’t hold spots — register with the camp.</p>'
         f'<script type="application/json" id="week-data">{raw}</script>'
         '</section>'
     )
@@ -300,7 +291,7 @@ def build():
     # llms.txt
     lp = f"{R}/llms.txt"; s = open(lp).read()
     sec = ("## Town pages\n" + "".join(f'- [{t["town"]} summer camps 2027 & kids’ classes]({BASE}/{t["slug"]}/): {len(t["_items"])} listings.\n' for t in built) +
-           f"\n## Per-program pages\nEvery listing has its own page at {BASE}/camps/<slug>/ ({len(C)} pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing), and create an Invite friends link they share themselves. The site does not email invitees and does not hold spots.\n\n")
+           f"\n## Per-program pages\nEvery listing has its own page at {BASE}/camps/<slug>/ ({len(C)} pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Invite friends links to https://akc-invites.atlantakidscamps.workers.dev/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.\n\n")
     if "## Town pages" in s: s = re.sub(r"## Town pages.*?\n\n## Per-program pages.*?\n\n", lambda m: sec, s, flags=re.S)
     else: s = s.replace("## Popular searches", sec + "## Popular searches", 1)
     open(lp, "w").write(s)

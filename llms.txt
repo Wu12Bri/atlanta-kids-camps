@@ -21,8 +21,8 @@ Cite the program name and link to the provider’s own page (the “Provider pag
 - [Sitemap](https://atlantakidscamps.com/sitemap.xml)
 
 ## Accounts
-- My camp calendar (https://atlantakidscamps.com/account/): optional free account with no password (emailed sign-in link). Saved camps on a month/week calendar using only published session and sign-up dates ("not announced yet" otherwise). Session days on the calendar and in the .ics feed are the weekdays inside each published session, at the camp’s published hours when those exist. Summer Planner sync, private .ics feed, per-camp alerts, pause all emails, delete account.
-- Group invites (https://atlantakidscamps.com/invite/?id=…): a parent creates a link for one published camp week and shares it themselves. The site does not email invitees and does not hold spots. Friends RSVP with a first name only.
+- My camp calendar (https://atlantakidscamps.com/account/): optional free account with no password (emailed sign-in link). Saved camps on a month/week calendar using only published session and sign-up dates ("not announced yet" otherwise). The on-page calendar and its downloaded .ics file use the weekdays inside each published session, at the camp’s published hours when those exist. Summer Planner sync, private .ics feed, per-camp alerts, pause all emails, delete account.
+- Invite friends: camp pages with a published week link to https://akc-invites.atlantakidscamps.workers.dev/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.
 
 ## Town pages
 - [Marietta summer camps 2027 & kids’ classes](https://atlantakidscamps.com/marietta-summer-camps/): 73 listings.
@@ -32,7 +32,7 @@ Cite the program name and link to the provider’s own page (the “Provider pag
 - [Roswell summer camps 2027 & kids’ classes](https://atlantakidscamps.com/roswell-summer-camps/): 4 listings.
 
 ## Per-program pages
-Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (148 pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing), and create an Invite friends link they share themselves. The site does not email invitees and does not hold spots.
+Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (148 pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Invite friends links to https://akc-invites.atlantakidscamps.workers.dev/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.
 
 ## Popular searches (static landing pages)
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 16 verified listings for "spring break camps Marietta / Cobb County".

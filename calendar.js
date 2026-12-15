@@ -1,8 +1,7 @@
 /**
- * Camp-week calendar helpers shared by camp pages, the invite page, My camp calendar,
- * and the signup Worker (imported; bundled by wrangler). No dates or hours are invented:
- * days are the weekdays inside a published session, and times are hours_start/hours_end
- * only when both are real HH:MM values.
+ * Camp-week calendar helpers for camp pages and My camp calendar (static asset).
+ * No dates or hours are invented: days are the weekdays inside a published session,
+ * and times are hours_start/hours_end only when both are real HH:MM values.
  */
 const HOURS_MISSING = "Hours not posted yet — check with the camp";
 const NO_SPOTS = "Atlanta Kids Camps doesn’t hold spots — each family registers directly with the camp.";
@@ -274,17 +273,11 @@ export function allDaySpan(fields) {
     end: fields.end || fields.start,
   };
 }
-export function apiBase() {
-  const cfg = (typeof window !== "undefined" && window.SITE_CONFIG) || {};
-  let base = String(cfg.signupEndpoint || "").replace(/\/$/, "");
-  try {
-    const host = location.hostname;
-    if ((host === "localhost" || host === "127.0.0.1")) {
-      const o = localStorage.getItem("akc_api_override") || "";
-      if (/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o)) base = o.replace(/\/$/, "");
-    }
-  } catch (e) { /* private mode */ }
-  return base;
+export function inviteUrl(slug, weekStart) {
+  const q = new URLSearchParams();
+  if (slug) q.set("camp", slug);
+  if (weekStart && /^\d{4}-\d{2}-\d{2}$/.test(weekStart)) q.set("week", weekStart);
+  return "https://akc-invites.atlantakidscamps.workers.dev/new?" + q.toString();
 }
 function todayIso() {
   const d = new Date();
@@ -311,6 +304,8 @@ function bootCampPage() {
   const stat = section.querySelector(".week-static");
   if (!camp.weeks.length) {
     if (tools) tools.hidden = true;
+    const invite = document.getElementById("week-invite");
+    if (invite) invite.href = inviteUrl(camp.slug, "");
     return;
   }
   if (stat) stat.hidden = true;
@@ -325,10 +320,12 @@ function bootCampPage() {
     });
   }
   const gcal = document.getElementById("week-gcal");
-  function current() { return camp.weeks.find((w) => w.start === (sel && sel.value)) || camp.weeks[0]; }
+  const invite = document.getElementById("week-invite");
+  function current() { return camp.weeks.find((w) => w.start === (sel && sel.value)) || null; }
   function sync() {
     const w = current();
     if (gcal && w) gcal.href = googleUrl(camp, w);
+    if (invite) invite.href = inviteUrl(camp.slug, w ? w.start : "");
   }
   if (sel) sel.addEventListener("change", sync);
   sync();
@@ -339,102 +336,12 @@ function bootCampPage() {
     const ev = eventForWeek(camp, w);
     dl((camp.slug || "camp") + "-" + w.start + ".ics", renderIcs([ev], { calname: camp.name }));
   });
-  const form = document.getElementById("invite-form");
-  const inviteBtn = document.getElementById("week-invite");
-  const out = document.getElementById("invite-out");
-  const err = document.getElementById("inv-err");
-  if (inviteBtn && form) inviteBtn.addEventListener("click", () => { form.hidden = false; const n = document.getElementById("inv-name"); if (n) n.focus(); });
-  if (form) form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    if (err) err.textContent = "";
-    const w = current();
-    const name = (document.getElementById("inv-name").value || "").trim();
-    const note = (document.getElementById("inv-note").value || "").trim();
-    const honey = (document.getElementById("inv-honey") || {}).value || "";
-    if (!name) { if (err) err.textContent = "Add a first name or nickname."; return; }
-    const base = apiBase();
-    if (!base) { if (err) err.textContent = "Invite links aren’t available yet."; return; }
-    const headers = { "Content-Type": "application/json", Accept: "application/json" };
-    try { const s = localStorage.getItem("akc_session"); if (s) headers.Authorization = "Bearer " + s; } catch (e2) {}
-    const btn = form.querySelector("button[type=submit]");
-    if (btn) btn.disabled = true;
-    try {
-      const r = await fetch(base + "/invites", {
-        method: "POST", headers, credentials: "omit",
-        body: JSON.stringify({ camp_slug: camp.slug, week_start: w.start, organizer_name: name, note, _honey: honey }),
-      });
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok || !j.url) { if (err) err.textContent = j.error || "Couldn’t create the invite. Try again."; return; }
-      showInviteResult(out, j);
-      form.hidden = true;
-    } catch (e3) {
-      if (err) err.textContent = "Couldn’t reach the invite service. Try again.";
-    } finally { if (btn) btn.disabled = false; }
-  });
-}
-function showInviteResult(out, j) {
-  if (!out) return;
-  out.hidden = false;
-  out.replaceChildren();
-  const p = document.createElement("p");
-  p.textContent = "Share this link yourself. We don’t email anyone.";
-  out.appendChild(p);
-  addLinkRow(out, "Invite link", j.url, true);
-  const warn = document.createElement("p");
-  warn.className = "small";
-  warn.textContent = "Save this private manage link. It’s the only way to see who’s in, remove someone, or close the invite. Don’t share it with the group.";
-  out.appendChild(warn);
-  addLinkRow(out, "Private manage link", j.manage_url, false);
-  if (j.expires_on) {
-    const ex = document.createElement("p");
-    ex.className = "small";
-    ex.textContent = "The invite expires on " + j.expires_on + " (30 days after the camp week ends).";
-    out.appendChild(ex);
-  }
-}
-function addLinkRow(out, label, url, share) {
-  const lab = document.createElement("label");
-  lab.textContent = label;
-  const input = document.createElement("input");
-  input.readOnly = true;
-  input.value = url;
-  input.addEventListener("focus", () => input.select());
-  const row = document.createElement("div");
-  row.className = "card-actions";
-  const copy = document.createElement("button");
-  copy.type = "button";
-  copy.className = "btn sm ghost";
-  copy.textContent = "Copy link";
-  copy.addEventListener("click", () => {
-    const done = () => { copy.textContent = "Copied"; setTimeout(() => { copy.textContent = "Copy link"; }, 1500); };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, () => { input.select(); done(); });
-    else { input.select(); document.execCommand("copy"); done(); }
-  });
-  row.append(copy);
-  if (share) {
-    const sh = document.createElement("button");
-    sh.type = "button";
-    sh.className = "btn sm ghost";
-    sh.textContent = "Share";
-    sh.addEventListener("click", async () => {
-      if (navigator.share) {
-        try { await navigator.share({ title: "Camp week", text: "Want to do this camp week together?", url }); return; } catch (e) { if (e && e.name === "AbortError") return; }
-      }
-      copy.click();
-    });
-    const sms = document.createElement("a");
-    sms.className = "btn sm ghost";
-    sms.textContent = "Text the link";
-    sms.href = "sms:?&body=" + encodeURIComponent("Want to do this camp week together? " + url);
-    row.append(sh, sms);
-  }
-  out.append(lab, input, row);
 }
 
 const api = {
   HOURS_MISSING, NO_SPOTS, addIsoDays, validHours, campHours, campDays, bydayList, groupWeeks, weeksForSessions,
-  fmtTime, fmtRange, daySpanLabel, hoursCaveat, eventDescription, googleUrl, icsEscape, foldLine, icsStamp,
-  veventLines, renderIcs, sessionEvents, eventForWeek, allDaySpan, apiBase, VTIMEZONE,
+  fmtTime, fmtRange, daySpanLabel, hoursCaveat, eventDescription, googleUrl, inviteUrl, icsEscape, foldLine, icsStamp,
+  veventLines, renderIcs, sessionEvents, eventForWeek, allDaySpan, VTIMEZONE,
 };
 if (typeof window !== "undefined") {
   window.AKCCal = api;

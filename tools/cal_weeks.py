@@ -163,6 +163,15 @@ def event_description(camp, timed, first_day):
     return " ".join(parts)
 
 
+INVITE_NEW = "https://akc-invites.atlantakidscamps.workers.dev/new"
+
+def invite_url(slug, week=None):
+    """Link to the separate invite site. Omit week when it is not a real ISO date."""
+    q = "camp=" + quote(slug or "", safe="")
+    if isinstance(week, str) and len(week) == 10 and week[4] == "-" and week[7] == "-":
+        q += "&week=" + quote(week, safe="")
+    return INVITE_NEW + "?" + q
+
 def _enc(s):
     return quote(s, safe=_SAFE)
 

@@ -1,5 +1,3 @@
-import { sessionEvents, allDaySpan, veventLines, weeksForSessions, campHours, addIsoDays, HOURS_MISSING, VTIMEZONE } from "../calendar.js";
-
 /**
  * Cloudflare Worker: public signup / preferences / unsubscribe → Resend Contacts.
  * Secrets: RESEND_API_KEY
@@ -29,14 +27,8 @@ import { sessionEvents, allDaySpan, veventLines, weeksForSessions, campHours, ad
  *   POST /me/alerts {area, activities[], seasons}     signed-in preference change
  *   POST /me/pause {paused}         pause / resume all email
  *   POST /me/delete                 deletes D1 rows + the Resend contact
- *   GET  /ics/<token>.ics           private calendar feed (published dates only; sessions are weekday events)
- * Group invites (no email is sent; parents share the link themselves):
- *   POST /invites                   {camp_slug, week_start, organizer_name, note?} → {id, url, manage_url}
- *   GET  /invites/:id               public invite (first names only)
- *   POST /invites/:id/rsvp          {name, status: in|maybe|out, kids?}
- *   GET  /invites/:id/manage        header X-Manage-Token
- *   POST /invites/:id/manage        {token, action: close|remove, rsvp_id?}
- * Binding: DB (D1 akc-accounts). Sessions, sign-in nonces, and invite manage tokens are stored only as SHA-256 hashes.
+ *   GET  /ics/<token>.ics           private calendar feed (published dates only)
+ * Binding: DB (D1 akc-accounts). Sessions and sign-in nonces are stored only as SHA-256 hashes.
  * Preference changes / unsubscribes through POST / now need the signed token (t) from an email link
  * or a signed-in session for the same address; anonymous repeat signups never overwrite a contact.
  */
@@ -71,11 +63,11 @@ const MAX_FIELD = 200;
 
 function corsHeaders(req) {
   const origin = req.headers.get("Origin") || "";
-  const allow = origin && originAllowed(origin) ? origin : "https://atlantakidscamps.com";
+  const allow = ALLOWED_ORIGINS.has(origin) ? origin : "https://atlantakidscamps.com";
   return {
     "Access-Control-Allow-Origin": allow,
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type, Accept, Authorization, X-Manage-Token",
+    "Access-Control-Allow-Headers": "Content-Type, Accept, Authorization",
     "Access-Control-Max-Age": "86400",
     Vary: "Origin",
   };
@@ -86,12 +78,6 @@ function json(req, obj, status) {
     status,
     headers: { ...corsHeaders(req), "Content-Type": "application/json" },
   });
-}
-
-function originAllowed(origin) {
-  if (!origin) return true;
-  if (ALLOWED_ORIGINS.has(origin)) return true;
-  return /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
 }
 
 function clientIp(req) {
@@ -514,7 +500,6 @@ async function handleMe(req, env, url, a, body) {
       if (!r.ok && r.status !== 404) return json(req, { error: "couldn't delete the email contact; nothing was deleted, please try again" }, 502);
       resend = "deleted";
     }
-    try { await env.DB.prepare("UPDATE invites SET account_id = NULL WHERE account_id = ?").bind(a.id).run(); } catch { /* invites table may not be migrated yet */ }
     const out = await env.DB.batch([
       env.DB.prepare("DELETE FROM saved_camps WHERE account_id = ?").bind(a.id),
       env.DB.prepare("DELETE FROM sessions WHERE account_id = ?").bind(a.id),
@@ -527,6 +512,8 @@ async function handleMe(req, env, url, a, body) {
 }
 
 // ---- private .ics feed: saved camps' published session dates + sign-up dates, plus Planner gap weeks
+function icsEsc(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+function icsDay(iso) { return iso.replace(/-/g, ""); }
 function nextDay(iso) { const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); }
 function fold(line) { // RFC 5545: lines <= 75 octets (UTF-8), continuation lines start with one space; never split a character
   const enc = new TextEncoder(), out = []; let cur = "", n = 0;
@@ -548,47 +535,29 @@ async function handleIcs(env, token) {
   if (!a) return new Response("Not found", { status: 404 });
   const saved = (await env.DB.prepare("SELECT camp FROM saved_camps WHERE account_id = ?").bind(a.id).all()).results || [];
   const camps = (await siteCamps()) || [];
-  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
   const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Atlanta Kids Camps//My camp calendar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:My camp calendar (Atlanta Kids Camps)", "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"];
-  const events = [];
+  const ev = (uid, start, endIncl, summary, desc, link) => {
+    L.push("BEGIN:VEVENT", "UID:" + uid + "@atlantakidscamps.com", "DTSTAMP:" + stamp, "DTSTART;VALUE=DATE:" + icsDay(start), "DTEND;VALUE=DATE:" + icsDay(nextDay(endIncl)), fold("SUMMARY:" + icsEsc(summary)));
+    if (desc) L.push(fold("DESCRIPTION:" + icsEsc(desc)));
+    if (link) L.push(fold("URL:" + link));
+    L.push("TRANSP:TRANSPARENT", "END:VEVENT");
+  };
   let i = 0;
   for (const s of saved) {
     const c = camps.find((x) => x.name === s.camp);
     if (!c) continue;
     i++;
-    const prefix = "s" + i + "-" + a.ics_token.slice(0, 6);
-    for (const sev of sessionEvents(c, prefix)) events.push(sev);
-    for (const r of c.reg_dates || []) {
-      events.push(allDaySpan({
-        uid: "r" + i + "-" + r.date + "-" + a.ics_token.slice(0, 6) + "@atlantakidscamps.com",
-        summary: r.label + ": " + c.name,
-        description: (c.registration || "") + " (checked " + c.last_checked + ")",
-        url: c.source_url, start: r.date, end: r.date,
-      }));
-    }
+    for (const se of c.sessions || []) ev("s" + i + "-" + se.start + "-" + a.ics_token.slice(0, 6), se.start, se.end, c.name + " (published 2027 dates)", "Dates from the provider page, checked " + c.last_checked + ". Confirm with the provider.", c.source_url);
+    for (const r of c.reg_dates || []) ev("r" + i + "-" + r.date + "-" + a.ics_token.slice(0, 6), r.date, r.date, r.label + ": " + c.name, (c.registration || "") + " (checked " + c.last_checked + ")", c.source_url);
   }
   let pl = null;
   try { pl = a.planner ? JSON.parse(a.planner) : null; } catch {}
   if (pl) {
     const g = plannerGaps(pl);
-    g.covered.forEach((c, k) => events.push(allDaySpan({
-      uid: "cov" + k + "-" + c.start + "-" + a.ics_token.slice(0, 6) + "@atlantakidscamps.com",
-      summary: String(c.label || "Covered").slice(0, 60),
-      description: "From your Summer Planner",
-      start: c.start, end: c.end,
-    })));
-    g.gaps.forEach((w) => events.push(allDaySpan({
-      uid: "gap-" + w + "-" + a.ics_token.slice(0, 6) + "@atlantakidscamps.com",
-      summary: "Gap week: need camp",
-      description: "Open week in your Summer Planner: " + SITE + "/planner/",
-      start: w, end: nextDay(nextDay(nextDay(nextDay(w)))).slice(0, 10),
-    })));
+    g.covered.forEach((c, k) => ev("cov" + k + "-" + c.start + "-" + a.ics_token.slice(0, 6), c.start, c.end, String(c.label || "Covered").slice(0, 60), "From your Summer Planner", ""));
+    g.gaps.forEach((w) => ev("gap-" + w + "-" + a.ics_token.slice(0, 6), w, nextDay(nextDay(nextDay(nextDay(w)))).slice(0, 10), "Gap week: need camp", "Open week in your Summer Planner: " + SITE + "/planner/", ""));
   }
-  if (events.some((ev) => ev.kind !== "span" && ev.hoursStart && ev.hoursEnd)) {
-    L.push("X-WR-TIMEZONE:America/New_York");
-    for (const line of VTIMEZONE) L.push(line);
-  }
-  for (const ev of events) for (const line of veventLines(ev, stamp)) L.push(fold(line));
   L.push("END:VCALENDAR");
   return new Response(L.join("\r\n") + "\r\n", { status: 200, headers: { "Content-Type": "text/calendar; charset=utf-8", "Cache-Control": "private, max-age=600", "Content-Disposition": 'inline; filename="my-camp-calendar.ics"', "X-Robots-Tag": "noindex" } });
 }
@@ -610,239 +579,6 @@ async function routeAccounts(req, env, url) {
   return handleMe(req, env, url, a, body);
 }
 
-function inviteJson(req, obj, status = 200) {
-  return new Response(JSON.stringify(obj), {
-    status,
-    headers: { ...corsHeaders(req), "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
-  });
-}
-function todayInNewYork() {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
-}
-function siteBase(req) {
-  const origin = req.headers.get("Origin") || "";
-  if (/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin)) return origin;
-  return SITE;
-}
-function cleanPersonName(v) {
-  const s = String(v == null ? "" : v).replace(/[\u0000-\u001f]/g, " ").replace(/\s+/g, " ").trim();
-  if (s.length < 1 || s.length > 40) return null;
-  if (s.includes("@")) return null;
-  if ((s.match(/\d/g) || []).length >= 7) return null;
-  return s;
-}
-function cleanNote(v) {
-  if (v == null || !String(v).trim()) return "";
-  const s = String(v).replace(/\u0000/g, "").replace(/\r\n/g, "\n").trim();
-  if (s.length > 280) return null;
-  return s;
-}
-function cleanKids(v) {
-  if (v == null || v === "") return null;
-  const n = Number(v);
-  if (!Number.isInteger(n) || n < 1 || n > 12) return undefined;
-  return n;
-}
-function safeHttps(u) {
-  if (typeof u !== "string" || u.length > 500 || !/^https:\/\/[^\s<>]+$/.test(u)) return "";
-  return u;
-}
-function clipText(v, n) {
-  const s = String(v == null ? "" : v).replace(/\s+/g, " ").trim();
-  return s.length > n ? s.slice(0, n - 1) + "…" : s;
-}
-async function inviteRateOk(env, req, kind, limit, windowSec) {
-  const ipHash = await sha256hex("akc-invite-ip-v1:" + clientIp(req));
-  const t = nowSec();
-  const row = await env.DB.prepare("SELECT COUNT(*) AS n FROM invite_rate WHERE ip_hash = ? AND kind = ? AND at > ?").bind(ipHash, kind, t - windowSec).first();
-  if (row && Number(row.n) >= limit) return false;
-  await env.DB.prepare("INSERT INTO invite_rate (ip_hash, kind, at) VALUES (?, ?, ?)").bind(ipHash, kind, t).run();
-  if (Math.random() < 0.05) await env.DB.prepare("DELETE FROM invite_rate WHERE at < ?").bind(t - 172800).run();
-  return true;
-}
-async function campBySlug(slug) {
-  const camps = await siteCamps();
-  if (!camps) return null;
-  return camps.find((c) => c.slug === slug) || undefined;
-}
-function inviteView(row, rsvps, manage) {
-  const days = JSON.parse(row.days);
-  const byday = JSON.parse(row.byday);
-  const hours = !!(row.hours_start && row.hours_end);
-  return {
-    id: row.id,
-    camp_name: row.camp_name,
-    camp_slug: row.camp_slug,
-    camp_path: "/camps/" + row.camp_slug + "/",
-    week: { start: row.week_start, end: row.week_end, days, byday },
-    hours_start: hours ? row.hours_start : null,
-    hours_end: hours ? row.hours_end : null,
-    hours_year: row.hours_year || null,
-    hours_note: hours ? null : HOURS_MISSING,
-    area: row.area || "",
-    price_week: row.price_week || "",
-    price_note: row.price_note || "",
-    source_url: row.source_url || "",
-    last_checked: row.last_checked || "",
-    organizer_name: row.organizer_name || "",
-    note: row.note || "",
-    closed: !!row.closed,
-    expired: false,
-    expires_on: row.expires_on,
-    rsvps: (rsvps || []).map((r) => {
-      const item = { name: r.name, status: r.status, kids: r.kids || null };
-      if (manage) item.id = r.id;
-      return item;
-    }),
-  };
-}
-async function loadInvite(env, id) {
-  const row = await env.DB.prepare("SELECT * FROM invites WHERE id = ?").bind(id).first();
-  if (!row) return null;
-  if (todayInNewYork() > row.expires_on && !row.purged) {
-    await env.DB.batch([
-      env.DB.prepare("DELETE FROM invite_rsvps WHERE invite_id = ?").bind(id),
-      env.DB.prepare("UPDATE invites SET organizer_name = '', note = NULL, closed = 1, purged = 1 WHERE id = ?").bind(id),
-    ]);
-    row.organizer_name = "";
-    row.note = null;
-    row.closed = 1;
-    row.purged = 1;
-  }
-  return row;
-}
-function expiredInvite(row) {
-  return {
-    expired: true,
-    camp_name: row.camp_name,
-    camp_slug: row.camp_slug,
-    camp_path: "/camps/" + row.camp_slug + "/",
-    source_url: row.source_url || "",
-    week_start: row.week_start,
-    week_end: row.week_end,
-    expires_on: row.expires_on,
-  };
-}
-async function manageOk(row, token) {
-  const t = String(token || "");
-  if (t.length < 20 || t.length > 80) return false;
-  const hash = await sha256hex("invite-manage:" + t);
-  if (!row.manage_hash || hash.length !== String(row.manage_hash).length) return false;
-  let x = 0;
-  for (let i = 0; i < hash.length; i++) x |= hash.charCodeAt(i) ^ String(row.manage_hash).charCodeAt(i);
-  return x === 0;
-}
-async function handleInviteCreate(req, env, body) {
-  if (body._honey || body.website || body.url) return inviteJson(req, { success: true }, 200);
-  if (!(await inviteRateOk(env, req, "create", 10, 3600))) return inviteJson(req, { error: "too many requests" }, 429);
-  const slug = String(body.camp_slug || "");
-  if (!/^[a-z0-9-]{1,80}$/.test(slug)) return inviteJson(req, { error: "unknown camp" }, 400);
-  const weekStart = String(body.week_start || "");
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(weekStart)) return inviteJson(req, { error: "unknown week" }, 400);
-  const name = cleanPersonName(body.organizer_name);
-  if (!name) return inviteJson(req, { error: "Add a first name or nickname. Don’t include an email or phone number." }, 400);
-  const note = cleanNote(body.note);
-  if (note == null) return inviteJson(req, { error: "That note is too long." }, 400);
-  const camp = await campBySlug(slug);
-  if (camp === null) return inviteJson(req, { error: "camp list unavailable" }, 503);
-  if (!camp) return inviteJson(req, { error: "unknown camp" }, 400);
-  const week = weeksForSessions(camp.sessions).find((w) => w.start === weekStart);
-  if (!week) return inviteJson(req, { error: "That week isn’t a published camp week." }, 400);
-  if (week.end < todayInNewYork()) return inviteJson(req, { error: "That camp week has already ended." }, 400);
-  const hours = campHours(camp);
-  let accountId = null;
-  try { const a = await sessionAccount(req, env); if (a) accountId = a.id; } catch { accountId = null; }
-  const id = randomToken(16);
-  const manage = randomToken(32);
-  const hy = Number(camp.hours_year);
-  await env.DB.prepare(
-    `INSERT INTO invites (id, manage_hash, account_id, camp_slug, camp_name, week_start, week_end, days, byday,
-      hours_start, hours_end, hours_year, area, price_week, price_note, source_url, last_checked,
-      organizer_name, note, closed, purged, created_at, expires_on)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, 0, ?, ?)`
-  ).bind(
-    id, await sha256hex("invite-manage:" + manage), accountId, slug, clipText(camp.name, 180),
-    week.start, week.end, JSON.stringify(week.days), JSON.stringify(week.byday),
-    hours ? hours.start : null, hours ? hours.end : null, Number.isInteger(hy) ? hy : null,
-    clipText(camp.area || "", 300), clipText(camp.price_week || "", 180), clipText(camp.price_note || "", 400),
-    safeHttps(camp.source_url), /^\d{4}-\d{2}-\d{2}$/.test(camp.last_checked || "") ? camp.last_checked : null,
-    name, note || null, nowSec(), addIsoDays(week.end, 30)
-  ).run();
-  const base = siteBase(req);
-  return inviteJson(req, {
-    id,
-    url: base + "/invite/?id=" + id,
-    manage_token: manage,
-    manage_url: base + "/invite/?id=" + id + "#manage=" + manage,
-    expires_on: addIsoDays(week.end, 30),
-  }, 201);
-}
-async function handleInviteGet(req, env, id) {
-  const row = await loadInvite(env, id);
-  if (!row) return inviteJson(req, { error: "invite not found" }, 404);
-  if (row.purged || todayInNewYork() > row.expires_on) return inviteJson(req, expiredInvite(row), 410);
-  const rsvps = (await env.DB.prepare("SELECT name, status, kids FROM invite_rsvps WHERE invite_id = ? ORDER BY created_at").bind(id).all()).results || [];
-  return inviteJson(req, inviteView(row, rsvps, false));
-}
-async function handleRsvp(req, env, id, body) {
-  if (body._honey || body.website) return inviteJson(req, { success: true }, 200);
-  if (!(await inviteRateOk(env, req, "rsvp", 40, 3600))) return inviteJson(req, { error: "too many requests" }, 429);
-  const row = await loadInvite(env, id);
-  if (!row) return inviteJson(req, { error: "invite not found" }, 404);
-  if (row.purged || todayInNewYork() > row.expires_on) return inviteJson(req, { error: "This invite has expired." }, 410);
-  if (row.closed) return inviteJson(req, { error: "This invite is closed." }, 403);
-  const name = cleanPersonName(body.name);
-  if (!name) return inviteJson(req, { error: "Add a first name. Don’t include an email or phone number." }, 400);
-  const status = body.status === "in" || body.status === "maybe" || body.status === "out" ? body.status : "";
-  if (!status) return inviteJson(req, { error: "Choose I’m in, Maybe, or Can’t make it." }, 400);
-  const kids = cleanKids(body.kids);
-  if (kids === undefined) return inviteJson(req, { error: "Kid count should be from 1 to 12, or left blank." }, 400);
-  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM invite_rsvps WHERE invite_id = ?").bind(id).first();
-  if (n && Number(n.n) >= 80) return inviteJson(req, { error: "This invite is full." }, 400);
-  await env.DB.prepare("INSERT INTO invite_rsvps (id, invite_id, name, status, kids, created_at) VALUES (?, ?, ?, ?, ?, ?)").bind(randomToken(12), id, name, status, kids, nowSec()).run();
-  const rsvps = (await env.DB.prepare("SELECT name, status, kids FROM invite_rsvps WHERE invite_id = ? ORDER BY created_at").bind(id).all()).results || [];
-  return inviteJson(req, { ok: true, status, name, invite: inviteView(row, rsvps, false) });
-}
-async function handleManage(req, env, id, body) {
-  const token = String((req.headers.get("X-Manage-Token") || (body && body.token) || "")).trim();
-  const row = await loadInvite(env, id);
-  if (!row || !(await manageOk(row, token))) return inviteJson(req, { error: "invite not found" }, 404);
-  if (row.purged || todayInNewYork() > row.expires_on) return inviteJson(req, { expired: true, camp_name: row.camp_name, expires_on: row.expires_on }, 410);
-  if (req.method === "POST") {
-    if (!(await inviteRateOk(env, req, "manage", 40, 3600))) return inviteJson(req, { error: "too many requests" }, 429);
-    if (body.action === "close") {
-      await env.DB.prepare("UPDATE invites SET closed = 1 WHERE id = ?").bind(id).run();
-      row.closed = 1;
-    } else if (body.action === "remove") {
-      const rid = String(body.rsvp_id || "");
-      if (!/^[A-Za-z0-9_-]{10,40}$/.test(rid)) return inviteJson(req, { error: "unknown rsvp" }, 400);
-      await env.DB.prepare("DELETE FROM invite_rsvps WHERE id = ? AND invite_id = ?").bind(rid, id).run();
-    } else return inviteJson(req, { error: "unknown action" }, 400);
-  }
-  const rsvps = (await env.DB.prepare("SELECT id, name, status, kids FROM invite_rsvps WHERE invite_id = ? ORDER BY created_at").bind(id).all()).results || [];
-  return inviteJson(req, inviteView(row, rsvps, true));
-}
-async function routeInvites(req, env, url) {
-  if (!env.DB) return inviteJson(req, { error: "invites not configured" }, 503);
-  let body = {};
-  if (req.method === "POST") {
-    const text = await req.text();
-    if (text.length > 8000) return inviteJson(req, { error: "too large" }, 413);
-    try { body = text ? JSON.parse(text) : {}; } catch { return inviteJson(req, { error: "invalid json" }, 400); }
-    if (!body || typeof body !== "object") return inviteJson(req, { error: "invalid json" }, 400);
-  } else if (req.method !== "GET") {
-    return inviteJson(req, { error: "method not allowed" }, 405);
-  }
-  if (url.pathname === "/invites" && req.method === "POST") return handleInviteCreate(req, env, body);
-  const m = url.pathname.match(/^\/invites\/([A-Za-z0-9_-]{20,48})(\/rsvp|\/manage)?$/);
-  if (!m) return inviteJson(req, { error: "not found" }, 404);
-  const id = m[1], sub = m[2] || "";
-  if (sub === "/rsvp" && req.method === "POST") return handleRsvp(req, env, id, body);
-  if (sub === "/manage" && (req.method === "GET" || req.method === "POST")) return handleManage(req, env, id, body);
-  if (!sub && req.method === "GET") return handleInviteGet(req, env, id);
-  return inviteJson(req, { error: "not found" }, 404);
-}
-
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
@@ -859,11 +595,8 @@ export default {
     }
     const origin = req.headers.get("Origin") || "";
     // Browser requests must come from the site; allow missing Origin for server-side tests.
-    if (origin && !originAllowed(origin)) {
+    if (origin && !ALLOWED_ORIGINS.has(origin)) {
       return json(req, { error: "origin not allowed" }, 403);
-    }
-    if (url.pathname === "/invites" || url.pathname.startsWith("/invites/")) {
-      return routeInvites(req, env, url);
     }
     if (url.pathname.startsWith("/auth/") || url.pathname === "/me" || url.pathname.startsWith("/me/")) {
       if (!env.RESEND_API_KEY) return json(req, { error: "not configured" }, 503);
