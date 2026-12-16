@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-16",
+ "zone": "America/New_York",
+ "live_baseline_commit": "cb02a49",
+ "listings_before": 148,
+ "listings_after": 148,
+ "new_or_changed": [
+  {
+   "name": "Jitterbug Performing Arts Camps (Smyrna)",
+   "change": "Spring 2027 camp registration is now open. The official camps page now says 'spring 2027 Camp Registration now open' (on Dec 15 it said 'spring 2027 Camp Registration opens wednesday, december 16th at 10am'); seen at about 7:15 a.m. ET on Dec 16, before the announced 10 a.m. The 'upcoming camps' list now shows February Break Camp Feb. 15th-19th and Spring Break Camp April 5th-9th with register links (the winter break camps are no longer listed there). Jitterbug's Sawyer registration pages show February Break Camp Feb 15-19, 2027 and Spring Break Camp Apr 5-9, 2027 ($270 Minis, $350 Unders/Overs) and still list the winter break camps, some nearly full (Dec 21-23 Overs and Unders: Join Waitlist).",
+   "source_url": "https://www.jitterbugperformingarts.com/camps"
+  },
+  {
+   "name": "Trinity School Summer Camp (Buckhead)",
+   "change": "2027 camp details posted. The heading '2027 Summer Camp Details - Coming in December' is now '2027 Summer Camp Details', with links to 2027 Summer Camp Descriptions, 2027 Summer Camps by Grade Level and 2027 Summer Camp Pricing By Week; the 2026 brochure links were removed. 2027 prices: $345-$605 per week (half-day 9am-12pm $345-$405; camps to 2pm with lunch $425-$605). The three 2027 sheets list Session 3 June 21-25 and Session 4 June 28-July 2, while the summary on the main page still prints June 21-26 and June 27-July 2. Refund cut-off for June camps changed from May 19 to May 15. Registration still opens January 21.",
+   "source_url": "https://www.trinityatl.org/campus-life/summer-camp"
+  }
+ ],
+ "announced_openings_checked": [
+  "Jitterbug: spring 2027 camp registration now open (see new_or_changed).",
+  "Fernbank: still '2027 Camps Coming soon! Look out for more information on 12/15.' on https://www.fernbankmuseum.org/camps and https://www.fernbankmuseum.org/learn/community-programs/fernbank-camps/ (curl and Playwright, morning of Dec 16). No 2027 info posted yet."
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: identical to Dec 15. 2027 golf not announced (Introductory Golf Camp 2026, Registration: FULL). Special Needs Bowling (Shine): Registration CLICK HERE, season January-February. Spring: Upward Baseball and Softball NOW OPEN!, Volleyball CLICK HERE, Special Needs Basketball opens in January.",
+  "YMCA metro Atlanta: day camp page still 'The on-sale date for 2027 Y Day Camp is coming soon'. Northeast Cobb overview FAQ rewritten (hours, policies), no date changes; McCleskey and Cherokee unchanged.",
+  "Cobb PARKS, Camp Smyrna, Atlanta History Center, Galloway, Woodward (page copy refreshed, no dates), Bricks 4 Kidz, Mt Bethel Christian Academy summer camps, Snapology, iD Tech, library pages: no new 2027 registration announcements.",
+  "Kennesaw and Zoo Atlanta: could not verify."
+ ]
+}

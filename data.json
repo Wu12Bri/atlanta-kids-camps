@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-15",
+  "verified_date": "2026-12-16",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -2771,12 +2771,12 @@
    "price_week": "See provider page",
    "price_low": null,
    "price_note": "Before care from 8am ($10/day); extended care to 5pm ($20/day). Small groups; most camps end with a child-led mini-performance.",
-   "dates": "School-break camps: Nov 23–25, Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; summer 2027 camps not yet posted. The Dec. 21–23 camp is listed as sold out for Monday and Wednesday.",
-   "registration": "Winter break camp registration is open now for Dec. 21–23, Dec. 28–31, 2026, and Mon Jan. 4, 2027; the Dec. 21–23 camp shows Monday and Wednesday sold out. Spring 2027 camp registration opens Wednesday, December 16, 2026 at 10 a.m. (official camps page). Summer 2027 camps are not yet posted. Register on the Jitterbug camps page.",
+   "dates": "School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027; Spring Break Camp April 5–9, 2027 (February and Spring break camps listed with “register” links on the official camps page, and dated 2027 on Jitterbug's Sawyer registration pages). Summer 2027 camps not yet posted.",
+   "registration": "Spring 2027 camp registration is now open: the official camps page now says “spring 2027 Camp Registration now open” (checked Wed Dec 16, 2026, about 7:15 a.m. ET; on Dec 15 it said registration opens Wednesday, December 16 at 10 a.m.). The page lists February Break Camp (Feb. 15th–19th) and Spring Break Camp (April 5th–9th), each with a “register” link. Jitterbug's Sawyer registration pages show February Break Camp Feb 15–19, 2027 ($270 Minis, $350 Unders/Overs) and Spring Break Camp Apr 5–9, 2027 ($270 Minis, $350 Unders/Overs), and still list the winter break camps (Dec 21–23: Overs and Unders show “Join Waitlist”, Minis “1 spot left!”; Dec 28–31 Unders “1 spot left!”). Summer 2027 camps are not yet posted. Register: https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?schedule_id=camps&slug=jitterbug-performing-arts-smyrna",
    "source_url": "https://www.jitterbugperformingarts.com/camps",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-16",
    "free_low_cost": false,
-   "status_flag": null,
+   "status_flag": "Spring 2027 registration open",
    "county": "cobb",
    "interests": [
     "theatre",
@@ -2798,7 +2798,7 @@
    "reg_dates": [
     {
      "date": "2026-12-16",
-     "label": "Spring 2027 camp registration opens (10 a.m.)"
+     "label": "Spring 2027 camp registration opens (announced for 10 a.m.)"
     }
    ],
    "type": "camp",
@@ -5580,15 +5580,15 @@
    "area": "4301 Northside Parkway NW, Atlanta (Buckhead)",
    "category": "Academic, specialty and sports day camps (open to the public)",
    "ages": "4–13",
-   "price_week": "2027 prices not posted yet",
-   "price_low": null,
-   "price_note": "The official page says 2027 camp details are coming in December. $25 change fee; refund cut-offs May 19 (June camps) and June 30 (Session 5).",
-   "dates": "Summer 2027 sessions as posted: Session 1 June 7–11; Session 2 June 14–18; Session 3 June 21–26; Session 4 June 27–July 2; Session 5 July 26–30. Full-day option 7:30am–4pm.",
-   "registration": "Summer 2027 registration opens Thu Jan 21, 2027.",
+   "price_week": "$345–$605 per week (2027)",
+   "price_low": 345,
+   "price_note": "From Trinity's “2027 Summer Camp Pricing By Week” sheet: half-day specialty camps (9am–12pm) $345–$405; camps running to 2pm (lunch included) $425–$605. Before-Camp Care (7:30–9am) $65, Activities in the Afternoon (12–2pm, includes lunch) $135, After-Camp Care (2–4pm) $95. $25 change fee; refund cut-offs May 15 (June camps) and June 30 (Session 5).",
+   "dates": "Summer 2027 sessions: Session 1 June 7–11; Session 2 June 14–18; Session 3 June 21–25; Session 4 June 28–July 2; Session 5 July 26–30 (as listed in Trinity's 2027 camp descriptions, grade-level and pricing sheets posted Dec 2026). The summary on the main camps page still prints Session 3 as June 21–26 and Session 4 as June 27–July 2. Full-day option 7:30am–4pm.",
+   "registration": "Summer 2027 registration opens Thu Jan 21, 2027 (“Summer Camp 2027 registration will open on January 21”). The official page now has a “2027 Summer Camp Details” section (it said “2027 Summer Camp Details - Coming in December” on Dec 15) linking 2027 Summer Camp Descriptions, 2027 Summer Camps by Grade Level and 2027 Summer Camp Pricing By Week (checked Wed Dec 16, 2026). The page says many camps fill up, so register early for the best selection.",
    "source_url": "https://www.trinityatl.org/campus-life/summer-camp",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-16",
    "free_low_cost": false,
-   "status_flag": null,
+   "status_flag": "2027 camp details and prices posted",
    "county": "atlanta",
    "interests": [
     "day",
@@ -5613,10 +5613,10 @@
     },
     {
      "start": "2027-06-21",
-     "end": "2027-06-26"
+     "end": "2027-06-25"
     },
     {
-     "start": "2027-06-27",
+     "start": "2027-06-28",
      "end": "2027-07-02"
     },
     {
