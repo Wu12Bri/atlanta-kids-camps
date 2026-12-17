@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-17",
+ "zone": "America/New_York",
+ "live_baseline_commit": "338e632",
+ "listings_before": 148,
+ "listings_after": 148,
+ "new_or_changed": [
+  {
+   "name": "Fernbank Museum Winter Break Camp",
+   "change": "2027 camp information posted. https://www.fernbankmuseum.org/camps and the community-programs fernbank-camps page now list '2027 Spring Break Camp April 5 - 9, 2027' (themes Grossology, Science Circus, Amazing Animals, Colorful Chemistry, Out of This World) and '2027 Summer Camps', which still says 'Coming soon! Look out for more information on 12/15.' but now also gives June 7 - July 30, 2027 and summer themes. On Dec 16 both pages said only '2027 Camps Coming soon! Look out for more information on 12/15.' The linked 2027 Spring Break Camp page gives 9:00 a.m.-4:00 p.m., $330 members / $380 non-members, extended care $100/week, and says registration opens January 12 at 12 p.m. EST with the year printed as 2026. The linked 2027 Summer Camps page says registration opens for members Tue Jan 12, 2027 at 12:00 noon EST and for nonmembers Tue Jan 19, 2027 at 12:00 noon EST; $330 members / $380 nonmembers. 2026 Winter Break Camp still SOLD OUT.",
+   "source_url": "https://www.fernbankmuseum.org/camps"
+  },
+  {
+   "name": "Camp Sparkles Smyrna",
+   "change": "Winter 2027 registration date changed. The official Registration FAQ now says 'Winter 2027: Opens 12/16/26' and the page heading says 'Winter REGISTRATION OPENS December 16th!' (on Dec 15 and Dec 16: FAQ 12/4/26, heading December 21st). The announced date has passed. Spring 2027 and Summer 2027 registration still TBA. The 'Register Your Camper - Fall, Winter, Spring' booking page loaded on Dec 17 (it returned 404 on Dec 7).",
+   "source_url": "https://sparklesatlanta.com/smyrna/s-camp-sparkles/"
+  }
+ ],
+ "announced_openings_checked": [
+  "Fernbank: 2027 spring break dates and 2027 summer dates/registration dates posted (see new_or_changed).",
+  "SailATL: still 'Registration for next season will open mid-December' with 2027 dates listed (unchanged).",
+  "YMCA day camp: still 'The on-sale date for 2027 Y Day Camp is coming soon'.",
+  "Trinity: still 'Summer Camp 2027 registration will open on January 21'; 2027 details unchanged since Dec 16.",
+  "Jitterbug: still 'spring 2027 Camp Registration now open'; winter break week 1 (Dec 21-23) now 'ONLY ONE MINIS SPOT LEFT ON WEDNESDAY! ALL OTHER AGE GROUPS AND DAYS SOLD OUT!'."
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: identical to Dec 16. 2027 golf not announced (Introductory Golf Camp 2026, June 15-18, Registration: FULL). Special Needs Bowling (Shine): Registration CLICK HERE, season January-February. Spring: Upward Baseball and Softball NOW OPEN!, Volleyball CLICK HERE, Special Needs Basketball opens in January.",
+  "Cobb PARKS, YMCA metro Atlanta, Camp Smyrna, Atlanta History Center, Galloway, Woodward, Bricks 4 Kidz, Snapology, iD Tech, Mt Bethel Christian Academy summer camps, library pages, Acworth/Marietta/Smyrna pages: no new 2027 registration announcements.",
+  "Zoo Atlanta (WebFetch): 'Registration for 2027 Summer Safari Camp will open Friday, January 22, 2027' (matches listing). Kennesaw (WebFetch): still summer 2026 text."
+ ]
+}

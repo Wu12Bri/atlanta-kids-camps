@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-16",
+  "verified_date": "2026-12-17",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -945,15 +945,15 @@
    "area": "767 Clifton Road, Atlanta",
    "category": "School-break camp / science",
    "ages": "5–10",
-   "price_week": "See Fernbank camps page",
-   "price_low": null,
-   "price_note": "Themes include Summer in December, Winter Holidays, Safari Animals. Contact Camps@FernbankMuseum.org or 404.929.6311.",
-   "dates": "2026 Winter Break Camp: December 21–24, 2026 and December 28–30, 2026 (dates now printed on the official camps page).",
-   "registration": "The official camps page now marks the 2026 Winter Break Camp “SOLD OUT” (sessions December 21–24, 2026 and December 28–30, 2026). Winter break registration had opened Tue Nov 3, 2026 at 12 p.m. It still says “2027 Camps Coming soon! Look out for more information on Tuesday, December 15, 2026.” (checked Wed Dec 9, 2026).",
+   "price_week": "$330 members / $380 non-members per week (2027 spring break and summer)",
+   "price_low": 330,
+   "price_note": "2027 Spring Break Camp and 2027 Summer Camps: $330 for members, $380 for non-members per week. Extended care (as early as 8:15 a.m., as late as 5:30 p.m.) $100 for the week. All registrations include a $50 non-refundable fee. Spring break themes: Grossology, Science Circus, Amazing Animals, Colorful Chemistry, Out of This World. Summer themes: Time Trekkers, Sink or STEM, Brain Games, Animal Kingdom, Art Attack. Contact Camps@FernbankMuseum.org or 404.929.6311.",
+   "dates": "2026 Winter Break Camp: December 21–24, 2026 and December 28–30, 2026 (sold out). 2027 Spring Break Camp: April 5–9, 2027, Monday–Friday 9:00 a.m.–4:00 p.m. 2027 Summer Camps: June 7 – July 30, 2027, week-long day-camp sessions, Monday–Friday 9 a.m.–4 p.m. (the 2027 spring break and summer information is newly posted on the official camps page and its linked 2027 spring break and summer camp pages; checked Thu Dec 17, 2026).",
+   "registration": "The official camps page still marks the 2026 Winter Break Camp “SOLD OUT” (sessions December 21–24, 2026 and December 28–30, 2026). Winter break registration had opened Tue Nov 3, 2026 at 12 p.m. The page had said “2027 Camps Coming soon! Look out for more information on Tuesday, December 15, 2026.” It now lists “2027 Spring Break Camp April 5 – 9, 2027” and “2027 Summer Camps”, which still says “Coming soon! Look out for more information on 12/15.” but now also gives June 7 – July 30, 2027 (on Dec 16 the page said only “2027 Camps Coming soon!”). Fernbank's 2027 Spring Break Camp page says registration opens on January 12 at 12 p.m. EST, and prints the year as 2026 (the year is printed that way on the page; January 12, 2027 is the Tuesday that matches the weekday printed there). Spring break cost: $330 members, $380 non-members; extended care (from 8:15 a.m., until 5:30 p.m.) $100 for the week. Fernbank's 2027 Summer Camps page says registration opens for members on Tuesday, Jan. 12, 2027 at 12:00 noon EST, and for nonmembers on Tuesday, Jan. 19, 2027 at 12:00 noon EST; cost $330 members, $380 nonmembers; extended care $100 for the week. Registration is on Fernbank's CampSite pages: https://fernbank.campmanagement.com/enroll (new account) and https://fernbank.campmanagement.com/campers (login). Details: https://www.fernbankmuseum.org/learn/community-programs/fernbank-camps/spring-break-camp/ and https://www.fernbankmuseum.org/learn/community-programs/fernbank-camps/summer-camp/ (checked Thu Dec 17, 2026).",
    "source_url": "https://www.fernbankmuseum.org/camps",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-17",
    "free_low_cost": false,
-   "status_flag": "2026 winter break camp sold out",
+   "status_flag": "2027 spring break dates posted; 2027 summer dates and registration dates posted",
    "county": "atlanta",
    "interests": [
     "break",
@@ -962,13 +962,18 @@
    ],
    "age_min": 5,
    "age_max": 10,
-   "hours_start": null,
-   "hours_end": null,
-   "before_care": null,
-   "after_care": null,
-   "hours_year": null,
-   "sessions": null,
-   "summer": false,
+   "hours_start": "09:00",
+   "hours_end": "16:00",
+   "before_care": "08:15",
+   "after_care": "17:30",
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-09"
+    }
+   ],
+   "summer": true,
    "overnight": false,
    "reg_dates": [
     {
@@ -978,6 +983,14 @@
     {
      "date": "2026-12-15",
      "label": "Provider says more information on 2027 camps"
+    },
+    {
+     "date": "2027-01-12",
+     "label": "2027 summer registration opens for members (12 noon EST); spring break page lists January 12 (year printed as 2026)"
+    },
+    {
+     "date": "2027-01-19",
+     "label": "2027 summer registration opens for nonmembers (12 noon EST)"
     }
    ],
    "type": "camp",
@@ -5910,11 +5923,11 @@
    "price_low": 185,
    "price_note": "Weekly rate includes breakfast, lunch, and two snacks. A $15 sibling discount is applied automatically. Payments are non-refundable but transferable within 90 days under the terms on the official page. All campers must be pre-registered, including dailies. Registration is due no later than the Wednesday before the camp week.",
    "dates": "Winter Break February 2027, week of Feb 15–19. Spring Break April 2027, week of Apr 5–9 (the official page now prints “WEEK OF: APRIL 5TH-9TH”). Hours 9:00 a.m.–5:00 p.m. Monday–Friday; early drop-off as early as 7:30 a.m.; late pick-up until 6:00 p.m. Summer 2027 dates are listed as TBA.",
-   "registration": "The official Registration FAQ still lists Winter 2027 as opening Friday, December 4, 2026, and Spring 2027 and Summer 2027 as TBA. A heading on the same official page now says “Winter REGISTRATION OPENS December 21st!” (Monday, December 21, 2026; checked Mon Dec 7, 2026). The “Register Your Camper - Fall, Winter, Spring” button on that page pointed to a booking URL that returned 404 on Dec 7. Register and confirm current availability on the official Smyrna Camp Sparkles page. A facility waiver is required.",
+   "registration": "The official Registration FAQ now lists “Winter 2027: Opens 12/16/26”, and the heading on the same page now says “Winter REGISTRATION OPENS December 16th!” (on Dec 15 and Dec 16 the FAQ said 12/4/26 and the heading said December 21st). Spring 2027 and Summer 2027 are still TBA. The “Register Your Camper - Fall, Winter, Spring” button leads to Sparkles Smyrna's online booking page, which loaded on Dec 17 and shows the Camp Spring, Fall, Winter booking ($185). Register and confirm current availability on the official Smyrna Camp Sparkles page (checked Thu Dec 17, 2026). A facility waiver is required. Booking: https://sparklessmyrna.centeredgeonline.com/event/description/1a0fb071-f830-4420-8375-3438737d5bef",
    "source_url": "https://sparklesatlanta.com/smyrna/s-camp-sparkles/",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-17",
    "free_low_cost": false,
-   "status_flag": null,
+   "status_flag": "Winter 2027 registration date now listed as Dec 16, 2026",
    "county": "cobb",
    "interests": [
     "sports",
@@ -5943,12 +5956,8 @@
    "overnight": false,
    "reg_dates": [
     {
-     "date": "2026-12-04",
-     "label": "Winter 2027 registration opens (Registration FAQ)"
-    },
-    {
-     "date": "2026-12-21",
-     "label": "Page heading: Winter registration opens"
+     "date": "2026-12-16",
+     "label": "Winter 2027 registration opens (Registration FAQ and page heading, updated)"
     }
    ],
    "type": "camp",
