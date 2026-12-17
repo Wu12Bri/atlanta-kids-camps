@@ -1,6 +1,6 @@
 /**
  * Cloudflare Worker: public signup / preferences / unsubscribe → Resend Contacts.
- * Secrets: RESEND_API_KEY
+ * Secrets: RESEND_API_KEY, ADMIN_TOKEN
  * Deploy free-tier; CORS limited to atlantakidscamps.com (+www).
  *
  * Point window.SITE_CONFIG.signupEndpoint at this Worker's URL
@@ -145,6 +145,60 @@ async function unsubLink(env, base, email) {
 async function prefsLink(env, email) {
   return PREFS_URL + "?e=" + encodeURIComponent(email) + "&t=" + (await unsubToken(env, email));
 }
+
+function adminResponse(obj, status) {
+  const body = status === 200 ? JSON.stringify(obj) : "";
+  return new Response(body, {
+    status,
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+  });
+}
+
+function readAdminToken(req) {
+  const h = req.headers.get("Authorization") || "";
+  if (/^bearer\s+/i.test(h)) return h.replace(/^bearer\s+/i, "").trim();
+  return (req.headers.get("X-Admin-Token") || "").trim();
+}
+
+async function adminTokenOk(env, provided) {
+  const expected = env.ADMIN_TOKEN || "";
+  const enc = new TextEncoder();
+  const a = enc.encode(String(provided || ""));
+  const b = enc.encode(expected);
+  const ha = new Uint8Array(await crypto.subtle.digest("SHA-256", a));
+  const hb = new Uint8Array(await crypto.subtle.digest("SHA-256", b));
+  let diff = a.length === b.length ? 0 : 1;
+  for (let i = 0; i < 32; i++) diff |= ha[i] ^ hb[i];
+  return diff === 0 && expected.length > 0;
+}
+
+// POST /admin/alert-links { id } — returns only signed unsubscribe + preferences URLs for a Resend contact id.
+// Guarded by ADMIN_TOKEN (Authorization: Bearer or X-Admin-Token). Never returns the address.
+async function handleAdminAlertLinks(req, env, url) {
+  if (req.method !== "POST") return adminResponse(null, 405);
+  if (!(await rateLimitOk(clientIp(req)))) return adminResponse(null, 429);
+  if (!(await adminTokenOk(env, readAdminToken(req)))) return adminResponse(null, 401);
+  if (!env.RESEND_API_KEY) return adminResponse(null, 503);
+  let body = {};
+  try { body = await req.json(); } catch { return adminResponse(null, 400); }
+  const id = clip(body.id || body.contact_id || body.contactId);
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) {
+    return adminResponse(null, 400);
+  }
+  const res = await fetch("https://api.resend.com/contacts/" + encodeURIComponent(id), {
+    headers: { Authorization: "Bearer " + env.RESEND_API_KEY, "Content-Type": "application/json" },
+  });
+  if (res.status === 404) return adminResponse(null, 404);
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) return adminResponse(null, 502);
+  const email = clip(data.email || (data.data && data.data.email)).toLowerCase();
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return adminResponse(null, 404);
+  return adminResponse({
+    unsubscribe: await unsubLink(env, url.origin, email),
+    preferences: await prefsLink(env, email),
+  }, 200);
+}
+
 
 function page(title, bodyHtml, status = 200) {
   return new Response(
@@ -676,6 +730,9 @@ async function routeAccounts(req, env, url) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    if (url.pathname === "/admin/alert-links") {
+      return handleAdminAlertLinks(req, env, url);
+    }
     if (url.pathname === "/unsubscribe" && (req.method === "GET" || req.method === "POST")) {
       return handleUnsubscribe(req, env, url);
     }
