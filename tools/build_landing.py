@@ -25,7 +25,7 @@ def nav_html(prefix="", current=None):
     Primary links: Camps, Classes, Events, Parties, My Calendar, plus a More
     menu (Summer Planner, deadlines, Cobb, for camps).
     """
-    def link(path, text, key, cls="", title=""):
+    def link(path, text, key, cls="", title="", absolute=False):
         attrs = []
         if cls:
             attrs.append(f'class="{cls}"')
@@ -34,7 +34,8 @@ def nav_html(prefix="", current=None):
         if current and current == key:
             attrs.append('aria-current="page"')
         attr = (" " + " ".join(attrs)) if attrs else ""
-        return f'<a href="{prefix}{path}"{attr}>{text}</a>'
+        href = path if absolute else f"{prefix}{path}"
+        return f'<a href="{href}"{attr}>{text}</a>'
     more = (
         '<details class="nav-more"><summary>More</summary><div class="nav-pop">'
         + link("planner/", "Summer Planner", "planner", title="Plan which summer weeks you still need covered")
@@ -53,8 +54,8 @@ def nav_html(prefix="", current=None):
         + link("classes/", "Classes", "classes")
         + link("events/", "Events", "events")
         + link("parties/", "Parties", "parties")
-        + link("account/", "My Calendar", "account", cls="nav-saved",
-               title="Dates you saved and your sign-up calendar")
+        + link("/calendar", "My Calendar", "calendar", cls="nav-saved",
+               title="Dates you saved and your sign-up calendar", absolute=True)
         + more
         + "</div></nav>"
     )

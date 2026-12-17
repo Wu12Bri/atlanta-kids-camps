@@ -6,7 +6,6 @@
   var API = String(cfg.signupEndpoint || "").replace(/\/$/, "");
   var CAMPS = window.CAMPS || [];
   var SK = "akc_session", PK = "akc_pending_saves", NK = "akc_saved_names", PLK = "akc_planner_v1", PTS = "akc_planner_ts", CALP = "akc_pending_calendar";
-  var INVITE_BASE_URL = "https://akc-invites.atlantakidscamps.workers.dev";
   var MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   var DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
   var me = null, view = "month", cursor = null, PRI = { signup: 0, pick: 1, cov: 2, gap: 3, session: 4 };
@@ -313,17 +312,23 @@
     api("/me/calendar/remove", { id: b.getAttribute("data-id") }).then(accept);
   });
   function inviteHref(item) {
-    var u = new URL("/new", INVITE_BASE_URL);
-    if (item.camp_slug && item.source === "week") {
-      u.searchParams.set("camp", item.camp_slug);
-      u.searchParams.set("week", item.start_date);
-    } else {
-      u.searchParams.set("type", item.handoff || item.item_type || "event");
-      u.searchParams.set("title", item.title || "");
-      u.searchParams.set("date", item.start_date || "");
-      if (item.end_date && item.end_date !== item.start_date) u.searchParams.set("end", item.end_date);
+    var q = new URLSearchParams();
+    var kind = item.handoff || item.item_type || "event";
+    if (item.camp_slug && (item.source === "week" || kind === "camp")) {
+      q.set("camp", item.camp_slug);
+      if (/^\d{4}-\d{2}-\d{2}$/.test(item.start_date || "")) q.set("week", item.start_date);
+      return "/invite/new?" + q.toString();
     }
-    return u.toString();
+    if (kind === "party" && item.camp_slug) {
+      q.set("party", item.camp_slug);
+      return "/invite/new?" + q.toString();
+    }
+    if (kind === "event" && item.camp_slug) {
+      q.set("event", item.camp_slug);
+      return "/invite/new?" + q.toString();
+    }
+    q.set("type", kind === "party" ? "party" : kind === "playdate" ? "playdate" : "event");
+    return "/invite/new?" + q.toString();
   }
   function openInvite() {
     var dlg = $("invite-dlg"); if (!dlg) return;

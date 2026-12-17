@@ -15,12 +15,12 @@ Camp detail pages still have the weekday Google Calendar link and Apple/Outlook 
 
 **My camp calendar** lists saved weeks and custom dates, keeps the `.ics` download and the private feed, and has **Invite friends**. That picker uses a saved item or **Make custom** (camp, birthday party, playdate, or event) and opens Fair Play’s invite site. Nothing on this site emails invitees.
 
-The handoff base is one constant, `INVITE_BASE_URL`, currently `https://akc-invites.atlantakidscamps.workers.dev`:
+Invite links are same-origin:
 
-- saved camp week: `/new?camp=<slug>&week=<YYYY-MM-DD>`
-- custom: `/new?type=<camp|party|playdate|event>&title=<...>&date=<...>`
-
-Change `INVITE_BASE_URL` in `account/account.js` when Fair Play confirms the `atlantakidscamps.com` path.
+- saved camp week: `/invite/new?camp=<slug>&week=<YYYY-MM-DD>`
+- event: `/invite/new?event=<slug>`
+- party: `/invite/new?party=<slug>`
+- custom playdate or event with no listing: `/invite/new?type=playdate` or `/invite/new?type=event`
 
 ## Worker (not deployed)
 

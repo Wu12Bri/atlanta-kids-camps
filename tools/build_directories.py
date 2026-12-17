@@ -7,7 +7,8 @@ sys.path.insert(0, os.path.join(R, "tools"))
 import build_landing as bl
 e = bl.e
 BASE = "https://atlantakidscamps.com"
-INVITE = "https://akc-invites.atlantakidscamps.workers.dev/new"
+def invite_path(kind, slug):
+    return "/invite/new?" + kind + "=" + quote(slug or "", safe="")
 
 def load(name):
     data = json.load(open(os.path.join(R, name)))
@@ -33,14 +34,6 @@ def locality(city):
     if m:
         loc, street = m.group(1).strip(), m.group(2).strip()
     return loc, street
-
-def invite_q(kind, title, date, end=""):
-    parts = [f"type={quote(kind)}", f"title={quote(title)}"]
-    if date:
-        parts.append("date=" + quote(date))
-    if end and end != date:
-        parts.append("end=" + quote(end))
-    return INVITE + "?" + "&".join(parts)
 
 def page_shell(title, desc, path, current, ld, body):
     url = BASE + path
@@ -91,7 +84,7 @@ def parties_page(rows):
             f'<dl><dt>Price</dt><dd>{e(p["price"])}</dd><dt>Ages</dt><dd>{e(p["ages"])}</dd><dt>Details</dt><dd>{e(p["details"])}</dd></dl>'
             f'<p class="src"><a href="{e(p["source_url"])}" target="_blank" rel="noopener">Official venue page ↗</a> <span class="small">checked {e(p["last_checked"])}</span></p>'
             f'<div class="card-actions"><button type="button" class="btn sm add-cal" data-kind="party" data-slug="{e(p["slug"])}" data-camp="{e(p["name"])}">Add to your calendar</button>'
-            f'<a class="btn ghost sm" href="{e(invite_q("party", p["name"], ""))}">Invite friends</a></div>'
+            f'<a class="btn ghost sm" href="{e(invite_path("party", p["slug"]))}">Invite friends</a></div>'
             f'<p class="small">We don’t email anyone, and we don’t hold spots.</p></article>'
         )
     faq = [
@@ -174,7 +167,7 @@ def events_page(rows):
             f'<dl><dt>Price</dt><dd>{e(ev["price"])}</dd><dt>Ages</dt><dd>{e(ev["ages"])}</dd><dt>Details</dt><dd>{e(ev["details"])}</dd></dl>'
             f'<p class="src"><a href="{e(ev["source_url"])}" target="_blank" rel="noopener">Official event page ↗</a> <span class="small">checked {e(ev["last_checked"])}</span></p>'
             f'<div class="card-actions"><button type="button" class="btn sm add-cal" data-kind="event" data-slug="{e(ev["slug"])}" data-camp="{e(ev["name"])}" data-start="{e(ev["start_date"])}" data-end="{e(ev["end_date"])}">Add to your calendar</button>'
-            f'<a class="btn ghost sm" href="{e(invite_q("event", ev["name"], ev["start_date"], ev["end_date"]))}">Invite friends</a></div>'
+            f'<a class="btn ghost sm" href="{e(invite_path("event", ev["slug"]))}">Invite friends</a></div>'
             f'<p class="small">We don’t email anyone, and we don’t hold spots.</p></article>'
         )
     nye = [ev for ev in rows if ev["start_date"] == "2026-12-31"]

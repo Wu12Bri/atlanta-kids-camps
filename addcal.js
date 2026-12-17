@@ -1,9 +1,8 @@
 /* Add to your calendar — pick a published week or custom dates.
-   Signed in: POST /me/calendar. Signed out: stash the pick and ask for a passwordless email. */
+   Signed in: POST /api/calendar with the same-origin session cookie.
+   Signed out: POST /api/auth/request so the magic link returns to /calendar. */
 (function () {
   "use strict";
-  var PENDING = "akc_pending_calendar";
-  var SESSION = "akc_session";
   var SPOTS = "We don’t hold spots — register directly with the camp.";
   var campsPromise = null;
 
@@ -48,17 +47,33 @@
       : mons[a.getUTCMonth()] + " " + a.getUTCDate() + " – " + mons[b.getUTCMonth()] + " " + b.getUTCDate() + ", " + a.getUTCFullYear();
     return dates + " · " + span;
   }
-  function apiBase() {
-    var cfg = window.SITE_CONFIG || {};
-    return String(cfg.signupEndpoint || "").replace(/\/$/, "");
-  }
-  function session() { try { return localStorage.getItem(SESSION); } catch (e) { return null; } }
   function loadCamps() {
     if (window.CAMPS && window.CAMPS.length) return Promise.resolve(window.CAMPS);
     if (!campsPromise) {
       campsPromise = fetch("/data.json", { credentials: "omit" }).then(function (r) { return r.json(); }).then(function (d) { return d.camps || []; });
     }
     return campsPromise;
+  }
+  function calendarBody(item) {
+    var body = { type: item.type, title: item.title, start_date: item.start_date, is_custom: item.is_custom ? 1 : 0 };
+    if (item.item_slug) body.item_slug = item.item_slug;
+    if (item.end_date) body.end_date = item.end_date;
+    if (item.note) body.note = item.note;
+    return body;
+  }
+  function nextPath(item) {
+    var slug = item.item_slug || "";
+    if (item.type === "event") return slug ? "/calendar?event=" + encodeURIComponent(slug) : "/calendar";
+    if (item.type === "party") return slug ? "/calendar?party=" + encodeURIComponent(slug) : "/calendar";
+    if (item.type === "camp" && slug) {
+      var path = "/calendar?camp=" + encodeURIComponent(slug);
+      if (/^\d{4}-\d{2}-\d{2}$/.test(item.start_date || "")) path += "&week=" + item.start_date;
+      return path;
+    }
+    return "/calendar";
+  }
+  function readJson(r) {
+    return r.json().catch(function () { return {}; }).then(function (j) { j._status = r.status; return j; });
   }
   function dlg() {
     var el = document.getElementById("addcal-dlg");
@@ -95,48 +110,61 @@
       if (!start) { el.querySelector("#addcal-msg").textContent = "Pick a start date."; return; }
       if (end && end < start) { el.querySelector("#addcal-msg").textContent = "End date is before the start date."; return; }
       var kind = st.item_type || "camp";
-      choose(el, { item_type: kind, handoff: st.handoff || kind, camp_slug: kind === "camp" ? st.slug : "", camp: st.name, title: st.name, start_date: start, end_date: end || start, label: note, source: "custom" });
+      choose(el, { type: kind, item_slug: st.slug || "", title: st.name, start_date: start, end_date: end, is_custom: 1, note: note });
     });
     el.querySelector("#addcal-send").addEventListener("click", function () {
       var email = el.querySelector("#addcal-email").value.trim();
       var sent = el.querySelector("#addcal-sent");
+      var item = el._pending;
+      if (!item) { sent.textContent = "Pick a date first."; return; }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { sent.textContent = "Enter a valid email address."; return; }
-      try { localStorage.setItem(PENDING, JSON.stringify(el._pending)); } catch (e) {}
-      var base = apiBase();
-      if (!/^https:/.test(base)) { sent.textContent = "Sign-in isn’t available in this preview. Your date is saved in this browser."; return; }
       el.querySelector("#addcal-send").disabled = true;
       sent.textContent = "Sending…";
-      fetch(base + "/auth/request", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email }), credentials: "omit" })
-        .then(function (r) { return r.json().catch(function () { return {}; }); })
-        .then(function (j) {
-          el.querySelector("#addcal-send").disabled = false;
-          sent.textContent = j.success ? "Check your email and open the sign-in link on this device. We’ll add this date after you sign in." : (j.error || "Couldn’t send the link.");
-        })
-        .catch(function () { el.querySelector("#addcal-send").disabled = false; sent.textContent = "Couldn’t reach the sign-in service."; });
+      fetch("/api/auth/request", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ email: email, next: nextPath(item) })
+      }).then(readJson).then(function (j) {
+        el.querySelector("#addcal-send").disabled = false;
+        sent.textContent = (j._status >= 200 && j._status < 300) ? "Check your email and open the sign-in link. You’ll land on your calendar with this saved." : (j.error || "Couldn’t send the link.");
+      }).catch(function () {
+        el.querySelector("#addcal-send").disabled = false;
+        sent.textContent = "Couldn’t reach the sign-in service.";
+      });
     });
     return el;
   }
   function choose(el, item) {
     el._pending = item;
-    el.querySelector("#addcal-msg").textContent = "";
-    var s = session(), base = apiBase();
-    if (s && /^https:/.test(base)) {
-      el.querySelector("#addcal-msg").textContent = "Saving…";
-      fetch(base + "/me/calendar", { method: "POST", headers: { "Content-Type": "application/json", Authorization: "Bearer " + s }, body: JSON.stringify(item), credentials: "omit" })
-        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { j._s = r.status; return j; }); })
-        .then(function (j) {
-          if (j._s === 401) { try { localStorage.removeItem(SESSION); } catch (e) {} showSignin(el); return; }
-          if (j.email || j.calendar) { el.querySelector("#addcal-msg").textContent = "Saved to your camp calendar."; el.querySelector("#addcal-signin").hidden = true; return; }
-          el.querySelector("#addcal-msg").textContent = j.error || "Couldn’t save.";
-        })
-        .catch(function () { el.querySelector("#addcal-msg").textContent = "Couldn’t reach your calendar."; });
-      return;
-    }
-    showSignin(el);
+    el.querySelector("#addcal-signin").hidden = true;
+    el.querySelector("#addcal-msg").textContent = "Saving…";
+    fetch("/api/auth/me", { credentials: "same-origin", headers: { "Accept": "application/json" } })
+      .then(function (r) {
+        if (r.status === 401) { showSignin(el); return null; }
+        if (!r.ok) throw new Error("me");
+        return fetch("/api/calendar", {
+          method: "POST",
+          credentials: "same-origin",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(calendarBody(item))
+        }).then(readJson);
+      })
+      .then(function (j) {
+        if (!j) return;
+        if (j._status === 401) { showSignin(el); return; }
+        if (j.ok && (j._status === 200 || j._status === 201)) {
+          el.querySelector("#addcal-msg").textContent = j.duplicate ? "Already on your calendar." : "Saved to your calendar.";
+          return;
+        }
+        el.querySelector("#addcal-msg").textContent = j.error || "Couldn’t save that date.";
+      })
+      .catch(function () { el.querySelector("#addcal-msg").textContent = "Couldn’t reach your calendar."; });
   }
   function showSignin(el) {
     var box = el.querySelector("#addcal-signin");
     box.hidden = false;
+    el.querySelector("#addcal-msg").textContent = "";
     el.querySelector("#addcal-sent").textContent = "";
     if (box.scrollIntoView) box.scrollIntoView({ block: "nearest" });
     var email = el.querySelector("#addcal-email");
@@ -171,8 +199,7 @@
     [].forEach.call(box.querySelectorAll(".addcal-week"), function (b) {
       b.addEventListener("click", function () {
         var w = weeks[+b.getAttribute("data-i")];
-        var source = kind === "camp" ? "week" : "custom";
-        choose(el, { item_type: kind, handoff: camp.handoff || kind, camp_slug: kind === "camp" ? camp.slug : "", camp: camp.name, title: camp.name, start_date: w.start, end_date: w.end, label: "", source: source });
+        choose(el, { type: kind, item_slug: camp.slug || "", title: camp.name, start_date: w.start, end_date: w.end, is_custom: 0, note: "" });
       });
     });
     if (typeof el.showModal === "function") el.showModal();
@@ -186,7 +213,7 @@
     var name = b.getAttribute("data-camp") || "Camp";
     var kind = b.getAttribute("data-kind") || "camp";
     if (kind === "event" || kind === "party") {
-      openFor({ name: name, slug: slug, item_type: kind, handoff: kind, start: b.getAttribute("data-start") || "", end: b.getAttribute("data-end") || "", sessions: null });
+      openFor({ name: name, slug: slug, item_type: kind, start: b.getAttribute("data-start") || "", end: b.getAttribute("data-end") || "", sessions: null });
       return;
     }
     loadCamps().then(function (list) {

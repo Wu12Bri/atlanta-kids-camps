@@ -277,7 +277,8 @@ export function inviteUrl(slug, weekStart) {
   const q = new URLSearchParams();
   if (slug) q.set("camp", slug);
   if (weekStart && /^\d{4}-\d{2}-\d{2}$/.test(weekStart)) q.set("week", weekStart);
-  return "https://akc-invites.atlantakidscamps.workers.dev/new?" + q.toString();
+  const s = q.toString();
+  return s ? "/invite/new?" + s : "/invite/new";
 }
 function todayIso() {
   const d = new Date();

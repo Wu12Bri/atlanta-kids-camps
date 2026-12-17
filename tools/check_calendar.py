@@ -208,14 +208,14 @@ def main():
     long = cw.event_description({"name": "X", "last_checked": "2026-12-15", "source_url": "https://example.com/" + ("a" * 180), "hours_start": None, "hours_end": None}, False, "2027-06-14")
     if len(long.encode()) < 80:
         bad.append(("fold", "description unexpectedly short"))
-    # Invite friends points at the separate live site, with week only when a date is chosen.
+    # Invite friends is same-origin, with week only when a date is chosen.
     invite_js = subprocess.run(
         ["node", "--input-type=module", "-e",
          'import { inviteUrl } from "./calendar.js";'
          'const a = inviteUrl("school-of-rock-east-cobb-music-camps", "2027-06-21");'
          'const b = inviteUrl("school-of-rock-east-cobb-music-camps", "");'
-         'if (a !== "https://akc-invites.atlantakidscamps.workers.dev/new?camp=school-of-rock-east-cobb-music-camps&week=2027-06-21") process.exit(2);'
-         'if (b !== "https://akc-invites.atlantakidscamps.workers.dev/new?camp=school-of-rock-east-cobb-music-camps") process.exit(3);'
+         'if (a !== "/invite/new?camp=school-of-rock-east-cobb-music-camps&week=2027-06-21") process.exit(2);'
+         'if (b !== "/invite/new?camp=school-of-rock-east-cobb-music-camps") process.exit(3);'
          'process.stdout.write(a + "\\n" + b);'],
         cwd=R, capture_output=True, text=True)
     if invite_js.returncode != 0:
