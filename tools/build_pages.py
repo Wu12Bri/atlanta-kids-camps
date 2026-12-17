@@ -7,6 +7,7 @@ shows as "not announced yet" -- nothing is guessed. Also refreshes sitemap.xml, 
 homepage "Browse by town" block. Listings removed from data.json lose their page on the next run.
 """
 import datetime, html, json, os, re, shutil, sys, importlib.util
+from urllib.parse import urlparse
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True
 _sp = importlib.util.spec_from_file_location("build_landing", f"{R}/tools/build_landing.py")
@@ -164,6 +165,32 @@ def desc_for(c):
     d = f'{c["name"]} ({c["area"].split(",")[0].split("(")[0].strip()}): ' + "; ".join(b for b in bits if b) + f'. Sign-up: {c["registration"]}'
     return d if len(d) <= 158 else d[:155].rsplit(" ", 1)[0] + "…"
 
+_GENERIC_HOSTS = {"cobbcounty.gov", "assets.cobbcounty.gov", "mariettaga.gov", "acworth-ga.gov"}
+def _host(url):
+    h = (urlparse(url or "").hostname or "").lower()
+    return h[4:] if h.startswith("www.") else h
+def party_for_camp(c):
+    """A party venue that is the same provider as this camp, matched by website or a specific provider name."""
+    path = os.path.join(R, "parties.json")
+    if not os.path.exists(path):
+        return None
+    parties = json.load(open(path))
+    host = _host(c.get("source_url"))
+    prov = (c.get("provider") or "").lower()
+    if host and host not in _GENERIC_HOSTS:
+        for p in parties:
+            if _host(p.get("source_url")) == host:
+                return p
+    if "cobb county parks" in prov or prov.startswith("cobb parks"):
+        for p in parties:
+            if p["slug"] == "cobb-county-parks-picnic-pavilion-reservations":
+                return p
+    if "city of marietta parks" in prov:
+        for p in parties:
+            if p["slug"] == "marietta-city-park-pavilion-rentals":
+                return p
+    return None
+
 def related(c, n=6):
     ks = [k for k in c.get("interests", []) if k not in ("free", "unusual", "day", "break", "after")] or c.get("interests", [])
     pool = [x for x in C if x is not c and set(ks) & set(x.get("interests", []))]
@@ -208,7 +235,9 @@ def camp_page(c, dialog):
             f'<li><a href="/?interest={e(ck)}#camps">More {e(LAB.get(ck, "similar").lower())} programs</a> in the directory</li>' if ck else "",
             *[f'<li><a href="/{t["slug"]}/">{e(t["town"])} camps &amp; classes</a></li>' for t in tw],
             '<li><a href="/cobb/">All Cobb County programs</a></li>' if c["county"] in ("cobb", "metro") else "",
-            '<li><a href="/#deadlines">All sign-up deadlines</a></li></ul>',
+            '<li><a href="/#deadlines">All sign-up deadlines</a></li>',
+            (f'<li><a href="/parties/#{e(party_for_camp(c)["slug"])}">Also hosts birthday parties →</a></li>' if party_for_camp(c) else ""),
+            '</ul>',
             '<p class="small">Spot a wrong date or price? The camp’s own page is always the final word; we recheck listings regularly.</p></aside>']
     rel = related(c)
     relh = ('<section class="section" style="padding-left:0;padding-right:0"><h2>Similar programs</h2><ul class="related">' +

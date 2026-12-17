@@ -291,6 +291,11 @@ print("landing pages:"); _bl.build()
 _bp = _load("build_pages")
 _bp.build()
 
+# ---- parties and events directories (verified JSON only)
+_bd = _load("build_directories")
+print("events and parties:")
+_bd.build()
+
 def apply_nav(s):
     """Rewrite the main nav in place so hand-maintained pages pick up the shared menu."""
     m = re.search(r'<nav aria-label="Main".*?</nav>', s, re.S)
@@ -304,7 +309,8 @@ def apply_nav(s):
     cm = re.search(r'href="([^"]+)"[^>]*aria-current="page"|aria-current="page"[^>]*href="([^"]+)"', block)
     if cm:
         href = cm.group(1) or cm.group(2)
-        for key, bit in (("account", "account/"), ("planner", "planner/"), ("classes", "classes/"),
+        for key, bit in (("account", "account/"), ("planner", "planner/"), ("events", "events/"),
+                         ("parties", "parties/"), ("classes", "classes/"),
                          ("cobb", "cobb/"), ("featured", "featured/"), ("camps", "#camps")):
             if bit in href:
                 current = key

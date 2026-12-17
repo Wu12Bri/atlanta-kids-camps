@@ -22,9 +22,8 @@ NA = "not announced yet"
 def nav_html(prefix="", current=None):
     """Top nav shared by every page. prefix is '', '../', or '/'.
 
-    Four primary links (Camps, Classes, Summer Planner, Saved camps) plus a More
-    menu. Summer Planner is the week-by-week gap planner; Saved camps is the
-    optional account calendar. A <details> drawer keeps phones to one header row.
+    Primary links: Camps, Classes, Events, Parties, My Calendar, plus a More
+    menu (Summer Planner, deadlines, Cobb, for camps).
     """
     def link(path, text, key, cls="", title=""):
         attrs = []
@@ -38,6 +37,7 @@ def nav_html(prefix="", current=None):
         return f'<a href="{prefix}{path}"{attr}>{text}</a>'
     more = (
         '<details class="nav-more"><summary>More</summary><div class="nav-pop">'
+        + link("planner/", "Summer Planner", "planner", title="Plan which summer weeks you still need covered")
         + link("#deadlines", "Deadlines", "deadlines")
         + link("#free", "Free &amp; low-cost", "free")
         + link("cobb/", "Cobb", "cobb")
@@ -51,10 +51,10 @@ def nav_html(prefix="", current=None):
         '<span class="sr">Menu</span></label><div class="nav-links">'
         + link("#camps", "Camps", "camps")
         + link("classes/", "Classes", "classes")
-        + link("planner/", "Summer Planner", "planner", cls="nav-hot",
-               title="Plan which summer weeks you still need covered")
-        + link("account/", "Saved camps", "account", cls="nav-saved",
-               title="Camps you saved and your sign-up calendar")
+        + link("events/", "Events", "events")
+        + link("parties/", "Parties", "parties")
+        + link("account/", "My Calendar", "account", cls="nav-saved",
+               title="Dates you saved and your sign-up calendar")
         + more
         + "</div></nav>"
     )

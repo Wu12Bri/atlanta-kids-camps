@@ -94,7 +94,8 @@
       var note = el.querySelector("#addcal-note").value.trim();
       if (!start) { el.querySelector("#addcal-msg").textContent = "Pick a start date."; return; }
       if (end && end < start) { el.querySelector("#addcal-msg").textContent = "End date is before the start date."; return; }
-      choose(el, { item_type: "camp", handoff: "camp", camp_slug: st.slug, camp: st.name, title: st.name, start_date: start, end_date: end || start, label: note, source: "custom" });
+      var kind = st.item_type || "camp";
+      choose(el, { item_type: kind, handoff: st.handoff || kind, camp_slug: kind === "camp" ? st.slug : "", camp: st.name, title: st.name, start_date: start, end_date: end || start, label: note, source: "custom" });
     });
     el.querySelector("#addcal-send").addEventListener("click", function () {
       var email = el.querySelector("#addcal-email").value.trim();
@@ -153,15 +154,25 @@
     el.querySelector("#addcal-start").value = "";
     el.querySelector("#addcal-end").value = "";
     el.querySelector("#addcal-note").value = "";
+    el.querySelector("#addcal-note").placeholder = (camp.item_type === "party") ? "e.g. 2pm, backyard" : "e.g. Grandma’s week";
+    var kind = camp.item_type || "camp";
     var box = el.querySelector("#addcal-weeks");
-    var weeks = weeksOf(camp.sessions);
+    var weeks = [];
+    if (kind === "event" && camp.start) weeks = [{ start: camp.start, end: camp.end || camp.start }];
+    else if (kind === "camp") weeks = weeksOf(camp.sessions);
+    el.querySelector("#addcal-spots").textContent = kind === "camp" ? SPOTS : "We don’t email anyone, and we don’t hold spots.";
+    if (camp.start) {
+      el.querySelector("#addcal-start").value = camp.start;
+      el.querySelector("#addcal-end").value = camp.end && camp.end !== camp.start ? camp.end : "";
+    }
     box.innerHTML = weeks.length ? weeks.map(function (w, i) {
       return '<button type="button" class="btn ghost sm addcal-week" data-i="' + i + '">' + esc(labelWeek(w)) + "</button>";
-    }).join("") : '<p class="small">2027 weeks aren’t posted yet. Use Make custom.</p>';
+    }).join("") : (kind === "party" ? '<p class="small">Pick the party date below.</p>' : '<p class="small">2027 weeks aren’t posted yet. Use Make custom.</p>');
     [].forEach.call(box.querySelectorAll(".addcal-week"), function (b) {
       b.addEventListener("click", function () {
         var w = weeks[+b.getAttribute("data-i")];
-        choose(el, { item_type: "camp", handoff: "camp", camp_slug: camp.slug, camp: camp.name, title: camp.name, start_date: w.start, end_date: w.end, label: "", source: "week" });
+        var source = kind === "camp" ? "week" : "custom";
+        choose(el, { item_type: kind, handoff: camp.handoff || kind, camp_slug: kind === "camp" ? camp.slug : "", camp: camp.name, title: camp.name, start_date: w.start, end_date: w.end, label: "", source: source });
       });
     });
     if (typeof el.showModal === "function") el.showModal();
@@ -173,6 +184,11 @@
     e.preventDefault();
     var slug = b.getAttribute("data-slug") || "";
     var name = b.getAttribute("data-camp") || "Camp";
+    var kind = b.getAttribute("data-kind") || "camp";
+    if (kind === "event" || kind === "party") {
+      openFor({ name: name, slug: slug, item_type: kind, handoff: kind, start: b.getAttribute("data-start") || "", end: b.getAttribute("data-end") || "", sessions: null });
+      return;
+    }
     loadCamps().then(function (list) {
       var camp = null;
       for (var i = 0; i < list.length; i++) if (list[i].slug === slug || list[i].name === name) { camp = list[i]; break; }

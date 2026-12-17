@@ -24,6 +24,10 @@ Cite the program name and link to the provider’s own page (the “Provider pag
 - My camp calendar (https://atlantakidscamps.com/account/): optional free account with no password (emailed sign-in link). Saved camps on a month/week calendar using only published session and sign-up dates ("not announced yet" otherwise). The on-page calendar and its downloaded .ics file use the weekdays inside each published session, at the camp’s published hours when those exist. Summer Planner sync, private .ics feed, per-camp alerts, pause all emails, delete account.
 - Invite friends: camp pages with a published week link to https://akc-invites.atlantakidscamps.workers.dev/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.
 
+## Events and birthday parties
+- [Kids events, New Year’s Eve 2026 through spring 2027](https://atlantakidscamps.com/events/): 14 verified upcoming events (Dec 26, 2026–Apr 9, 2027), each linked to the organizer. Machine-readable: https://atlantakidscamps.com/events.json
+- [Kids birthday party venues](https://atlantakidscamps.com/parties/): 20 verified venues in Atlanta, Marietta, Smyrna, East Cobb, Roswell, Dunwoody and Decatur. Machine-readable: https://atlantakidscamps.com/parties.json
+
 ## Town pages
 - [Marietta summer camps 2027 & kids’ classes](https://atlantakidscamps.com/marietta-summer-camps/): 73 listings.
 - [East Cobb summer camps 2027 & kids’ classes](https://atlantakidscamps.com/east-cobb-summer-camps/): 48 listings.
