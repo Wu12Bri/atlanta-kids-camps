@@ -5,10 +5,11 @@
   var cfg = window.SITE_CONFIG || {};
   var API = String(cfg.signupEndpoint || "").replace(/\/$/, "");
   var CAMPS = window.CAMPS || [];
-  var SK = "akc_session", PK = "akc_pending_saves", NK = "akc_saved_names", PLK = "akc_planner_v1", PTS = "akc_planner_ts";
+  var SK = "akc_session", PK = "akc_pending_saves", NK = "akc_saved_names", PLK = "akc_planner_v1", PTS = "akc_planner_ts", CALP = "akc_pending_calendar";
+  var INVITE_BASE_URL = "https://akc-invites.atlantakidscamps.workers.dev";
   var MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   var DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
-  var me = null, view = "month", cursor = null, PRI = { signup: 0, cov: 1, gap: 2, session: 3 };
+  var me = null, view = "month", cursor = null, PRI = { signup: 0, pick: 1, cov: 2, gap: 3, session: 4 };
   function $(i) { return document.getElementById(i); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]; }); }
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -19,6 +20,7 @@
   function monday(d) { var w = (d.getUTCDay() + 6) % 7; return add(d, -w); }
   function short(d) { return MON[d.getUTCMonth()].slice(0, 3) + " " + d.getUTCDate(); }
   function byName(n) { for (var i = 0; i < CAMPS.length; i++) if (CAMPS[i].name === n) return CAMPS[i]; return null; }
+  function bySlug(s) { for (var i = 0; i < CAMPS.length; i++) if (CAMPS[i].slug === s) return CAMPS[i]; return null; }
   function msg(id, t, bad) { var el = $(id); if (!el) return; el.textContent = t || ""; el.hidden = !t; el.classList.toggle("bad", !!bad); }
 
   function api(path, body, method) {
@@ -87,6 +89,9 @@
         (c.sessions || []).forEach(function (x) { ev.push({ type: "session", start: x.start, end: x.end, title: c.name, camp: c }); });
       }
       (c.reg_dates || []).forEach(function (r) { ev.push({ type: "signup", start: r.date, end: r.date, title: r.label + ": " + c.name, camp: c }); });
+    });
+    (me && me.calendar || []).forEach(function (it) {
+      ev.push({ type: "pick", start: it.start_date, end: it.end_date || it.start_date, title: it.title + (it.label ? " · " + it.label : ""), camp: it.camp_slug ? bySlug(it.camp_slug) : null });
     });
     var p = planner(), pw = plannerWeeks(p);
     if (p && ((p.covered || []).length || (p.needs && p.needs.age))) {
@@ -199,6 +204,20 @@
         }));
       });
     });
+    (me && me.calendar || []).forEach(function (it) {
+      var c = it.camp_slug ? bySlug(it.camp_slug) : null;
+      if (it.source === "week" && c && C.campHours(c)) {
+        var days = C.campDays(it.start_date, it.end_date || it.start_date);
+        if (days.length) list.push(C.eventForWeek(Object.assign({}, c, { name: it.title }), { start: days[0], days: days }));
+      } else {
+        list.push(C.allDaySpan({
+          uid: "item-" + it.id + "@atlantakidscamps.com",
+          summary: it.title,
+          description: (it.label ? it.label + ". " : "") + "We don’t hold spots — register directly with the camp.",
+          url: c ? c.source_url : "", start: it.start_date, end: it.end_date || it.start_date
+        }));
+      }
+    });
     var p = planner(), pw = plannerWeeks(p);
     if (p && ((p.covered || []).length || (p.needs && p.needs.age))) {
       pw.covered.forEach(function (c, k) {
@@ -278,8 +297,57 @@
     $("pause-btn").textContent = me.paused ? "Resume emails" : "Pause all emails";
     $("ics-url").value = me.ics_url || "";
     $("ics-sub").href = String(me.ics_url || "").replace(/^https:/, "webcal:");
-    cacheNames(); renderSaved(); renderCal(); fillAlerts();
+    cacheNames(); renderSaved(); renderCal(); renderItems(); fillAlerts();
   }
+  function renderItems() {
+    var list = me.calendar || [];
+    var ul = $("cal-items"); if (!ul) return;
+    ul.innerHTML = list.length ? list.map(function (it) {
+      var when = it.start_date === it.end_date ? it.start_date : it.start_date + " – " + it.end_date;
+      return '<li><span><strong>' + esc(it.title) + '</strong><span class="small"> ' + esc(when) + (it.label ? " · " + esc(it.label) : "") + " · " + esc(it.source === "week" ? "published week" : it.handoff || it.item_type) + '</span></span>' +
+        '<button type="button" class="btn ghost xs cal-rm" data-id="' + esc(it.id) + '">Remove</button></li>';
+    }).join("") : '<li class="small">Nothing saved yet. Use Add to your calendar on a camp card.</li>';
+  }
+  if ($("cal-items")) $("cal-items").addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".cal-rm"); if (!b) return;
+    api("/me/calendar/remove", { id: b.getAttribute("data-id") }).then(accept);
+  });
+  function inviteHref(item) {
+    var u = new URL("/new", INVITE_BASE_URL);
+    if (item.camp_slug && item.source === "week") {
+      u.searchParams.set("camp", item.camp_slug);
+      u.searchParams.set("week", item.start_date);
+    } else {
+      u.searchParams.set("type", item.handoff || item.item_type || "event");
+      u.searchParams.set("title", item.title || "");
+      u.searchParams.set("date", item.start_date || "");
+      if (item.end_date && item.end_date !== item.start_date) u.searchParams.set("end", item.end_date);
+    }
+    return u.toString();
+  }
+  function openInvite() {
+    var dlg = $("invite-dlg"); if (!dlg) return;
+    var box = $("invite-saved");
+    var items = me.calendar || [];
+    box.innerHTML = items.length ? items.map(function (it, i) {
+      return '<label><input type="radio" name="inv-pick" value="' + i + '"> ' + esc(it.title) + " · " + esc(it.start_date) + "</label>";
+    }).join("") : '<p class="small">Nothing saved yet. Use Make custom.</p>';
+    $("invite-err").textContent = "";
+    if (dlg.showModal) dlg.showModal();
+  }
+  if ($("invite-friends")) $("invite-friends").onclick = openInvite;
+  if ($("invite-x")) $("invite-x").onclick = function () { $("invite-dlg").close(); };
+  if ($("invite-form")) $("invite-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var picked = document.querySelector('input[name="inv-pick"]:checked');
+    var err = $("invite-err");
+    if (picked) { location.href = inviteHref((me.calendar || [])[+picked.value]); return; }
+    var title = $("inv-title").value.trim(), date = $("inv-date").value, end = $("inv-end").value, kind = $("inv-kind").value;
+    if (!title || !date) { err.textContent = "Add a title and a date, or pick something already saved."; return; }
+    if (end && end < date) { err.textContent = "End date is before the start date."; return; }
+    var type = kind === "party" ? "party" : kind === "camp" ? "camp" : "event";
+    location.href = inviteHref({ source: "custom", handoff: kind, item_type: type, title: title, start_date: date, end_date: end || date });
+  });
   function showSignin(t) { $("app").hidden = true; $("signin").hidden = false; if (t) $("login-msg").textContent = t; }
   function flushPending() {
     var pend = []; try { pend = JSON.parse(ls(PK) || "[]"); } catch (e) {}
@@ -287,11 +355,17 @@
     ls(PK, null);
     return pend.reduce(function (p, n) { return p.then(function () { return api("/me/camps", { camp: n }); }); }, Promise.resolve()).then(function () { msg("app-msg", "Saved " + pend.join(", ") + "."); });
   }
+  function flushCalendar() {
+    var raw = ls(CALP); if (!raw) return Promise.resolve();
+    var item; try { item = JSON.parse(raw); } catch (e) { ls(CALP, null); return Promise.resolve(); }
+    ls(CALP, null);
+    return api("/me/calendar", item).then(function (j) { if (j && j.email) me = j; msg("app-msg", "Saved " + (item.title || "that date") + " to your calendar."); });
+  }
   function load() {
-    if (!ls(SK)) { showSignin(); var pend = []; try { pend = JSON.parse(ls(PK) || "[]"); } catch (e) {} if (pend.length) $("login-msg").textContent = "Sign in to save " + pend.join(", ") + " to your calendar."; return; }
+    if (!ls(SK)) { showSignin(); var pend = []; try { pend = JSON.parse(ls(PK) || "[]"); } catch (e) {} var cal = ls(CALP); if (pend.length || cal) $("login-msg").textContent = "Sign in to save this to your camp calendar. No password needed."; return; }
     api("/me").then(function (j) {
       if (j._status === 401 || !j.email) { showSignin(j._status === 401 ? "Please sign in again." : "Couldn’t load your account. Please try again."); return; }
-      me = j; return flushPending().then(function () { return api("/me"); }).then(function (j2) { if (j2 && j2.email) me = j2; render(); syncPlanner(); });
+      me = j; return flushPending().then(function () { return flushCalendar(); }).then(function () { return api("/me"); }).then(function (j2) { if (j2 && j2.email) me = j2; render(); syncPlanner(); });
     }).catch(function () { showSignin("Couldn’t reach our server. Please try again."); });
   }
   verifyFromHash().then(function (v) {

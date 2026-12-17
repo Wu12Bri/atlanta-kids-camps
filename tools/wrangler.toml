@@ -1,0 +1,10 @@
+# Local preview only. Do not deploy until the owner says so.
+name = "atlanta-kids-camps-signup"
+main = "signup-worker.js"
+compatibility_date = "2024-11-05"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "akc-accounts"
+database_id = "7271bbde-22aa-4550-afc5-c8ce22c1b6cf"
+migrations_dir = "migrations"

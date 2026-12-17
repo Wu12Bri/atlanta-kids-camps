@@ -28,7 +28,7 @@ def head(title, desc, url, ld, og_type="website"):
             f'<meta property="og:type" content="{og_type}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}">{OG}\n'
             '<link rel="icon" href="/og.svg"><link rel="stylesheet" href="/styles.css"><script src="/config.js"></script>'
             '<script>window.MOGUL_STATS={endpoint:(window.SITE_CONFIG&&window.SITE_CONFIG.statsEndpoint)||"",site:(window.SITE_CONFIG&&window.SITE_CONFIG.statsSite)||"kids-camps"};</script>'
-            '<script src="/stats.js" defer></script><script src="/app.js" defer></script>'
+            '<script src="/stats.js" defer></script><script src="/app.js" defer></script><script src="/addcal.js" defer></script>'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script></head>'
             f'<body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap nav">{BRAND}\n{bl.nav_html("/")}</div></header><main id="main">\n')
 
@@ -199,7 +199,8 @@ def camp_page(c, dialog):
     tg = ('<p class="tags">' + "".join(f'<a class="tag" href="/?interest={k}#camps">{e(LAB[k])}</a>' for k in tags) + "</p>") if tags else ""
     ck = next((k for k in bl.CAT_KEY_ORDER if k in tags), (tags or [""])[0])
     area_lbl = cl if c["county"] not in ("metro", "day-trip") else ""
-    actions = (f'<div class="card-actions"><button type="button" class="btn alert-open" data-camp="{e(c["name"])}" data-activity="{e(c["category"])}" data-cat="{e(ck)}" data-area="{e(area_lbl)}">🔔 Email me when sign-ups open</button>'
+    actions = (f'<div class="card-actions"><button type="button" class="btn add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button>'
+               f'<button type="button" class="btn alert-open" data-camp="{e(c["name"])}" data-activity="{e(c["category"])}" data-cat="{e(ck)}" data-area="{e(area_lbl)}">🔔 Email me when sign-ups open</button>'
                f'<button type="button" class="btn ghost save-camp" data-camp="{e(c["name"])}" aria-label="Save {e(c["name"])} to my camp calendar">☆ Save</button></div>')
     tw = towns_for(c)
     side = ['<aside class="camp-side"><h2>Plan around it</h2><ul>',

@@ -23,6 +23,8 @@
  *   GET  /me                        account, saved camps + alert toggles, planner, .ics feed URL
  *   POST /me/camps {camp, alert_open, alert_remind}   save / update a camp
  *   POST /me/camps/remove {camp}
+ *   POST /me/calendar               save a listed week or custom date (camp, event, or party)
+ *   POST /me/calendar/remove {id}
  *   POST /me/planner {planner}      Summer Planner sync
  *   POST /me/alerts {area, activities[], seasons}     signed-in preference change
  *   POST /me/pause {paused}         pause / resume all email
@@ -404,9 +406,75 @@ async function meJson(env, url, a) {
     email: a.email, paused: !!a.paused, created_at: a.created_at,
     camps: camps.map((c) => ({ camp: c.camp, alert_open: !!c.alert_open, alert_remind: !!c.alert_remind })),
     planner, planner_updated: a.planner_updated || 0,
+    calendar: await calendarItems(env, a.id),
     ics_url: url.origin + "/ics/" + a.ics_token + ".ics",
     alerts,
   };
+}
+async function calendarItems(env, accountId) {
+  try {
+    const rows = (await env.DB.prepare(
+      "SELECT id, item_type, handoff, camp, camp_slug, title, start_date, end_date, label, source, created_at FROM calendar_items WHERE account_id = ? ORDER BY start_date, created_at"
+    ).bind(accountId).all()).results || [];
+    return rows.map((r) => ({
+      id: r.id, item_type: r.item_type, handoff: r.handoff, camp: r.camp || "", camp_slug: r.camp_slug || "",
+      title: r.title, start_date: r.start_date, end_date: r.end_date || r.start_date, label: r.label || "", source: r.source,
+    }));
+  } catch { return []; }
+}
+function isoDate(s) { return typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s); }
+function isoAdd(iso, n) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  dt.setUTCDate(dt.getUTCDate() + n);
+  return dt.toISOString().slice(0, 10);
+}
+function publishedWeeks(sessions) {
+  const weeks = [];
+  for (const se of sessions || []) {
+    if (!se || !isoDate(se.start) || !isoDate(se.end) || se.end < se.start) continue;
+    let cur = null;
+    for (let d = se.start, n = 0; d <= se.end && n < 800; d = isoAdd(d, 1), n++) {
+      const wd = new Date(d + "T00:00:00Z").getUTCDay();
+      if (wd === 0 || wd === 6) continue;
+      const monday = isoAdd(d, 1 - wd);
+      if (!cur || cur.monday !== monday) { if (cur) weeks.push(cur); cur = { monday, start: d, end: d }; }
+      else cur.end = d;
+    }
+    if (cur) weeks.push(cur);
+  }
+  return weeks;
+}
+async function normalizeCalendarItem(env, body) {
+  const source = body.source === "week" ? "week" : "custom";
+  const types = { camp: "camp", event: "event", party: "party" };
+  const handoffs = { camp: "camp", event: "event", party: "party", playdate: "playdate" };
+  let itemType = types[body.item_type] || "camp";
+  let handoff = handoffs[body.handoff] || itemType;
+  if (handoff === "playdate") itemType = "event";
+  const start = String(body.start_date || "");
+  let end = String(body.end_date || start);
+  if (!isoDate(start) || !isoDate(end)) return { error: "Use a real start date." };
+  if (end < start) return { error: "End date is before the start date." };
+  const label = clip(body.label).slice(0, 80);
+  const slug = String(body.camp_slug || "");
+  let campName = clip(body.camp || body.title).slice(0, 180);
+  let title = clip(body.title || campName).slice(0, 80);
+  if (source === "week") {
+    if (!/^[a-z0-9-]{1,80}$/.test(slug)) return { error: "unknown camp" };
+    const list = await siteCamps();
+    if (!list) return { error: "camp list unavailable" };
+    const camp = list.find((c) => c.slug === slug);
+    if (!camp) return { error: "unknown camp" };
+    const week = publishedWeeks(camp.sessions).find((w) => w.start === start);
+    if (!week) return { error: "That week isn’t a published camp week." };
+    campName = camp.name.slice(0, 180);
+    title = camp.name.slice(0, 80);
+    end = week.end;
+    itemType = "camp";
+    handoff = "camp";
+  } else if (!title) return { error: "Add a short title." };
+  return { item_type: itemType, handoff, camp: campName || null, camp_slug: slug || null, title, start_date: start, end_date: end, label: label || null, source };
 }
 
 // Make sure an account with alerts on has a Resend contact (so every alert email carries the unsubscribe and the
@@ -446,6 +514,28 @@ async function handleMe(req, env, url, a, body) {
   }
   if (p === "/me/camps/remove") {
     await env.DB.prepare("DELETE FROM saved_camps WHERE account_id = ? AND camp = ?").bind(a.id, clip(body.camp)).run();
+    return json(req, await meJson(env, url, a), 200);
+  }
+  if (p === "/me/calendar") {
+    const item = await normalizeCalendarItem(env, body);
+    if (item.error) return json(req, { error: item.error }, 400);
+    const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM calendar_items WHERE account_id = ?").bind(a.id).first();
+    if (n && Number(n.n) >= 200) return json(req, { error: "You can save up to 200 calendar items." }, 400);
+    await env.DB.prepare(
+      `INSERT INTO calendar_items (id, account_id, item_type, handoff, camp, camp_slug, title, start_date, end_date, label, source, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+    ).bind(randomToken(12), a.id, item.item_type, item.handoff, item.camp, item.camp_slug, item.title, item.start_date, item.end_date, item.label, item.source, t).run();
+    if (item.source === "week" && item.camp) {
+      await env.DB.prepare(
+        "INSERT INTO saved_camps (account_id, camp, alert_open, alert_remind, added_at) VALUES (?, ?, 1, 1, ?) ON CONFLICT(account_id, camp) DO NOTHING"
+      ).bind(a.id, item.camp, t).run();
+    }
+    return json(req, await meJson(env, url, a), 200);
+  }
+  if (p === "/me/calendar/remove") {
+    const id = String(body.id || "");
+    if (!/^[A-Za-z0-9_-]{10,40}$/.test(id)) return json(req, { error: "unknown item" }, 400);
+    await env.DB.prepare("DELETE FROM calendar_items WHERE id = ? AND account_id = ?").bind(id, a.id).run();
     return json(req, await meJson(env, url, a), 200);
   }
   if (p === "/me/planner") {
@@ -500,6 +590,7 @@ async function handleMe(req, env, url, a, body) {
       if (!r.ok && r.status !== 404) return json(req, { error: "couldn't delete the email contact; nothing was deleted, please try again" }, 502);
       resend = "deleted";
     }
+    try { await env.DB.prepare("DELETE FROM calendar_items WHERE account_id = ?").bind(a.id).run(); } catch { /* calendar_items arrives with the migration */ }
     const out = await env.DB.batch([
       env.DB.prepare("DELETE FROM saved_camps WHERE account_id = ?").bind(a.id),
       env.DB.prepare("DELETE FROM sessions WHERE account_id = ?").bind(a.id),
@@ -550,6 +641,9 @@ async function handleIcs(env, token) {
     i++;
     for (const se of c.sessions || []) ev("s" + i + "-" + se.start + "-" + a.ics_token.slice(0, 6), se.start, se.end, c.name + " (published 2027 dates)", "Dates from the provider page, checked " + c.last_checked + ". Confirm with the provider.", c.source_url);
     for (const r of c.reg_dates || []) ev("r" + i + "-" + r.date + "-" + a.ics_token.slice(0, 6), r.date, r.date, r.label + ": " + c.name, (c.registration || "") + " (checked " + c.last_checked + ")", c.source_url);
+  }
+  for (const it of await calendarItems(env, a.id)) {
+    ev("item-" + it.id, it.start_date, it.end_date || it.start_date, it.title, (it.label ? it.label + ". " : "") + "We don’t hold spots — register directly with the camp.", "");
   }
   let pl = null;
   try { pl = a.planner ? JSON.parse(a.planner) : null; } catch {}

@@ -1,34 +1,44 @@
-# Preview: camp-week calendar
+# Preview: camp calendar picks and Invite friends
 
-This branch adds weekday-and-time calendar buttons on camp pages, and an **Invite friends** link to the separate invite site at `https://akc-invites.atlantakidscamps.workers.dev`. It does not change the signup Worker. Launch is a merge to `main` (GitHub Pages). No D1 migration and no Worker deploy.
+Branch `group-invites` is rebased on `origin/main` (`0158aaf`, including the Dec 17 recheck and the split `.github/workflows/pages.yml`). The signup Worker is **not** deployed. `main` is not updated.
 
 ## What a parent sees
 
-On each camp page that has published `sessions` still ahead (33 camps today), a parent picks one week and can:
+**Add to your calendar** is on every camp card (home directory, `/cobb/`, `/classes/`, town and search pages, and camp detail pages). It opens **Pick a date**:
 
-- open **Google Calendar** for that week’s real weekdays and hours (`ctz=America/New_York` and `recur=RRULE:FREQ=DAILY;BYDAY=…;COUNT=…` when hours are published)
-- download **Apple / Outlook (.ics)** for the same week
-- follow **Invite friends** to `https://akc-invites.atlantakidscamps.workers.dev/new?camp=<listing slug>&week=<YYYY-MM-DD>`
+- Published 2027 weeks are one-tap options when `sessions` exist.
+- **Make custom** is always there (start date, optional end date, optional note), including when 2027 dates are not posted.
 
-The week in that link updates when the picker changes. If no week is selected, `week` is omitted. Camps with no sessions do not show the widget.
+If they are already signed in, the week or custom date is saved on their account. If not, the dialog asks: “Enter your email to save this to your camp calendar — no password needed.” The pick is stored in `localStorage` (`akc_pending_calendar`) and saved after they open the magic-link on this device. The line **We don’t hold spots — register directly with the camp** stays in the dialog.
 
-Under the buttons: **We don’t hold spots — register with the camp.**
+Camp detail pages still have the weekday Google Calendar link and Apple/Outlook `.ics` download (Eastern time, `RRULE` on the published weekdays, all-day with “Hours not posted yet — check with the camp” when hours are missing).
 
-Days are the weekdays inside the session’s published start and end. Weekends are left out. A Tuesday–Friday holiday week (Josh Powell, June 1–4, 2027) is `BYDAY=TU,WE,TH,FR`. Hours come from `hours_start` / `hours_end` when both are valid `HH:MM` values (18 of those 33 camps). Otherwise the event is all-day and the page says **Hours not posted yet — check with the camp**.
+**My camp calendar** lists saved weeks and custom dates, keeps the `.ics` download and the private feed, and has **Invite friends**. That picker uses a saved item or **Make custom** (camp, birthday party, playdate, or event) and opens Fair Play’s invite site. Nothing on this site emails invitees.
 
-The Summer Planner still points at Invite friends on the camp page. My camp calendar’s on-page calendar and downloaded `.ics` use the same weekday/hour rules. The signup Worker’s private feed is unchanged.
+The handoff base is one constant, `INVITE_BASE_URL`, currently `https://akc-invites.atlantakidscamps.workers.dev`:
 
-## Launch
+- saved camp week: `/new?camp=<slug>&week=<YYYY-MM-DD>`
+- custom: `/new?type=<camp|party|playdate|event>&title=<...>&date=<...>`
 
-Merge this branch to `main`. GitHub Pages publishes the camp pages and `calendar.js`. Nothing else has to be deployed.
+Change `INVITE_BASE_URL` in `account/account.js` when Fair Play confirms the `atlantakidscamps.com` path.
+
+## Worker (not deployed)
+
+`tools/signup-worker.js` adds `POST /me/calendar` and `POST /me/calendar/remove`. Items are `camp`, `event`, or `party`. A published week must match `data.json`. Custom dates do not. `GET /me` and the private `.ics` feed include the items. Existing `saved_camps` rows are unchanged; saving a published week also keeps that camp on the account.
+
+Migration (do not apply to production until you choose to launch the Worker):
+
+`tools/migrations/0001_calendar_items.sql`
+
+```bash
+npx wrangler d1 migrations apply akc-accounts --remote --config tools/wrangler.toml
+npx wrangler deploy --config tools/wrangler.toml
+```
+
+Apply the migration before the deploy. Until then, the new buttons call the live Worker and get an error, because that table is not in production yet. Merging to `main` publishes the pages only.
 
 ## Checks
 
-- `python3 tools/check_weekdays.py` — 0 wrong.
-- `python3 tools/check_calendar.py` — 33 camps with sessions, 18 with hours, 188 weeks, 0 problems, including the Invite friends URL (with `week`, and without it when no date is passed). `.ics` files parse with the Python `icalendar` package.
-
-## Still worth a decision
-
-1. Published Saturdays and Sunday starts (a few 4-H, theatre, and film sessions) are omitted. Say if those camps should keep the weekend days the provider listed.
-2. Hours are one pair per camp. A note such as “Rookies 9am–noon” does not change the calendar when `hours_start` / `hours_end` are the full camp day.
-3. A Monday inside a published range is included. The calendar does not guess that a holiday is closed.
+- `python3 tools/check_weekdays.py` — 0 wrong (40 registration dates, 67 weekday labels).
+- `python3 tools/check_calendar.py` — 34 camps with sessions, 20 with hours, 192 weeks, 0 problems.
+- Local Worker only (not deployed): saved a published School of Rock week and a custom party, rejected a date that is not a published week, and saw both items on the `.ics` feed. No sign-in email was sent.

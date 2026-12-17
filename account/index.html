@@ -31,6 +31,24 @@
 <p class="acct-status" id="pause-banner" hidden>Emails are paused. You won’t get any alerts until you resume them below.</p></div>
 <p id="app-msg" class="note" role="status" aria-live="polite" hidden></p>
 
+<div class="acct-card">
+<h2>Your dates</h2>
+<p class="small">Weeks you picked and custom dates. We don’t hold spots — register directly with the camp.</p>
+<ul id="cal-items" class="cal-items"></ul>
+<p><button type="button" class="btn sm" id="invite-friends">Invite friends</button></p>
+</div>
+<dialog id="invite-dlg" class="dlg addcal-dlg" aria-labelledby="invite-title"><form id="invite-form">
+<div class="dlg-head"><h2 id="invite-title">Invite friends</h2><button type="button" class="x" id="invite-x" aria-label="Close">×</button></div>
+<p class="small">Pick something already on your calendar, or make a custom invite. We don’t email anyone, and we don’t hold spots — register directly with the camp.</p>
+<div id="invite-saved" class="invite-pick"></div>
+<fieldset><legend>Make custom</legend>
+<label for="inv-kind">What is it?</label><select id="inv-kind"><option value="camp">Camp</option><option value="party">Birthday party</option><option value="playdate">Playdate</option><option value="event">Event</option></select>
+<label for="inv-title">Title</label><input id="inv-title" type="text" maxlength="80" placeholder="e.g. Maya’s birthday">
+<label for="inv-date">Date</label><input id="inv-date" type="date">
+<label for="inv-end">End date <span class="small">(optional)</span></label><input id="inv-end" type="date">
+<button class="btn sm" type="submit">Open invite</button></fieldset>
+<p id="invite-err" class="err" role="alert"></p>
+</form></dialog>
 <div class="acct-card cal-card">
 <div class="cal-bar"><h2 id="cal-title">Calendar</h2>
 <div class="cal-ctl"><div class="seg" role="group" aria-label="Calendar view"><button type="button" id="v-month" aria-pressed="true">Month</button><button type="button" id="v-week" aria-pressed="false">Week</button></div>
