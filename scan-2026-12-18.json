@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-18",
+ "zone": "America/New_York",
+ "live_baseline_commit": "c966fb4",
+ "listings_before": 148,
+ "listings_after": 148,
+ "new_or_changed": [
+  {
+   "name": "Camp Acworth Summer Day Camp",
+   "change": "2027 summer session dates posted. The official Camp Acworth page was updated Thu Dec 17, 2026 3:58 PM ET and now lists eight one-week 2027 sessions at Overlook Adventure Camp and Lake Acworth Adventure Camp: Week 1 June 01-04; Week 2 June 07-11; Week 3 June 14-17 (no camp Friday, June 18); Week 4 June 21-25; Week 5 June 28-July 02; Week 6 July 12-16; Week 7 July 19-23; Week 8 July 26-30; ages 6-14 (by Sept. 1, 2027). Registration: 'opens the first Monday of February for Cobb County residents and the second Monday of February for non-Cobb County residents' (previously the 2026 dates Monday, February 2nd / Monday, February 9th); no calendar date printed. Fees unchanged ($150 Cobb / $175 non-Cobb). Listing previously said '2027 dates not yet announced'.",
+   "source_url": "https://acworth-ga.gov/parks-recreation-and-community-resources/programs-and-camps/camp-acworth/"
+  },
+  {
+   "name": "MJCCA Day Camps (Dunwoody)",
+   "change": "The official 2027 catalog PDF at the same URL was re-saved Thu Dec 17, 2026 and adds a final week, 8/16-8/20 (labeled Week 12 in the week grid, Week 11 on the camps-by-grade page). The 2027 Dates & Rates page lists camp dates May 24 - August 20, 2027. Registration dates unchanged (Jan 10 members/returning, Jan 14 all, 10:00 am). Listing previously ended Aug 9-13, 2027.",
+   "source_url": "https://www.mjccadaycamps.org/wp-content/uploads/2026/11/SDC27_Catalog_111126_LowResComp.pdf"
+  }
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: identical to Dec 17. 2027 golf not announced (Introductory Golf Camp 2026, June 15-18, Registration: FULL). Special Needs Bowling (Shine): Registration CLICK HERE, season January-February. Spring: Upward Baseball and Softball NOW OPEN!, Volleyball CLICK HERE, Special Needs Basketball opens in January.",
+  "SailATL: still 'Registration for next season will open mid-December' with 2027 dates listed (unchanged).",
+  "Fernbank: camps page and 2027 spring break/summer pages unchanged since Dec 17.",
+  "YMCA day camp: still 'The on-sale date for 2027 Y Day Camp is coming soon'.",
+  "Camp Sparkles Smyrna: unchanged (Winter 2027 Opens 12/16/26; Spring and Summer 2027 TBA).",
+  "Trinity: still 'Summer Camp 2027 registration will open on January 21'.",
+  "Cobb PARKS, Camp Smyrna, Atlanta History Center, Galloway, Woodward, Bricks 4 Kidz, Snapology, iD Tech, Mt Bethel Christian Academy summer camps, Mt Paran, AIS, library pages, Marietta/Smyrna pages: no new 2027 registration announcements.",
+  "Zoo Atlanta (WebFetch): 'Registration for 2027 Summer Safari Camp will open Friday, January 22, 2027' (matches listing). Kennesaw (WebFetch): still summer 2026 text."
+ ]
+}

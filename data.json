@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-17",
+  "verified_date": "2026-12-18",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -1693,15 +1693,15 @@
    "area": "Acworth Community Center (Overlook Adventure Camp) and Cauble Park (Lake Acworth Adventure Camp)",
    "category": "Day camp (lake and community-center camps)",
    "ages": "Rising 1st–8th grade (age 6–14)",
-   "price_week": "$150/week Cobb residents; $175/week non-Cobb (2026)",
+   "price_week": "$150/week Cobb residents; $175/week non-Cobb",
    "price_low": 150,
-   "price_note": "Includes a $25 non-refundable weekly deposit.",
-   "dates": "Summer 2026 weekly sessions; 2027 dates not yet announced",
-   "registration": "2026 registration opened Feb 2 (Cobb residents) and Feb 9 (non-Cobb); 2027 not yet announced",
+   "price_note": "Cobb County residents $150 per week ($125 camp program fee + $25 non-refundable camp deposit); non-Cobb County residents $175 per week (adds a $25 non-resident fee). Includes before care (7:30–9:00 a.m.), after care (4:00–6:00 p.m.), field trips, a camp t-shirt and supplies. Week 1 (listed as June 01 – June 04 in the session list) must be paid in full at registration.",
+   "dates": "Summer 2027, eight one-week sessions at both Overlook Adventure Camp (Acworth Community Center) and Lake Acworth Adventure Camp (Cauble Park): Week 1 June 01–June 04; Week 2 June 07–June 11; Week 3 June 14–June 17 (no camp Friday, June 18); Week 4 June 21–June 25; Week 5 June 28–July 02; Week 6 July 12–July 16; Week 7 July 19–July 23; Week 8 July 26–July 30. No camp May 24–28, May 31 (Memorial Day) or July 5–9. Drop-off 7:30–9:00 a.m., camp activities 9:00 a.m.–4:00 p.m., pick-up 4:00–6:00 p.m. Ages 6–14 (by Sept. 1, 2027), rising 1st–8th grade. The official page was updated Thu Dec 17, 2026; its program overview still says campers must turn 6 before September 1, 2026 (checked Fri Dec 18, 2026).",
+   "registration": "The official Camp Acworth page (updated Thu Dec 17, 2026) now lists the 2027 session dates and says “Registration opens the first Monday of February for Cobb County residents and the second Monday of February for non-Cobb County residents.” No calendar date or year is printed for registration; the page previously gave the 2026 dates (Monday, February 2nd for Cobb County residents and Monday, February 9th for non-Cobb County residents). It also says the Summer Camp Parent Orientation will be held on the last Thursday of May. Registration is through the Acworth Rec1 portal: https://secure.rec1.com/GA/acworth-parks-recreation/catalog (checked Fri Dec 18, 2026).",
    "source_url": "https://acworth-ga.gov/parks-recreation-and-community-resources/programs-and-camps/camp-acworth/",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-18",
    "free_low_cost": true,
-   "status_flag": null,
+   "status_flag": "2027 summer session dates posted",
    "county": "cobb",
    "interests": [
     "day",
@@ -1709,12 +1709,45 @@
    ],
    "age_min": 6,
    "age_max": 14,
-   "hours_start": null,
-   "hours_end": null,
-   "before_care": null,
-   "after_care": null,
-   "hours_year": null,
-   "sessions": null,
+   "hours_start": "09:00",
+   "hours_end": "16:00",
+   "before_care": "07:30",
+   "after_care": "18:00",
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-04"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-17"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-23"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    }
+   ],
    "summer": true,
    "overnight": false,
    "reg_dates": null,
@@ -5518,12 +5551,12 @@
    "price_week": "$475 member / $555 community per week (traditional camp)",
    "price_low": 415,
    "price_note": "4-day weeks $415 member / $495 community. Performing arts, sports, teen and theme camps $495/$575; premium and travel camps $540/$620. Before-care (7:30–9am) $50/$65, after-care (4–6pm) $80/$95, bus $35/$45 per week. $50 registration fee per child ($100 after April 1, 2027). Financial assistance available.",
-   "dates": "Summer 2027 weekly sessions: Pre-week May 24–28; Week 1 June 1–4 (4-day); June 7–11; June 14–18; June 21–25; June 28–July 2; July 5–9; July 12–16; July 19–23; July 26–30; Aug 2–6; Aug 9–13, 2027. Camp day 9am–4pm.",
+   "dates": "Summer 2027 weekly sessions: Pre-week May 24–28; Week 1 June 1–4 (4-day); June 7–11; June 14–18; June 21–25; June 28–July 2; July 5–9; July 12–16; July 19–23; July 26–30; Aug 2–6; Aug 9–13; Aug 16–20, 2027. The official 2027 catalog PDF (re-saved Thu Dec 17, 2026) added a final week, 8/16–8/20, labeled Week 12 in the week grid and Week 11 on the camps-by-grade page; the 2027 Dates & Rates page lists camp dates May 24 – August 20, 2027. Camp day 9am–4pm.",
    "registration": "Registration opens Sun Jan 10, 2027 at 10am for returning families and MJCCA members, and Thu Jan 14, 2027 at 10am for everyone (CampInTouch).",
    "source_url": "https://www.mjccadaycamps.org/wp-content/uploads/2026/11/SDC27_Catalog_111126_LowResComp.pdf",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-18",
    "free_low_cost": false,
-   "status_flag": null,
+   "status_flag": "Extra 2027 week added: Aug 16–20, 2027",
    "county": "atlanta",
    "interests": [
     "day",
@@ -5582,6 +5615,10 @@
     {
      "start": "2027-08-09",
      "end": "2027-08-13"
+    },
+    {
+     "start": "2027-08-16",
+     "end": "2027-08-20"
     }
    ],
    "summer": true,
