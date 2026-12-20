@@ -69,4 +69,58 @@ page("privacy/index.html","Privacy & Disclosures — Atlanta Kids Camps","How At
 <h2>Data we collect</h2><p>Apart from alert sign-ups, we do not collect personal data. We do not sell personal data. The site sets no cookies of its own; our email provider may use its own cookies or tracking on its sign-up confirmation pages and emails under its own privacy policy.</p><h2>Contact</h2><p><a id="contact-btn" href="#">Email us</a> for corrections or removal.</p></section>''','<script src="../config.js"></script><script src="../app.js" defer></script>')
 urls=["","cobb/","featured/","privacy/"]
 open(f"{R}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{V}</lastmod></url>" for u in urls)+"</urlset>\n")
-open(f"{R}/robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+open(f"{R}/robots.txt","w").write("""# Atlanta Kids Camps — search engines and live AI research/citation assistants welcome.
+# Bulk scrapers and AI model-training crawlers: do not harvest the full database.
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: GrokBot
+User-agent: xAI-Bot
+Allow: /
+Disallow: /data.json
+Disallow: /events.json
+Disallow: /parties.json
+Disallow: /camps.embedded.js
+Disallow: /api/
+Disallow: /preferences/
+Disallow: /account/
+Disallow: /calendar/
+Disallow: /invite/
+Disallow: /i/
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: Diffbot
+User-agent: Scrapy
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /data.json
+Disallow: /events.json
+Disallow: /parties.json
+Disallow: /camps.embedded.js
+Disallow: /api/
+Disallow: /preferences/
+Disallow: /account/
+Disallow: /calendar/
+Disallow: /invite/
+Disallow: /i/
+
+Sitemap: https://atlantakidscamps.com/sitemap.xml
+""")

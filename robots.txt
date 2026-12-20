@@ -1,39 +1,55 @@
-# Atlanta Kids Camps — crawlers welcome (search + AI assistants).
-# We want helpful AI agents to read and cite this directory.
-# Disallow only private preference tools. Do not challenge bots.
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: Bingbot
-Allow: /
+# Atlanta Kids Camps — search engines and live AI research/citation assistants welcome.
+# Bulk scrapers and AI model-training crawlers: do not harvest the full database.
+# Raw JSON dumps are for the site UI, not for indexing or dataset mirroring.
 
 User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: GrokBot
+User-agent: xAI-Bot
 Allow: /
+Disallow: /data.json
+Disallow: /events.json
+Disallow: /parties.json
+Disallow: /camps.embedded.js
+Disallow: /api/
+Disallow: /preferences/
+Disallow: /account/
+Disallow: /calendar/
+Disallow: /invite/
+Disallow: /i/
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: Diffbot
+User-agent: Scrapy
+User-agent: anthropic-ai
+Disallow: /
 
 User-agent: *
 Allow: /
+Disallow: /data.json
+Disallow: /events.json
+Disallow: /parties.json
+Disallow: /camps.embedded.js
+Disallow: /api/
 Disallow: /preferences/
+Disallow: /account/
+Disallow: /calendar/
+Disallow: /invite/
+Disallow: /i/
 
 Sitemap: https://atlantakidscamps.com/sitemap.xml

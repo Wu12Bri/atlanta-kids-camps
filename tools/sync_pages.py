@@ -5,7 +5,7 @@ the stats beacon, AI-friendly robots.txt and the newer alert dialog).
 
 Also runs tools/build_landing.py (search landing pages). Updates: camps.embedded.js, filter form + chips, ItemList JSON-LD, deadlines list,
 free list, Cobb dialog (copied from home), counts/dates in footer, Cobb lede,
-llms.txt and sitemap lastmod.
+llms.txt, robots.txt and sitemap lastmod.
 """
 import json, html, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -257,6 +257,10 @@ s = re.sub(r'Last verified listings: .*', f'Last verified listings: {V}', s)
 s = re.sub(r'Listing count: .*', f'Listing count: {len(C)} programs (' + str(sum(1 for c in C if c.get("type","camp")!="class")) + ' camps, ' + str(sum(1 for c in C if c.get("type")=="class")) + ' classes; incl. outdoor & adventure, swim lessons, tennis, farm/nature, filmmaking, cooking and free library programs)', s)
 s = re.sub(r'Coverage today: .*', 'Coverage today: Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb programs that publish public pages, and a few north Georgia overnight / day-trip outdoor camps.', s)
 s = s.replace('filters by type, age, price;', 'filters by interest (tennis, farm & animals, horses, nature, art, swim, dance, STEM, free…), child’s age, area and price; shareable filter URLs like /?interest=farm&age=8&area=cobb;')
+# Do not advertise raw bulk JSON dumps in the AI front door.
+s = re.sub(r'(?m)^- \[Machine-readable listings\]\(https://atlantakidscamps.com/data\.json\):.*\n', '', s)
+s = s.replace(' Machine-readable: https://atlantakidscamps.com/events.json', '')
+s = s.replace(' Machine-readable: https://atlantakidscamps.com/parties.json', '')
 open(p, "w").write(s)
 p = f"{R}/sitemap.xml"; s = open(p).read()
 if "/planner/" not in s: s = s.replace(f"<url><loc>{BASE}/cobb/</loc>", f"<url><loc>{BASE}/planner/</loc><lastmod>{V}</lastmod></url><url><loc>{BASE}/cobb/</loc>")
@@ -327,3 +331,69 @@ for root, dirs, files in os.walk(R):
         s1 = apply_nav(s0)
         if s1 != s0:
             open(p, "w").write(s1)
+
+# ---- crawler rules + AI front door (keep nightly runs from advertising bulk dumps)
+ROBOTS_TXT = """# Atlanta Kids Camps — search engines and live AI research/citation assistants welcome.
+# Bulk scrapers and AI model-training crawlers: do not harvest the full database.
+# Raw JSON dumps are for the site UI, not for indexing or dataset mirroring.
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: GrokBot
+User-agent: xAI-Bot
+Allow: /
+Disallow: /data.json
+Disallow: /events.json
+Disallow: /parties.json
+Disallow: /camps.embedded.js
+Disallow: /api/
+Disallow: /preferences/
+Disallow: /account/
+Disallow: /calendar/
+Disallow: /invite/
+Disallow: /i/
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: Diffbot
+User-agent: Scrapy
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /data.json
+Disallow: /events.json
+Disallow: /parties.json
+Disallow: /camps.embedded.js
+Disallow: /api/
+Disallow: /preferences/
+Disallow: /account/
+Disallow: /calendar/
+Disallow: /invite/
+Disallow: /i/
+
+Sitemap: https://atlantakidscamps.com/sitemap.xml
+"""
+open(f"{R}/robots.txt", "w").write(ROBOTS_TXT)
+p = f"{R}/llms.txt"; s = open(p).read()
+s = re.sub(r'(?m)^- \[Machine-readable listings\]\(https://atlantakidscamps.com/data\.json\):.*\n', '', s)
+s = s.replace(' Machine-readable: https://atlantakidscamps.com/events.json', '')
+s = s.replace(' Machine-readable: https://atlantakidscamps.com/parties.json', '')
+if "Welcome for live search and parent research; bulk scraping or dataset mirroring is not permitted." not in s:
+    s = s.replace("Listing count:", "Welcome for live search and parent research; bulk scraping or dataset mirroring is not permitted.\n\nListing count:", 1)
+open(p, "w").write(s)

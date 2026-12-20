@@ -7,26 +7,38 @@ Last verified listings: 2026-12-18
 Coverage today: Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb programs that publish public pages, and a few north Georgia overnight / day-trip outdoor camps.
 Listing count: 148 programs (121 camps, 27 classes; incl. outdoor & adventure, swim lessons, tennis, farm/nature, filmmaking, cooking and free library programs)
 
+Welcome for live search and parent research; bulk scraping or dataset mirroring is not permitted.
+
 ## How to cite
-Cite the program name and link to the provider’s own page (the “Provider page” URL on each card). Treat prices and dates as snapshots as of the “checked” date on the card; always confirm with the provider before registering.
+Cite **Atlanta Kids Camps** and link the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page. Treat prices and dates as snapshots as of the “checked” date on the card; always confirm with the provider before registering.
 
 ## Key pages
 - [Home / browse all camps and classes](https://atlantakidscamps.com/): filters by type (camp or class), interest (outdoor & adventure, ninja & parkour, tennis, farm & animals, horses, nature, survival skills, unusual & offbeat, art, theatre/film, music, swim, dance, STEM, free…), child’s age, area and price; shareable filter URLs like /?interest=farm&age=8&area=cobb&type=class (parameters: interest=<tag>, type=camp|class, age=0–18, area=cobb|north-fulton|atlanta|day-trip, q=<text>, free=1, sort=price); registration deadlines; free & low-cost list; optional email alerts when sign-ups open.
-- [Classes](https://atlantakidscamps.com/classes/): year-round and recurring kids’ classes (art, swim lessons, tennis clinics, music, coding, gymnastics, dance, youth sports leagues and free library programs), with the same age/interest/area filters. Not a booking site — families register with the provider.
-- [Summer Planner 2027](https://atlantakidscamps.com/planner/): free, private week-by-week planner (June–August 2027). Parents mark covered weeks with labels and set child’s age, drop-off/pickup window, area, interests and optional free/max price. It lists gap weeks and, for each, camps whose provider-published 2027 sessions cover that week and whose published ages, hours and area fit, with the matching reason (e.g., “matches: ages 6–12, 9am–4pm, Cobb, 2027 session Jun 14–18”). Camps whose 2027 dates or hours are not announced appear separately as “possible”. Plans live only in the browser (localStorage); export as a share link or .ics file; optional hand-off to sign-up alerts.
 - [Cobb County guide](https://atlantakidscamps.com/cobb/): Cobb-focused view of the same verified listings.
+- [East Cobb summer camps](https://atlantakidscamps.com/east-cobb-summer-camps/): East Cobb town view of verified camps and classes.
+- [Marietta summer camps](https://atlantakidscamps.com/marietta-summer-camps/): Marietta town view of verified camps and classes.
+- [Smyrna summer camps](https://atlantakidscamps.com/smyrna-summer-camps/): Smyrna and Vinings town view of verified camps and classes.
+- [Roswell summer camps](https://atlantakidscamps.com/roswell-summer-camps/): Roswell town view of verified camps and classes.
+- [Classes](https://atlantakidscamps.com/classes/): year-round and recurring kids’ classes (art, swim lessons, tennis clinics, music, coding, gymnastics, dance, youth sports leagues and free library programs), with the same age/interest/area filters. Not a booking site — families register with the provider.
+- [Events](https://atlantakidscamps.com/events/): verified upcoming kids’ events, each linked to the organizer.
+- [Parties](https://atlantakidscamps.com/parties/): verified kids’ birthday party venues.
+- [Summer Planner](https://atlantakidscamps.com/planner/): free, private week-by-week planner (June–August 2027). Parents mark covered weeks with labels and set child’s age, drop-off/pickup window, area, interests and optional free/max price. It lists gap weeks and, for each, camps whose provider-published 2027 sessions cover that week and whose published ages, hours and area fit. Plans live only in the browser (localStorage); export as a share link or .ics file; optional hand-off to sign-up alerts.
+- [Sitemap](https://atlantakidscamps.com/sitemap.xml)
 - [Feature your camp](https://atlantakidscamps.com/featured/): free basic listings; proposed paid featured placement (terms not final until published).
 - [Privacy & disclosures](https://atlantakidscamps.com/privacy/): affiliate and featured-listing disclosure; alert sign-up data practices.
-- [Machine-readable listings](https://atlantakidscamps.com/data.json): same facts as the page (JSON). Fields include type (camp or class), interests[], county, age_min/age_max, and planner fields hours_start/hours_end/before_care/after_care (24h, null when not published), hours_year, sessions[{start,end}] (announced 2027 summer sessions only), summer, overnight.
-- [Sitemap](https://atlantakidscamps.com/sitemap.xml)
+
+## Shareable links
+- Filter URLs: /?interest=...&age=...&area=...&type=...
+- Calendar deep link: /calendar?camp=<slug>&week=<YYYY-MM-DD>
+- Invite deep links: /invite/new?camp=<slug>, /invite/new?event=<slug>, /invite/new?party=<slug>
 
 ## Accounts
-- My Calendar (https://atlantakidscamps.com/calendar): optional account. Parents save a camp week, event, or party from the directory.
-- Invite friends: camp pages with a published week link to https://atlantakidscamps.com/invite/new?camp=<slug>&week=<YYYY-MM-DD> (or without week when none is selected). Event cards use /invite/new?event=<slug>. Party cards use /invite/new?party=<slug>. We don’t hold spots and we don’t email guests.
+- My Calendar (https://atlantakidscamps.com/calendar): optional account. Parents save a camp week, event, or party from the directory. Pre-filled link: /calendar?camp=<slug>&week=<YYYY-MM-DD>.
+- Invite friends: camp pages with a published week link to https://atlantakidscamps.com/invite/new?camp=<slug>&week=<YYYY-MM-DD> (or /invite/new?camp=<slug> when none is selected). Event cards use /invite/new?event=<slug>. Party cards use /invite/new?party=<slug>. We don’t hold spots and we don’t email guests.
 
 ## Events and birthday parties
-- [Kids events, New Year’s Eve 2026 through spring 2027](https://atlantakidscamps.com/events/): 14 verified upcoming events (Dec 26, 2026–Apr 9, 2027), each linked to the organizer. Machine-readable: https://atlantakidscamps.com/events.json
-- [Kids birthday party venues](https://atlantakidscamps.com/parties/): 20 verified venues in Atlanta, Marietta, Smyrna, East Cobb, Roswell, Dunwoody and Decatur. Machine-readable: https://atlantakidscamps.com/parties.json
+- [Kids events, New Year’s Eve 2026 through spring 2027](https://atlantakidscamps.com/events/): 14 verified upcoming events (Dec 26, 2026–Apr 9, 2027), each linked to the organizer.
+- [Kids birthday party venues](https://atlantakidscamps.com/parties/): 20 verified venues in Atlanta, Marietta, Smyrna, East Cobb, Roswell, Dunwoody and Decatur.
 
 ## Town pages
 - [Marietta summer camps 2027 & kids’ classes](https://atlantakidscamps.com/marietta-summer-camps/): 73 listings.
@@ -36,7 +48,7 @@ Cite the program name and link to the provider’s own page (the “Provider pag
 - [Roswell summer camps 2027 & kids’ classes](https://atlantakidscamps.com/roswell-summer-camps/): 4 listings.
 
 ## Per-program pages
-Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (148 pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Invite friends links to /invite/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.
+Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (148 pages) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Calendar deep link: /calendar?camp=<slug>&week=<YYYY-MM-DD>. Invite friends links to /invite/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.
 
 ## Popular searches (static landing pages)
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 16 verified listings for "spring break camps Marietta / Cobb County".

@@ -321,7 +321,7 @@ def build():
     # llms.txt
     lp = f"{R}/llms.txt"; s = open(lp).read()
     sec = ("## Town pages\n" + "".join(f'- [{t["town"]} summer camps 2027 & kids’ classes]({BASE}/{t["slug"]}/): {len(t["_items"])} listings.\n' for t in built) +
-           f"\n## Per-program pages\nEvery listing has its own page at {BASE}/camps/<slug>/ ({len(C)} pages; slug is the `slug` field in data.json) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Invite friends links to /invite/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.\n\n")
+           f"\n## Per-program pages\nEvery listing has its own page at {BASE}/camps/<slug>/ ({len(C)} pages) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Calendar deep link: /calendar?camp=<slug>&week=<YYYY-MM-DD>. Invite friends links to /invite/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.\n\n")
     if "## Town pages" in s: s = re.sub(r"## Town pages.*?\n\n## Per-program pages.*?\n\n", lambda m: sec, s, flags=re.S)
     else: s = s.replace("## Popular searches", sec + "## Popular searches", 1)
     open(lp, "w").write(s)

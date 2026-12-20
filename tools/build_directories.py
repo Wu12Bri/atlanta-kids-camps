@@ -275,8 +275,8 @@ def touch_indexes():
     lp = os.path.join(R, "llms.txt")
     s = open(lp).read()
     sec = ("## Events and birthday parties\n"
-           f"- [Kids events, New Year’s Eve 2026 through spring 2027]({BASE}/events/): 14 verified upcoming events (Dec 26, 2026–Apr 9, 2027), each linked to the organizer. Machine-readable: {BASE}/events.json\n"
-           f"- [Kids birthday party venues]({BASE}/parties/): 20 verified venues in Atlanta, Marietta, Smyrna, East Cobb, Roswell, Dunwoody and Decatur. Machine-readable: {BASE}/parties.json\n")
+           f"- [Kids events, New Year’s Eve 2026 through spring 2027]({BASE}/events/): 14 verified upcoming events (Dec 26, 2026–Apr 9, 2027), each linked to the organizer.\n"
+           f"- [Kids birthday party venues]({BASE}/parties/): 20 verified venues in Atlanta, Marietta, Smyrna, East Cobb, Roswell, Dunwoody and Decatur.\n")
     if "## Events and birthday parties" in s:
         s = re.sub(r"## Events and birthday parties\n(?:- .*\n)+", sec, s)
     else:
