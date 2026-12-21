@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-21",
+ "zone": "America/New_York",
+ "live_baseline_commit": "ff5ac19",
+ "listings_before": 148,
+ "listings_after": 148,
+ "new_or_changed": [
+  {
+   "name": "Atlanta Botanical Garden Winter Break Garden Camps",
+   "change": "The official Garden Camps page was updated Fri Dec 18, 2026 2:59 PM ET (after the Dec 18 morning scan) and now also lists Spring Break Camps (gARTen Camp Feb. 15-17, ages 7-10; Spring Celebration Camp April 5-7, ages 6-8; registration opens Jan. 5) and Summer Break Camps (Adventures in the Garden June 7-11; Mythical Garden June 21-25 and June 28-July 2; Seeds to Snacks July 12-16, July 19-23, July 26-30; registration opens Feb. 1, 9 a.m.). No year is printed for the spring/summer dates or registration dates, so no year was added and no sessions/reg_dates were set.",
+   "source_url": "https://atlantabg.org/classes-education/garden-camps/"
+  },
+  {
+   "name": "Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)",
+   "change": "The camps page was redesigned since Dec 18 and now lists 72 camp options: Christmas Break Camps Dec 21-24, 2026; New Year Break Camps Dec 28-31, 2026; MLK Day Camp Jan 18, 2027; Winter Break Camps Feb 15-19, 2027; Day Camp Mar 1, 2027; Spring Break Camps Apr 5-9, 2027. No summer 2027 listed. Prices and break-camp hours updated from the new page. Listing previously said '2027 camp calendar not yet posted'.",
+   "source_url": "https://www.codeninjas.com/ga-marietta/camps"
+  }
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: identical to Dec 18. 2027 golf not announced (Introductory Golf Camp 2026, June 15-18, Registration: FULL). Special Needs Bowling (Shine): Registration CLICK HERE, season January-February. Spring: Upward Baseball and Softball NOW OPEN!, Volleyball CLICK HERE, Special Needs Basketball opens in January.",
+  "SailATL: still 'Registration for next season will open mid-December'.",
+  "YMCA day camp: still 'The on-sale date for 2027 Y Day Camp is coming soon' (button labels changed only).",
+  "Hand, Hoof and Heart: page now says 'SUMMER CAMPS 2027 - 2027 Dates to be announced!'; no dates.",
+  "Fernbank, Trinity, Camp Sparkles Smyrna, Camp Acworth, MJCCA, Zoo Atlanta, Kennesaw: unchanged."
+ ]
+}
