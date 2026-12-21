@@ -6015,6 +6015,358 @@
    ],
    "type": "camp",
    "slug": "camp-sparkles-smyrna"
+  },
+  {
+   "name": "Piedmont Park EnviroVentures Summer Camp",
+   "provider": "Piedmont Park Conservancy",
+   "area": "Piedmont Park Conservancy Community Center, 1071 Piedmont Avenue NE, Atlanta, GA 30309 (Midtown)",
+   "category": "Nature day camp (daily swimming, park exploration, Wheels Day Fridays)",
+   "ages": "5–10 (Counselor in Training program for ages 11–13; campers must be 5 before session start)",
+   "price_week": "$350/week ages 5–10 ($280 for 4-day July 6–9 week); CIT ages 11–13 $275/week ($220 for July 6–9); save $20/week Jan 4–18",
+   "price_low": 220,
+   "price_note": "Early registration discount saves $20/week Jan 4–18, 2027. Optional after care (5:00–6:00 p.m.) is $75/week. Limited partial, half, and full scholarships available (applications open Jan 4 at 9:00 a.m. ET). Daily swimming at Piedmont Park Pool and Wheels Day Fridays included. PPC member rates for Olmstead/Clara Meer Circle. Contact: mkowalski@piedmontpark.org or 404.875.7275 x325.",
+   "dates": "Summer 2027, eight one-week sessions June 7–July 30: June 7–11 (Ecosystem Explorers), June 14–18 (Predator Prowl), June 21–25 (Incredible Insects), June 28–July 2 (Awesome Adaptations), July 6–9 (4-day week, no camp Mon July 5, Nature Detectives), July 12–16 (Habitat Hunt), July 19–23 (Water Week), July 26–30 (Mad Scientist). Also offers February Fun Camp Feb 15–19, 2027 (grades K–5). Drop-off 8:00–9:00 a.m., camp 9:00 a.m.–4:00 p.m., pick-up 4:00–5:00 p.m.",
+   "registration": "Summer 2027 registration, CIT applications, and scholarship applications open Monday, January 4, 2027 (CIT/scholarships at 9:00 a.m. ET); early registration ($20/week off) runs Jan 4–Jan 18, 2027 (checked Mon Dec 21, 2026).",
+   "source_url": "https://piedmontpark.org/2027-fun-camp/",
+   "last_checked": "2026-12-21",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "atlanta",
+   "interests": [
+    "day",
+    "nature",
+    "outdoor",
+    "swim",
+    "break"
+   ],
+   "age_min": 5,
+   "age_max": 13,
+   "hours_start": "09:00",
+   "hours_end": "16:00",
+   "before_care": "08:00",
+   "after_care": "18:00",
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-02-15",
+     "end": "2027-02-19"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-18"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    },
+    {
+     "start": "2027-07-06",
+     "end": "2027-07-09"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-23"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    }
+   ],
+   "summer": true,
+   "overnight": false,
+   "reg_dates": [
+    {
+     "date": "2027-01-04",
+     "label": "Summer 2027 registration, CIT & scholarship applications open"
+    },
+    {
+     "date": "2027-01-18",
+     "label": "Early registration ($20/wk off) ends"
+    }
+   ],
+   "type": "camp",
+   "slug": "piedmont-park-enviroventures-summer-camp"
+  },
+  {
+   "name": "High Meadows Camp",
+   "provider": "High Meadows Camp",
+   "area": "1055 Willeo Road, Roswell, GA 30075 (42-acre woods & meadows campus)",
+   "category": "Traditional outdoor day camp (three-week sessions)",
+   "ages": "Rising Kindergarten (age 5) to Rising 9th Grade (must be 5 at start of session)",
+   "price_week": "$1,680 per 3-week session ($560/week equivalent)",
+   "price_low": 560,
+   "price_note": "Traditional outdoor day camp on 42 acres in Roswell since 1973. Fee is $1,680 per three-week session. Hours 9:20 a.m.–4:00 p.m. (carpool begins 9:00 a.m. and 4:00 p.m.). No before-care or after-care offered. Contact: (770) 993-7975 or camp@highmeadows.org.",
+   "dates": "Summer 2027, three 3-week sessions: Session 1 June 1–18 (no camp Mon May 31); Session 2 June 21–July 9 (no camp Mon July 5); Session 3 July 12–30.",
+   "registration": "Summer 2027 registration begins in early January 2027 (official camp page, checked Mon Dec 21, 2026).",
+   "source_url": "https://highmeadowscamp.org/",
+   "last_checked": "2026-12-21",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "north-fulton",
+   "interests": [
+    "day",
+    "nature",
+    "outdoor"
+   ],
+   "age_min": 5,
+   "age_max": 14,
+   "hours_start": "09:20",
+   "hours_end": "16:00",
+   "before_care": null,
+   "after_care": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-18"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-07-09"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-30"
+    }
+   ],
+   "summer": true,
+   "overnight": false,
+   "reg_dates": null,
+   "type": "camp",
+   "slug": "high-meadows-camp-roswell"
+  },
+  {
+   "name": "Golf House Academy Kids Golf Summer Camp",
+   "provider": "Golf House Academy",
+   "area": "1123 Zonolite Road NE, Suite 26 (Building B), Atlanta, GA 30306 (Morningside / Virginia-Highland)",
+   "category": "Indoor golf camp",
+   "ages": "Kids grouped by similar age (summer age range not printed on page; Fun Day Sundays list ages 5–14)",
+   "price_week": "$500/week early bird (book by Feb 28); $550/week Mar 1–Apr 30; $600/week from May 1 (4-day June 1–4 week $400/$440/$480; daily $125/day)",
+   "price_low": 400,
+   "price_note": "All-indoor golf instruction plus golf-themed movies, games and 111ft putt. Clubs provided; bring packed lunch, snacks and water bottle. Pre-Camp Care (8:00–9:00 a.m.) is $30/day or $100/week ($80 for June 1–4). Full refund if cancelled by May 1, 2027; store credit thereafter. Contact: (404) 400-7739 or info@golfhouseacademy.com.",
+   "dates": "Summer 2027, eight weekly sessions June 1–August 6 (no camp June 28–July 9): Week 1 Tue June 1–Fri June 4 (4-day); Week 2 June 7–11; Week 3 June 14–18; Week 4 June 21–25; Week 5 July 12–16; Week 6 July 19–23; Week 7 July 26–30; Week 8 August 2–6. Hours 9:00 a.m.–3:00 p.m. (drop-off from 8:30 a.m.).",
+   "registration": "Summer 2027 registration is open now online and via the Golf House Academy app (checked Mon Dec 21, 2026). Early bird pricing ($500/wk) ends Sun Feb 28, 2027.",
+   "source_url": "https://golfhouseacademy.com/kids-camps",
+   "last_checked": "2026-12-21",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "atlanta",
+   "interests": [
+    "sports",
+    "day"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "hours_start": "09:00",
+   "hours_end": "15:00",
+   "before_care": "08:00",
+   "after_care": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-04"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-18"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-23"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    },
+    {
+     "start": "2027-08-02",
+     "end": "2027-08-06"
+    }
+   ],
+   "summer": true,
+   "overnight": false,
+   "reg_dates": [
+    {
+     "date": "2027-02-28",
+     "label": "Early bird pricing ($500/wk) ends"
+    }
+   ],
+   "type": "camp",
+   "slug": "golf-house-academy-kids-golf-summer-camp"
+  },
+  {
+   "name": "Georgia Aquarium Camp H2O",
+   "provider": "Georgia Aquarium",
+   "area": "Downtown Atlanta (drop-off/pick-up at Baker & Luckie St Group Entrance, 225 Baker St NW)",
+   "category": "Aquarium & marine science day camp",
+   "ages": "5+ (must be at least 5 by Jan 1; 2027 age group availability TBA on official page)",
+   "price_week": "2027 pricing TBA (see Georgia Aquarium Camp H2O page)",
+   "price_low": null,
+   "price_note": "Includes string backpack, notebook, reusable water bottle, and two daily snacks; bring packed lunch and jacket. Daily gallery explorations, hands-on experiments, crafts, and Sea Lion & Dolphin presentations (no swimming). No before-care or after-care. No financial assistance/grants offered.",
+   "dates": "2027 dates announced: Spring Break April 5–9, 2027; Summer weeks June 7–11, June 14–17 (4-day), June 21–25, June 28–July 2, July 6–9 (4-day), July 12–16, July 19–23, July 26–30, 2027. Drop-off 8:30–9:00 a.m., pick-up 3:30–4:00 p.m.",
+   "registration": "2027 camp schedules in planning; email signup available on the official Camp H2O page for when registration opens (checked Mon Dec 21, 2026).",
+   "source_url": "https://www.georgiaaquarium.org/camp-h2o/",
+   "last_checked": "2026-12-21",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "atlanta",
+   "interests": [
+    "day",
+    "stem",
+    "nature",
+    "break"
+   ],
+   "age_min": 5,
+   "age_max": null,
+   "hours_start": "09:00",
+   "hours_end": "15:30",
+   "before_care": null,
+   "after_care": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-09"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-17"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    },
+    {
+     "start": "2027-07-06",
+     "end": "2027-07-09"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-23"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    }
+   ],
+   "summer": true,
+   "overnight": false,
+   "reg_dates": null,
+   "type": "camp",
+   "slug": "georgia-aquarium-camp-h2o"
+  },
+  {
+   "name": "Zoo Atlanta Spring Break Safari Camp",
+   "provider": "Zoo Atlanta",
+   "area": "Grant Park, Atlanta (Education Conservation Gate, 800 Cherokee Ave SE)",
+   "category": "School-break day camp / animals & science",
+   "ages": "5–11",
+   "price_week": "$400/week ($350 Zoo Atlanta members)",
+   "price_low": 350,
+   "price_note": "5-day Spring Break session. Optional extended care (8:00–8:30 a.m. and 4:30–5:00 p.m.) is $75/week (whole week only). Campers bring snacks, lunch and water bottle. Questions: 404.624.5822.",
+   "dates": "Spring Break 2027: April 5–9, 2027 (9:00 a.m.–4:00 p.m.).",
+   "registration": "See Zoo Atlanta Spring Break Safari Camp page to register (checked Mon Dec 21, 2026).",
+   "source_url": "https://zooatlanta.org/program/spring-break-camp/",
+   "last_checked": "2026-12-21",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "atlanta",
+   "interests": [
+    "break",
+    "day",
+    "farm",
+    "stem"
+   ],
+   "age_min": 5,
+   "age_max": 11,
+   "hours_start": "09:00",
+   "hours_end": "16:00",
+   "before_care": "08:00",
+   "after_care": "17:00",
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-09"
+    }
+   ],
+   "summer": false,
+   "overnight": false,
+   "reg_dates": null,
+   "type": "camp",
+   "slug": "zoo-atlanta-spring-break-safari-camp"
+  },
+  {
+   "name": "Atlanta History Center Summer Camp",
+   "provider": "Atlanta History Center",
+   "area": "Buckhead Campus, 130 West Paces Ferry Road NW, Atlanta, GA 30305",
+   "category": "History & writing day camp (33-acre gardens & historic houses)",
+   "ages": "Rising 1st–9th grade (History Camps: rising 1st–3rd and 4th–6th; Writing Camps: rising 7th–9th)",
+   "price_week": "$375/week standard ($300 for 4-day holiday weeks); members $250–$365/week (Insiders $200–$275)",
+   "price_low": 200,
+   "price_note": "Includes camp t-shirt, bag, and water bottle. Before-care (8:00–9:00 a.m.) $25/week; after-care (4:00–5:00 p.m.) $25/week. Nut-free camp; bring lunch and snacks. Max 15 campers per session. Questions: summercamp@atlantahistorycenter.com.",
+   "dates": "Summer 2027: four weekly sessions (Week 1 discounted for Memorial Day Mon May 31, 2027; Week 2; Week 3 discounted for Juneteenth Fri June 18, 2027; Week 4; exact session start/end dates not yet printed on the camp page). Hours 9:00 a.m.–3:45 p.m. (drop-off 8:45–9:00 a.m., pick-up 3:45–4:00 p.m.).",
+   "registration": "Listed as “On Sale Soon!” on the official Summer Camp 2027 page (checked Mon Dec 21, 2026).",
+   "source_url": "https://www.atlantahistorycenter.com/programs-events/summer-camp/",
+   "last_checked": "2026-12-21",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "atlanta",
+   "interests": [
+    "day",
+    "art",
+    "nature"
+   ],
+   "age_min": 6,
+   "age_max": 15,
+   "hours_start": "09:00",
+   "hours_end": "15:45",
+   "before_care": "08:00",
+   "after_care": "17:00",
+   "hours_year": 2027,
+   "sessions": null,
+   "summer": true,
+   "overnight": false,
+   "reg_dates": null,
+   "type": "camp",
+   "slug": "atlanta-history-center-summer-camp"
   }
  ]
 }
