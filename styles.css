@@ -216,3 +216,25 @@ details.maybe-group{margin-top:.5em}details.maybe-group summary{cursor:pointer;f
 .week-cal select{width:100%;max-width:36rem;font:inherit}
 .week-static{padding-left:1.15em;margin:.3em 0}
 @media(max-width:599px){.week-cal .card-actions .btn{flex:1 1 calc(50% - 8px);text-align:center}}
+/* hub comparison tables + FAQ (static HTML for crawlers and AI fetchers) */
+.cmp-sec{padding-top:22px;padding-bottom:8px}
+.cmp-hint{display:none;margin:0 0 8px}
+.cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.cmp{width:100%;border-collapse:collapse;font-size:.9rem;min-width:640px}
+.cmp th,.cmp td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp th{font-size:.74rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:#faf6ee;white-space:nowrap}
+.cmp td:first-child,.cmp th:first-child{min-width:12.5rem}
+.cmp td a{font-weight:600;text-decoration:none}
+.cmp td a:hover,.cmp td a:focus-visible{text-decoration:underline}
+.cmp tbody tr:last-child td{border-bottom:0}
+.faq-sec{padding-top:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 8px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:.45em 0 0;color:var(--ink)}
+@media(max-width:699px){
+  .cmp-hint{display:block}
+  .cmp{font-size:.82rem;min-width:640px}
+  .cmp th,.cmp td{padding:7px 8px}
+  .cmp td:first-child,.cmp th:first-child{min-width:10.5rem}
+  .cmp .col-checked{display:none}
+}

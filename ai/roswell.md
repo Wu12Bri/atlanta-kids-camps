@@ -1,0 +1,82 @@
+# Roswell summer camps and kids’ classes
+
+> Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
+> HTML hub: https://atlantakidscamps.com/roswell-summer-camps/
+> Last verified listings on this hub: 2026-12-22
+> Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
+
+## Summary
+- Listings: 5 (5 camps, 0 classes)
+- 2027 registration open: 0
+- 2027 dates or sessions published: 5
+- Numeric starting prices on file: $328 to $600 across 4 listings (1 have no numeric starting price)
+
+## 2027 registration open or dates announced
+
+- [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Mon Dec 14…
+- [Camp Kingfisher Survival & Grow Specialty Camps](https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/): Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
+- [Camp Kingfisher at the Chattahoochee Nature Center](https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/): Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
+- [High Meadows Camp](https://atlantakidscamps.com/camps/high-meadows-camp-roswell/): Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
+- [NOC Chattahoochee River Explorer Youth Day Camp (Roswell)](https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/): Summer weeks; 2027 dates not yet posted
+
+## All programs
+
+### Atlanta Juniors Learn-to-Row Summer Camps
+- Type: Camp
+- Ages: Learn-to-Row general sessions: rising 7th–12th grade (no experience required). A high-school-only Learn-to-Row option is listed for rising 9th–12th.
+- Price: 2027 price not announced
+- Hours / location: Hours: not announced yet. Location: Roswell (AJRA Boathouse at Roswell River Landing, 245 Azalea Drive)
+- 2027 dates / status: 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Mon Dec 14…
+- Sign-up: The official page says “2027 Dates, Times, Pricing & Registration Coming Soon!” (checked Mon Dec 14, 2026).
+- Checked: 2026-12-14
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/
+- Official provider: https://www.atlantajuniors.com/summer-camps
+
+### Camp Kingfisher Survival & Grow Specialty Camps
+- Type: Camp
+- Ages: Rising 4th–7th grade
+- Price: 2027: $600–$750 per week non-member (Survival); 2-week GHO Survival $1,233–$1,370
+- Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
+- 2027 dates / status: Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
+- Sign-up: Members: Jan 5, 2027 at 10 a.m.; general: Jan 19, 2027 at 10 a.m.
+- Checked: 2026-12-18
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/
+- Official provider: https://chattnaturecenter.org/wp-content/uploads/2026/11/CampK_Summer_2027_Dates-and_Rates.pdf
+
+### Camp Kingfisher at the Chattahoochee Nature Center
+- Type: Camp
+- Ages: Ages 4 (half-day Owlets) through rising 9th grade; full day needs age 5 by camp start
+- Price: 2027: $645–$700 per 5-day week non-member (K–5th); 4-day weeks from $516; Owlets half-day $410
+- Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
+- 2027 dates / status: Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
+- Sign-up: Members: opens Tue Jan 5, 2027 at 10 a.m. General: opens Tue Jan 19, 2027 at 10 a.m.
+- Checked: 2026-12-18
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/
+- Official provider: https://chattnaturecenter.org/education/camp/summer-camp/
+
+### High Meadows Camp
+- Type: Camp
+- Ages: Rising Kindergarten (age 5) to Rising 9th Grade (must be 5 at start of session)
+- Price: $1,680 per 3-week session ($560/week equivalent)
+- Hours / location: Camp day 9:20am–4pm; before/after-care not listed (2027 hours). Location: 1055 Willeo Road, Roswell, GA 30075 (42-acre woods & meadows campus)
+- 2027 dates / status: Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
+- Sign-up: Summer 2027 registration begins in early January 2027 (official camp page, checked Mon Dec 21, 2026).
+- Checked: 2026-12-21
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/high-meadows-camp-roswell/
+- Official provider: https://highmeadowscamp.org/
+
+### NOC Chattahoochee River Explorer Youth Day Camp (Roswell)
+- Type: Camp
+- Ages: Ages 9–12
+- Price: From $400/week
+- Hours / location: Hours: not announced yet. Location: NOC Roswell outpost on the Chattahoochee River
+- 2027 dates / status: Summer weeks; 2027 dates not yet posted
+- Sign-up: See NOC youth programs page
+- Checked: 2026-12-22
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/
+- Official provider: https://noc.com/chattahoochee-youth-programs/
+
+## Source
+- Hub page: https://atlantakidscamps.com/roswell-summer-camps/
+- Markdown guide: https://atlantakidscamps.com/ai/roswell.md
+- Directory: https://atlantakidscamps.com/

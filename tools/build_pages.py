@@ -261,9 +261,21 @@ def town_page(t, items, dialog):
     camps = [c for c in items if c.get("type") != "class"]; classes = [c for c in items if c.get("type") == "class"]
     dated = sum(1 for c in camps if c.get("sessions"))
     V = max(c["last_checked"] for c in items)
-    title = f"{town} Summer Camps 2027 & Kids’ Classes — Prices, Dates & Deadlines"
-    desc = (f"{len(camps)} {town} kids’ camps" + (f" and {len(classes)} classes" if classes else "") +
-            " with published prices, ages, 2027 session dates and sign-up deadlines, each linked to the camp’s own page.")
+    east = t["slug"] == "east-cobb-summer-camps"
+    if east:
+        title = "East Cobb Camps — Summer, School-Break & Kids’ Classes"
+        desc = (f"{len(camps)} East Cobb kids’ camps" + (f" and {len(classes)} classes" if classes else "") +
+                " covering summer camps, school-break camps and year-round classes, with published prices, ages, dates and sign-up details from each provider’s own page.")
+        eyebrow = "East Cobb · year-round"
+        h1 = "East Cobb camps: summer, school breaks &amp; kids’ classes"
+        lede_extra = " This hub covers East Cobb summer camps, school-break camps and kids’ classes."
+    else:
+        title = f"{town} Summer Camps 2027 & Kids’ Classes — Prices, Dates & Deadlines"
+        desc = (f"{len(camps)} {town} kids’ camps" + (f" and {len(classes)} classes" if classes else "") +
+                " with published prices, ages, 2027 session dates and sign-up deadlines, each linked to the camp’s own page.")
+        eyebrow = f"Summer 2027 · {e(town)}"
+        h1 = f"{e(town)} summer camps 2027 &amp; kids’ classes"
+        lede_extra = ""
     honest = ""
     if len(items) < 10:
         honest = (f'<p class="notice">We list {len(items)} {town} program{"s" if len(items) != 1 else ""} so far — only ones whose own website publishes the details. '
@@ -276,8 +288,8 @@ def town_page(t, items, dialog):
     others = "".join(f'<a class="chip" href="/{o["slug"]}/">{e(o["town"])}</a>' for o in TOWNS if o["slug"] != t["slug"] and o["_items"])
     grid = lambda xs: '<div class="grid lp-grid">' + "".join(bl.card(c) for c in xs) + "</div>"
     body = (f'<nav class="wrap crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span aria-current="page">{e(town)} camps</span></nav>\n'
-            f'<section class="hero slim"><div class="wrap"><p class="eyebrow">Summer 2027 · {e(town)}</p><h1>{e(town)} summer camps 2027 &amp; kids’ classes</h1>'
-            f'<p class="lede">{e(t["blurb"])} {len(camps)} camp listing{"s" if len(camps) != 1 else ""}' + (f" and {len(classes)} class listing{'s' if len(classes) != 1 else ''}" if classes else "") +
+            f'<section class="hero slim"><div class="wrap"><p class="eyebrow">{eyebrow}</p><h1>{h1}</h1>'
+            f'<p class="lede">{e(t["blurb"])}{lede_extra} {len(camps)} camp listing{"s" if len(camps) != 1 else ""}' + (f" and {len(classes)} class listing{'s' if len(classes) != 1 else ''}" if classes else "") +
             f', {dated} with published 2027 session weeks. Facts come from each provider’s own page; anything not published yet is marked “not announced yet”.</p>'
             '<p class="lp-actions"><a class="btn" href="/planner/">Plan your summer weeks</a> <a class="btn ghost" href="/#deadlines">Sign-up deadlines</a></p></div></section>\n'
             f'<section class="wrap section">{honest}<div class="sec-head"><h2>{len(camps)} camps in {e(town)}</h2><p>Click a name for the full page; “Provider page” goes to the camp’s own site.</p></div>'
@@ -320,7 +332,11 @@ def build():
     open(sp, "w").write(s)
     # llms.txt
     lp = f"{R}/llms.txt"; s = open(lp).read()
-    sec = ("## Town pages\n" + "".join(f'- [{t["town"]} summer camps 2027 & kids’ classes]({BASE}/{t["slug"]}/): {len(t["_items"])} listings.\n' for t in built) +
+    def town_llms_label(t):
+        if t["slug"] == "east-cobb-summer-camps":
+            return "East Cobb camps, school-break camps & kids’ classes"
+        return f'{t["town"]} summer camps 2027 & kids’ classes'
+    sec = ("## Town pages\n" + "".join(f'- [{town_llms_label(t)}]({BASE}/{t["slug"]}/): {len(t["_items"])} listings.\n' for t in built) +
            f"\n## Per-program pages\nEvery listing has its own page at {BASE}/camps/<slug>/ ({len(C)} pages) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Calendar deep link: /calendar?camp=<slug>&week=<YYYY-MM-DD>. Invite friends links to /invite/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.\n\n")
     if "## Town pages" in s: s = re.sub(r"## Town pages.*?\n\n## Per-program pages.*?\n\n", lambda m: sec, s, flags=re.S)
     else: s = s.replace("## Popular searches", sec + "## Popular searches", 1)

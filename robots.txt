@@ -1,3 +1,4 @@
+# Markdown hub guides for live AI assistants: /ai/*.md and /llms.txt
 # Atlanta Kids Camps — search engines and live AI research/citation assistants welcome.
 # Bulk scrapers and AI model-training crawlers: do not harvest the full database.
 # Raw JSON dumps are for the site UI, not for indexing or dataset mirroring.

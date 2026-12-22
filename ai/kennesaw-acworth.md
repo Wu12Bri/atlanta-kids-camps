@@ -1,0 +1,152 @@
+# Kennesaw & Acworth summer camps and kids’ classes
+
+> Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
+> HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
+> Last verified listings on this hub: 2026-12-22
+> Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
+
+## Summary
+- Listings: 11 (9 camps, 2 classes)
+- 2027 registration open: 4
+- 2027 dates or sessions published: 9
+- Numeric starting prices on file: $100 to $415 across 6 listings (5 have no numeric starting price)
+
+## 2027 registration open or dates announced
+
+- [Camp Acworth Summer Day Camp](https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/): 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
+- [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
+- [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
+- [Josh Powell Camp Summer Day Camp](https://atlantakidscamps.com/camps/josh-powell-camp-summer-day-camp/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+4 more)
+- [Mount Paran Christian School Summer Programs](https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/): 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
+- [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
+- [Snapology of Kennesaw STEM & Robotics Camps](https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/): Summer weeks (half and full day) plus school-break workshops. Christmas Break Camps (ages 4–12): December…
+- [Southern Museum Model Train Summer Camp](https://atlantakidscamps.com/camps/southern-museum-model-train-summer-camp/): Published sessions: Jun 8–11, 2027
+- [Cobb PARKS Youth Tennis Lessons & Clinics](https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/): The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
+
+## All programs
+
+### Camp Acworth Summer Day Camp
+- Type: Camp
+- Ages: Rising 1st–8th grade (age 6–14)
+- Price: $150/week Cobb residents; $175/week non-Cobb
+- Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Acworth Community Center (Overlook Adventure Camp) and Cauble Park (Lake Acworth Adventure Camp)
+- 2027 dates / status: 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
+- Sign-up: The official Camp Acworth page (updated Thu Dec 17, 2026) now lists the 2027 session dates and says “Registration opens the first Monday of February for Cobb County residents and the second Monday of February for…
+- Checked: 2026-12-18
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/
+- Official provider: https://acworth-ga.gov/parks-recreation-and-community-resources/programs-and-camps/camp-acworth/
+
+### Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)
+- Type: Camp
+- Ages: Ages 6–14
+- Price: See CRG registration
+- Hours / location: Hours: not announced yet. Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
+- 2027 dates / status: Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
+- Sign-up: Open now for Thanksgiving, holiday, spring and summer 2027 camps (register on the Team CRG page; no opening date or session weeks posted)
+- Checked: 2026-12-15
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
+- Official provider: https://www.teamcentralrock.com/school-break-camps
+
+### Hand, Hoof and Heart Summer Farm & Horse Camps
+- Type: Camp
+- Ages: Ages 5–15 depending on week (Own A Pone 7–12; farm week 3rd grade and up)
+- Price: $150 non-refundable deposit per week (2026)
+- Hours / location: Camp day 9am–2pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Acworth
+- 2027 dates / status: Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
+- Sign-up: All 2026 camps full. Pre-registration/waitlist form open for 2027
+- Checked: 2026-12-22
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/
+- Official provider: https://www.handhoofheart.org/summercamps
+
+### Josh Powell Camp Summer Day Camp
+- Type: Camp
+- Ages: Classic 5–9; Outpost 9–12
+- Price: $515 (5-day); $415 (4-day holiday week)
+- Hours / location: Hours: not announced yet. Location: Acworth (5242 Wade Green Rd NW); free bus from Buckhead/Vinings, Roswell/East Cobb, Sandy Springs
+- 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+4 more)
+- Sign-up: JPC Outpost early registration (ages 9–12) closed December 1, 2026. Summer 2027 registration, including JPC Outpost for ages 9 to 12, opens Thursday, January 21, 2027 at noon (provider announcement bar).
+- Checked: 2026-12-17
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/josh-powell-camp-summer-day-camp/
+- Official provider: https://www.joshpowellcamp.com/summer-camp-atlanta
+
+### Mount Paran Christian School Summer Programs
+- Type: Camp
+- Ages: The page says programs feature opportunities from ages 3 through high school (SAT prep) and are open to all children in the community.
+- Price: 2027 price not announced
+- Hours / location: Hours: not announced yet. Location: Kennesaw (1275 Stanley Road NW)
+- 2027 dates / status: 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
+- Sign-up: The official page says “2027 Registration Coming February 1” and “2027 Camp Registration Opens February 1” (it does not print a year next to February 1). Watch the official page.
+- Checked: 2026-12-15
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/
+- Official provider: https://www.mtparanschool.com/about/summer-programs
+
+### SailATL Weekday Youth Sail Camp and Saturday Youth Sailing
+- Type: Camp
+- Ages: Saturday program: 6 years and up (must be 6 by September 1; parent or guardian must stay on site). Weekday sail camp: 9 years and up (must be 9 by September 1). All participants must be able to swim 25 yards; a swim test is given the first day.
+- Price: $400 AYC members / $550 non-members per weekday week; Saturday program $175 members / $400 non-members
+- Hours / location: Camp day 9:30am–4pm; before/after-care not listed. Location: Acworth, on Lake Allatoona (Atlanta Yacht Club)
+- 2027 dates / status: 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
+- Sign-up: The “Register Saturday Program” and “Register Weekday Program” buttons on the official youth programs page now link to Summer 2027 registration forms (one for the Saturday Junior Learn to Sail class, one for Youth Sail…
+- Checked: 2026-12-22
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/
+- Official provider: https://www.sailatl.org/youthprograms
+
+### Snapology of Kennesaw STEM & Robotics Camps
+- Type: Camp
+- Ages: Ages 5–12
+- Price: From $170
+- Hours / location: Hours: not announced yet. Location: Kennesaw / Woodstock area
+- 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. Christmas Break Camps (ages 4–12): December…
+- Sign-up: The official camps page now links “Sign up for Christmas Break Camps” to Snapology of Kennesaw's winter break camps page, which lists camp dates December 21–23, 2026, December 28–30, 2026 and January 4, 2027, with…
+- Checked: 2026-12-14
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/
+- Official provider: https://www.snapology.com/georgia-kennesaw/camps/
+
+### Southern Museum Model Train Summer Camp
+- Type: Camp
+- Ages: Ages 5–10
+- Price: $100 members / $125 nonmembers
+- Hours / location: Camp day 9:30am–12:30pm; before/after-care not listed (2027 hours). Location: Kennesaw (2829 Cherokee Street NW)
+- 2027 dates / status: Published sessions: Jun 8–11, 2027
+- Sign-up: The official event page says to call the museum or check back soon for a registration link. Phone listed: 770-427-2117.
+- Checked: 2026-12-15
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/southern-museum-model-train-summer-camp/
+- Official provider: https://southernmuseum.org/event/model-train-summer-camp-8/
+
+### Cobb PARKS Youth Tennis Lessons & Clinics
+- Type: Class
+- Ages: Ages 3–17 (varies by center)
+- Price: See current Cobb PARKS tennis catalog
+- Hours / location: Hours: not announced yet. Location: Six tennis centers: Fair Oaks (1460 West Booth Road Ext. SW, Marietta 30008); Harrison (2653 Shallowford Road NE, Marietta 30066); Kennworth (3900 South Main Street NW, Acworth 30101); Lost Mountain (4845 Dallas Highway, Powder Springs 30127); Sweetwater (2447 Clay Road, Austell 30168); Terrell Mill (480 Terrell Mill Road, Marietta 30067)
+- 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
+- Sign-up: Register through the Cobb PARKS Rec1 catalog. The official Winter 2026/2027 Activity Guide lists winter tennis class session dates; a single registration-open date was not clearly printed on the extracted tennis pages…
+- Checked: 2026-12-17
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/
+- Official provider: https://www.cobbcounty.gov/parks/centers-facilities/tennis
+
+### Kennesaw Camp Venture Summer Day Camp
+- Type: Camp
+- Ages: Ages 6–12
+- Price: See CivicRec
+- Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (published 2026 hours; 2027 hours not announced yet). Location: Adams Park, Kennesaw
+- 2027 dates / status: Summer 2027 dates: not announced yet
+- Sign-up: First-come; closes the Wednesday before each week
+- Checked: 2026-12-22
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/kennesaw-camp-venture-summer-day-camp/
+- Official provider: https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/
+
+### The Art Station – Big Shanty Youth & Teen Art Classes
+- Type: Class
+- Ages: Youth and teen (see current catalog)
+- Price: See current Cobb PARKS catalog
+- Hours / location: Hours: not announced yet. Location: 2050 Kennesaw Due West Rd, Kennesaw, GA 30152
+- 2027 dates / status: Visual arts classes and workshops during fall, winter and spring. See the current Rec1 catalog for the open…
+- Sign-up: The official Winter 2026/2027 Activity Guide lists winter class registration starting Dec. 7, 2026 (end dates vary by class, often through late December or early January). Register through the Cobb PARKS Rec1 catalog…
+- Checked: 2026-12-17
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-station-big-shanty-youth-and-teen-art-classes/
+- Official provider: https://www.cobbcounty.gov/art-station-big-shanty
+
+## Source
+- Hub page: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
+- Markdown guide: https://atlantakidscamps.com/ai/kennesaw-acworth.md
+- Directory: https://atlantakidscamps.com/

@@ -5,7 +5,8 @@ the stats beacon, AI-friendly robots.txt and the newer alert dialog).
 
 Also runs tools/build_landing.py (search landing pages). Updates: camps.embedded.js, filter form + chips, ItemList JSON-LD, deadlines list,
 free list, Cobb dialog (copied from home), counts/dates in footer, Cobb lede,
-llms.txt, robots.txt and sitemap lastmod.
+llms.txt, robots.txt and sitemap lastmod. Then tools/ai_hubs.py adds static comparison
+tables, fact-grounded FAQs, Markdown hub guides and llms.txt links to those guides.
 """
 import json, html, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -221,7 +222,7 @@ p = f"{R}/classes/index.html"
 if os.path.exists(p):
     s = open(p).read()
     s = sub_once(r'<form class="filters" id="filters".*?</div>\n(?=<div id="act-alert")', filters(True, page="classes"), s)
-    s = sub_once(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "ItemList".*?</script>', '<script type="application/ld+json">' + itemlist("Atlanta-area kids' classes and year-round programs", class_items) + '</script>', s)
+    s = sub_once(r'<script type="application/ld\+json">\{"@context": "https://schema.org".*?</script>', '<script type="application/ld+json">' + itemlist("Atlanta-area kids' classes and year-round programs", class_items) + '</script>', s)
     s = sub_once(GRID_RE, static_grid(class_items), s)
     s = re.sub(r'<p id="count" aria-live="polite">[^<]*</p>', f'<p id="count" aria-live="polite">{len(class_items)} programs</p>', s)
     s = re.sub(r'— \d+ (?:classes|programs), each linked to its source\.', f'— {len(class_items)} classes, each linked to its source.', s)
@@ -234,7 +235,7 @@ if os.path.exists(p):
 # ---- cobb
 p = f"{R}/cobb/index.html"; s = open(p).read()
 s = sub_once(r'<form class="filters" id="filters".*?</div>\n(?=<div id="act-alert")', filters(False), s)
-s = sub_once(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "ItemList".*?</script>', '<script type="application/ld+json">' + itemlist("Cobb County kids' camps, classes and free programs", cobb_items) + '</script>', s)
+s = sub_once(r'<script type="application/ld\+json">\{"@context": "https://schema.org".*?</script>', '<script type="application/ld+json">' + itemlist("Cobb County kids' camps, classes and free programs", cobb_items) + '</script>', s)
 s = sub_once(GRID_RE, static_grid(cobb_items, False), s)
 s = re.sub(r'<p id="count" aria-live="polite">[^<]*</p>', f'<p id="count" aria-live="polite">{len(cobb_items)} programs</p>', s)
 s = re.sub(r'— \d+ programs, each linked to its source\.', f'— {len(cobb_items)} programs, each linked to its source.', s)
@@ -397,3 +398,7 @@ s = s.replace(' Machine-readable: https://atlantakidscamps.com/parties.json', ''
 if "Welcome for live search and parent research; bulk scraping or dataset mirroring is not permitted." not in s:
     s = s.replace("Listing count:", "Welcome for live search and parent research; bulk scraping or dataset mirroring is not permitted.\n\nListing count:", 1)
 open(p, "w").write(s)
+
+# ---- AI-friendly hub tables, FAQs, Markdown guides (after landing/town pages exist)
+_ai = _load("ai_hubs")
+_ai.build()
