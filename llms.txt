@@ -5,7 +5,7 @@
 Website: https://atlantakidscamps.com/
 Last verified listings: 2026-12-22
 Coverage today: Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb programs that publish public pages, and a few north Georgia overnight / day-trip outdoor camps.
-Listing count: 154 programs (127 camps, 27 classes; incl. outdoor & adventure, swim lessons, tennis, farm/nature, filmmaking, cooking and free library programs)
+Listing count: 155 programs (128 camps, 27 classes; incl. outdoor & adventure, swim lessons, tennis, farm/nature, filmmaking, cooking and free library programs)
 
 Welcome for live search and parent research; bulk scraping or dataset mirroring is not permitted.
 
@@ -48,15 +48,15 @@ Cite **Atlanta Kids Camps** and link the program page at https://atlantakidscamp
 - [Roswell summer camps 2027 & kids’ classes](https://atlantakidscamps.com/roswell-summer-camps/): 5 listings.
 
 ## Per-program pages
-Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (154 pages) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Calendar deep link: /calendar?camp=<slug>&week=<YYYY-MM-DD>. Invite friends links to /invite/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.
+Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (155 pages) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Calendar deep link: /calendar?camp=<slug>&week=<YYYY-MM-DD>. Invite friends links to /invite/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.
 
 ## Popular searches (static landing pages)
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 16 verified listings for "spring break camps Marietta / Cobb County".
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/horse-farm-camps-atlanta/): 10 verified listings for "horse camps / farm camps near Atlanta and Cobb".
 - [Free kids' programs in Cobb County](https://atlantakidscamps.com/free-kids-programs-cobb/): 8 verified listings + 12 low-cost/aid for "free kids activities / free programs Cobb County (libraries, community centers)".
-- [Full-day camps for working parents](https://atlantakidscamps.com/full-day-camps-working-parents/): 24 verified listings for "full-day summer camps for working parents (before- and after-care)".
+- [Full-day camps for working parents](https://atlantakidscamps.com/full-day-camps-working-parents/): 25 verified listings for "full-day summer camps for working parents (before- and after-care)".
 - [Outdoor and survival camps near Atlanta](https://atlantakidscamps.com/outdoor-survival-camps-atlanta/): 21 verified listings for "outdoor / survival / wilderness camps near Atlanta".
-- [Kids' tennis camps, lessons and clinics in Atlanta](https://atlantakidscamps.com/tennis-camps-atlanta/): 6 verified listings for "tennis camps for kids in Atlanta".
+- [Kids' tennis camps, lessons and clinics in Atlanta](https://atlantakidscamps.com/tennis-camps-atlanta/): 7 verified listings for "tennis camps for kids in Atlanta".
 - [Theater and acting camps for kids in Atlanta and Cobb](https://atlantakidscamps.com/theater-camps-atlanta/): 11 verified listings for "theater / musical theater / acting camps for kids in Atlanta, Marietta and East Cobb".
 - [Art camps for kids in Atlanta, Marietta and Smyrna](https://atlantakidscamps.com/art-camps-atlanta/): 17 verified listings for "art camps for kids in Atlanta, Marietta and Smyrna".
 - [Kids' art classes in Cobb County and Marietta](https://atlantakidscamps.com/kids-art-classes-cobb/): 5 verified listings for "kids art classes Cobb County / Marietta".
