@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-21",
+  "verified_date": "2026-12-22",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -253,11 +253,11 @@
    "price_low": 225,
    "price_note": "YMCA's 2025 rate sheet: traditional $225/$280, sports $250/$315, STEAM $275/$350 (two price tiers). 2027 rates not posted on the overview page. Accepts CAPS; financial assistance (applications due by April 15, 2027).",
    "dates": "2027 Summer Day Camp weeks (9am–4pm; early care 7–9am, after care to 6pm): Week 0: May 24–28; Week 1: June 1–4; Week 2: June 7–11; Week 3: June 14–18; Week 4: June 21–25; Week 5: June 28–July 2; Week 6: July 5–9; Week 7: July 12–16; Week 8: July 19–23; Week 9: July 26–30, 2027. The official camp overview page heading now reads “2027 Summer Day Camp” (it read “2026” on Dec 14); the same weekly theme list was already on the page.",
-   "registration": "The overview page says “Explore our camp offerings below and register today, either online or in person at your Y” with a “Register Now” link, but the YMCA of Metro Atlanta day camp page still says “The on-sale date for 2027 Y Day Camp is coming soon” (checked Tue Dec 15, 2026). No 2027 on-sale date is posted. Non-refundable deposit at registration; program membership needed for non-members.",
+   "registration": "The YMCA of Metro Atlanta day camp page now says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 it said “The on-sale date for 2027 Y Day Camp is coming soon”). The overview page says “register today, either online or in person at your Y”. No 2027 on-sale date is printed. Non-refundable deposit at registration; program membership needed for non-members.",
    "source_url": "https://www.ymcaatlanta.org/mccleskey-east-cobb-y-camp-overview",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "free_low_cost": true,
-   "status_flag": null,
+   "status_flag": "2027 Y Day Camp registration open",
    "county": "cobb",
    "interests": [
     "day",
@@ -330,11 +330,11 @@
    "price_low": null,
    "price_note": "Accepts CAPS; financial assistance available.",
    "dates": "2027 Summer Day Camp weeks (9am–4pm; early 7–9am, extended to 6:30pm): Week 0: May 24–28; Week 1: June 1–4; Week 2: June 7–11; Week 3: June 14–18; Week 4: June 21–25; Week 5: June 28–July 2; Week 6: July 5–9; Week 7: July 12–16; Week 8: July 19–23; Week 9: July 26–30, 2027. The official camp overview page heading now reads “2027 Summer Day Camp” (it read “2026” on Dec 14); the same weekly theme list was already on the page.",
-   "registration": "The overview page says “Explore our camp offerings below and register today, either online or in person at your Y” with a “Register Now” link, but the YMCA of Metro Atlanta day camp page still says “The on-sale date for 2027 Y Day Camp is coming soon” (checked Tue Dec 15, 2026). No 2027 on-sale date is posted. Non-refundable deposit at registration; program membership needed for non-members.",
+   "registration": "The YMCA of Metro Atlanta day camp page now says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 it said “The on-sale date for 2027 Y Day Camp is coming soon”). The overview page says “register today, either online or in person at your Y”. No 2027 on-sale date is printed. Non-refundable deposit at registration; program membership needed for non-members.",
    "source_url": "https://www.ymcaatlanta.org/northeast-cobb-y-camp-overview",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "free_low_cost": true,
-   "status_flag": null,
+   "status_flag": "2027 Y Day Camp registration open",
    "county": "cobb",
    "interests": [
     "day",
@@ -402,16 +402,16 @@
    "provider": "City of Smyrna Parks & Recreation",
    "area": "Smyrna Community Center, 1250 Powder Springs St",
    "category": "Day camp / school-break camp",
-   "ages": "5–12",
-   "price_week": "See Smyrna catalog",
-   "price_low": null,
-   "price_note": "Early care free; after care $40. Break-camp prices 'TBA'.",
-   "dates": "Summer 2026 weeks June 1–July 24, 9am–4pm; Fall Break Sept 21–25 2026; Winter Break Feb 15–19 2027; Spring Break Apr 5–9 2027 (break camps 10am–4pm)",
-   "registration": "Summer 2026 registration open via Smyrna's Rec system; break-camp prices 'TBA'; fall break registration opened Aug 3",
+   "ages": "5–12 (summer 2026); break camps 2027: 5.5–12",
+   "price_week": "$250 per camper (Winter Break Camp 2027 and Spring Break Camp 2027)",
+   "price_low": 250,
+   "price_note": "Winter Break Camp 2027 and Spring Break Camp 2027: $250 per camper (official School Break Camps page, checked Tue Dec 22, 2026). Summer 2026: early care free; after care $40.",
+   "dates": "Winter Break Camp 2027 February 15th - 19th and Spring Break Camp 2027 April 5th - 9th, 9:00AM - 4:00PM, Smyrna Community Center (the City of Smyrna registration pages date both 2027 and list Mon–Fri 9:00am–4:00pm). The page now says “Check back soon for our 2027 Summer Camp Catalog!”; the 2026 summer weeks (June 1–July 24) and Fall Break 2026 camp are no longer listed on the page (checked Tue Dec 22, 2026).",
+   "registration": "The official School Break Camps page now says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 the page listed both camps with price TBA and no registration status). Each line links to the City of Smyrna registration page: Winter Break https://www.rec.us/sections/37e24469-8904-4aeb-b081-1f549d564b37 (“Camp Smyrna Winter Break Celebration Adventure Camp”, $250.00 per person, 48 spots left) and Spring Break https://www.rec.us/sections/3ed4c5d8-ec64-48e6-9779-2424bd584015 (“Camp Smyrna Spring Into Fun Spring Break Camp”, $250.00 per person, 48 spots left). No registration-open date is printed. Summer 2027 catalog not yet posted.",
    "source_url": "https://www.smyrnaga.gov/departments/departments/parks-recreation/camps",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-22",
    "free_low_cost": true,
-   "status_flag": null,
+   "status_flag": "Winter & spring break 2027 registration open",
    "county": "cobb",
    "interests": [
     "day",
@@ -421,10 +421,19 @@
    "age_max": 12,
    "hours_start": "09:00",
    "hours_end": "16:00",
-   "before_care": "08:30",
-   "after_care": "17:30",
-   "hours_year": 2026,
-   "sessions": null,
+   "before_care": null,
+   "after_care": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-02-15",
+     "end": "2027-02-19"
+    },
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-09"
+    }
+   ],
    "summer": true,
    "overnight": false,
    "reg_dates": null,
@@ -1543,12 +1552,12 @@
    "price_week": "$85 per day ($75 members)",
    "price_low": 75,
    "price_note": "Winter break: max 12 campers per day with 2 teachers. Fall break camps sold out. Winter: Dec 21 (Solstice in the Garden), Dec 22 (Evergreen Wonders), Dec 23 (Cozy in the Garden), and Dec 28 (Magic in the Garden) sold out as of Dec 10, 2026; waitlist available. Newly posted spring break camps: $225/child (Member $200/child). Summer break camps: Adventures in the Garden and Mythical Garden $375/child (Member $350); Seeds to Snacks $485/child (Member $435), packed lunch required.",
-   "dates": "Winter break: Dec 21, 22, 23, 28, 29, 2026 and Jan 4, 2027 (9 a.m.–4 p.m.). As of Tue Dec 15, 2026, Dec 21 (Solstice in the Garden), Dec 22 (Evergreen Wonders), Dec 23 (Cozy in the Garden), Dec 28 (Magic in the Garden) and Jan 4 (Let It Snow!) are sold out with a waitlist; Dec 29 (New Year's in the Garden) now says late registration is by email only. Newly posted on the official Garden Camps page (page updated Fri Dec 18, 2026, 2:59 PM ET): Spring Break Camps, gARTen Camp Feb. 15 – Feb. 17 (ages 7–10) and Spring Celebration Camp April 5 – April 7 (ages 6–8), 9 a.m.–4 p.m.; Summer Break Camps, Adventures in the Garden ages 5–7 June 7-11; Mythical Garden ages 5–7 June 21-25 and ages 7–10 June 28-July 2; Seeds to Snacks ages 8–11 July 12–16, ages 7–9 July 19–23 and ages 6–8 July 26–30; 9 a.m.–4 p.m. The spring and summer entries do not print a year (the page names the weekday before each spring break date, and those weekday names are left out here); the dates are recorded as printed (checked Mon Dec 21, 2026).",
-   "registration": "Winter break: Dec 29 now says “To inquire about late registration, email Keira Quinn …” (its registration deadline was Wed Dec 16, 2026); Dec 21, 22, 23, 28 and Jan 4 are sold out (waitlist). Spring break camps: “Registration opens Jan. 5”; registration deadlines Jan. 31 (gARTen Camp) and March 21 (Spring Celebration Camp). Summer break camps: “Registration opens Feb. 1, 9 a.m.” The spring and summer registration buttons have no link yet, and no year is printed next to these registration dates (checked Mon Dec 21, 2026).",
+   "dates": "Winter break: Dec 21, 22, 23, 28, 29, 2026 and Jan 4, 2027 (9 a.m.–4 p.m.). As of Tue Dec 15, 2026, Dec 21 (Solstice in the Garden), Dec 22 (Evergreen Wonders), Dec 23 (Cozy in the Garden), Dec 28 (Magic in the Garden) and Jan 4 (Let It Snow!) are sold out with a waitlist; Dec 29 (New Year's in the Garden) now says late registration is by email only. Spring Break Camps: gARTen Camp Feb. 15 – Feb. 17, 2027 (ages 7–10) and Spring Celebration Camp April 5 – April 7, 2027 (ages 6–8), 9 a.m.–4 p.m.; the Garden's registration pages show “Monday, February 15, 2027” and “Monday, April 5, 2027”. Summer Break Camps: Adventures in the Garden ages 5–7 June 7-11; Mythical Garden ages 5–7 June 21-25 and ages 7–10 June 28-July 2; Seeds to Snacks ages 8–11 July 12–16, ages 7–9 July 19–23 and ages 6–8 July 26–30; 9 a.m.–4 p.m. The summer entries do not print a year; they are recorded as printed (checked Tue Dec 22, 2026).",
+   "registration": "Winter break: Dec 29 says late registration is by email (its registration deadline was Wed Dec 16, 2026); Dec 21, 22, 23, 28 and Jan 4 are sold out (waitlist). Spring break camps: the “Registration opens Jan. 5” notice has been replaced by live “Member Registration” and “Non-member Registration” buttons for gARTen Camp and Spring Celebration Camp (Garden Camps page updated Mon Dec 21, 2026, 1:20 PM ET); the linked registration pages offer tickets ($225 non-member) for February 15, 2027 and April 5, 2027, so spring break registration is open (checked Tue Dec 22, 2026). Registration deadlines Jan. 31 (gARTen Camp) and March 21 (Spring Celebration Camp), no year printed. Summer break camps: still “Registration opens Feb. 1, 9 a.m.” (no year printed), buttons not linked.",
    "source_url": "https://atlantabg.org/classes-education/garden-camps/",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "free_low_cost": false,
-   "status_flag": "Spring break and summer break camp dates posted",
+   "status_flag": "Spring break 2027 registration open",
    "county": "atlanta",
    "interests": [
     "garden",
@@ -1562,7 +1571,16 @@
    "before_care": null,
    "after_care": null,
    "hours_year": null,
-   "sessions": null,
+   "sessions": [
+    {
+     "start": "2027-02-15",
+     "end": "2027-02-17"
+    },
+    {
+     "start": "2027-04-05",
+     "end": "2027-04-07"
+    }
+   ],
    "summer": false,
    "overnight": false,
    "reg_dates": [
@@ -2221,8 +2239,8 @@
    "slug": "noc-teen-river-camps-chattahoochee-and-southeastern-river"
   },
   {
-   "status_flag": null,
-   "last_checked": "2026-12-15",
+   "status_flag": "2027 Y Day Camp registration open",
+   "last_checked": "2026-12-22",
    "free_low_cost": true,
    "hours_start": "09:00",
    "hours_end": "16:00",
@@ -2282,7 +2300,7 @@
    "price_low": null,
    "price_note": "Mountain biking on camp trails; fishing 2 hrs/day from docks (bring your own pole); kayaking, paddleboarding & canoeing. Accepts CAPS; financial assistance available.",
    "dates": "2027 Summer Day Camp weeks, 9 a.m.–4 p.m.; extended care 7–9 a.m. and 4–6:30 p.m.: Week 0: May 24–28; Week 1: June 1–4; Week 2: June 7–11; Week 3: June 14–18; Week 4: June 21–25; Week 5: June 28–July 2; Week 6: July 5–9; Week 7: July 12–16; Week 8: July 19–23; Week 9: July 26–30, 2027. The official page heading now reads “Cherokee Outdoor Y 2027 Summer Day Camp” (it read “2026” on Dec 14, when the week list already matched 2027 weekdays).",
-   "registration": "The overview page says “register today, either online or in person at your Y” with a “Register Now” link, but the YMCA of Metro Atlanta day camp page still says “The on-sale date for 2027 Y Day Camp is coming soon” (checked Tue Dec 15, 2026). No 2027 on-sale date is posted.",
+   "registration": "The YMCA of Metro Atlanta day camp page now says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 it said “The on-sale date for 2027 Y Day Camp is coming soon”). The overview page says “register today, either online or in person at your Y”. No 2027 on-sale date is printed.",
    "source_url": "https://www.ymcaatlanta.org/cherokee-outdoor-y-camp-overview",
    "county": "metro",
    "interests": [
@@ -2812,12 +2830,12 @@
    "price_week": "See provider page",
    "price_low": null,
    "price_note": "Before care from 8am ($10/day); extended care to 5pm ($20/day). Small groups; most camps end with a child-led mini-performance.",
-   "dates": "School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027; Spring Break Camp April 5–9, 2027 (February and Spring break camps listed with “register” links on the official camps page, and dated 2027 on Jitterbug's Sawyer registration pages). Summer 2027 camps not yet posted.",
-   "registration": "Spring 2027 camp registration is now open: the official camps page now says “spring 2027 Camp Registration now open” (checked Wed Dec 16, 2026, about 7:15 a.m. ET; on Dec 15 it said registration opens Wednesday, December 16 at 10 a.m.). The page lists February Break Camp (Feb. 15th–19th) and Spring Break Camp (April 5th–9th), each with a “register” link. Jitterbug's Sawyer registration pages show February Break Camp Feb 15–19, 2027 ($270 Minis, $350 Unders/Overs) and Spring Break Camp Apr 5–9, 2027 ($270 Minis, $350 Unders/Overs), and still list the winter break camps (Dec 21–23: Overs and Unders show “Join Waitlist”, Minis “1 spot left!”; Dec 28–31 Unders “1 spot left!”). Summer 2027 camps are not yet posted. Register: https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?schedule_id=camps&slug=jitterbug-performing-arts-smyrna",
+   "dates": "School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027; Spring Break Camp April 5–9, 2027. New official “Summer Camps 2027” page: Summer Camps 2027 | May 24 – July 30, ten weeks: Week 1 May 24–28; Week 2 June 1–4 (four-day camp, no camp on Memorial Day); Week 3 June 7–11; Week 4 June 14–18; Week 5 June 21–25; Week 6 June 28–July 2; Week 7 July 5–9; Week 8 July 12–16; Week 9 July 19–23; Week 10 July 26–30. Minis ages 2.5–4, 9:00 AM–1:00 PM; Unders ages 5–6.5 and Overs ages 6.5–7, 9:00 AM–3:00 PM (during Wicked Wonderland, Worlds Collide and Music Video Madness, Unders welcome ages 5–6 and Overs ages 7–9); Theatre Camps ages 8–12, 9:00 AM–3:00 PM (checked Tue Dec 22, 2026).",
+   "registration": "Spring 2027 camp registration is open: the official camps page says “spring 2027 Camp Registration now open” (opened Wed Dec 16, 2026 at 10 a.m.). The new “Summer Camps 2027” page (linked from the site menu since this check; page last modified Dec 21, 2026) says “Early bird pricing through March 31! Summer registration opens January 1.” No year is printed next to January 1 or March 31; the dates are recorded as printed (checked Tue Dec 22, 2026). Summer prices are not listed on that page. Register: https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?schedule_id=camps&slug=jitterbug-performing-arts-smyrna",
    "source_url": "https://www.jitterbugperformingarts.com/camps",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-22",
    "free_low_cost": false,
-   "status_flag": "Spring 2027 registration open",
+   "status_flag": "Summer 2027 camps posted; summer registration opens January 1",
    "county": "cobb",
    "interests": [
     "theatre",
@@ -2834,7 +2852,7 @@
    "after_care": "17:00",
    "hours_year": null,
    "sessions": null,
-   "summer": false,
+   "summer": true,
    "overnight": false,
    "reg_dates": [
     {

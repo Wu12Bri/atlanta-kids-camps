@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-22",
+ "zone": "America/New_York",
+ "live_baseline_commit": "cca1fb0",
+ "listings_before": 154,
+ "listings_after": 154,
+ "new_or_changed": [
+  {
+   "name": "Camp Smyrna Summer Camp",
+   "change": "The City of Smyrna School Break Camps page now says 'Registration for Winter Break Camp 2027 is now open!' (Feb 15-19, 2027) and 'Registration for Spring Break Camp 2027 is now open!' (Apr 5-9, 2027), both $250 per camper, ages 5.5-12, 9:00AM-4:00PM. Each links to the City of Smyrna registration page (48 spots left each). On Dec 21 the page listed both camps with price TBA and no registration status. The page now says 'Check back soon for our 2027 Summer Camp Catalog!'.",
+   "source_url": "https://www.smyrnaga.gov/departments/departments/parks-recreation/camps"
+  },
+  {
+   "name": "McCleskey-East Cobb Family YMCA Day Camp / Northeast Cobb Family YMCA Day Camp / Cherokee Outdoor YMCA Specialty Camps",
+   "change": "The YMCA of Metro Atlanta day camp page now says 'Registration for 2027 Y Day Camp is now open!' (on Dec 21: 'The on-sale date for 2027 Y Day Camp is coming soon'). No on-sale date printed.",
+   "source_url": "https://www.ymcaatlanta.org/camp/day-camp"
+  },
+  {
+   "name": "Jitterbug Performing Arts Camps (Smyrna)",
+   "change": "A new 'Summer Camps 2027' page (sitemap lastmod 2026-12-21, linked from the site menu) lists ten summer weeks May 24-July 30 and says 'Early bird pricing through March 31! Summer registration opens January 1.' No year printed next to January 1 or March 31, so no reg_dates added.",
+   "source_url": "https://www.jitterbugperformingarts.com/summer-camps-2027"
+  },
+  {
+   "name": "Atlanta Botanical Garden Winter Break Garden Camps",
+   "change": "Garden Camps page updated Mon Dec 21, 2026 1:20 PM ET: the spring break camps' 'Registration opens Jan. 5' notice was replaced by live Member/Non-member Registration buttons; the linked registration pages show Monday, February 15, 2027 (gARTen Camp) and Monday, April 5, 2027 (Spring Celebration Camp) and offer tickets, so spring break 2027 registration is open. Summer break camps still 'Registration opens Feb. 1, 9 a.m.'",
+   "source_url": "https://atlantabg.org/classes-education/garden-camps/"
+  }
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: identical to Dec 21. 2027 golf not announced (Introductory Golf Camp 2026, June 15-18, Registration: FULL). Special Needs Bowling (Shine): Registration CLICK HERE, season January-February. Spring: Upward Baseball and Softball NOW OPEN!, Volleyball CLICK HERE, Special Needs Basketball opens in January.",
+  "SailATL, Trinity, Camp Acworth, Fernbank, Camp Sparkles Smyrna, Mt Bethel, Cobb PARKS, Galloway, Woodward, Bricks 4 Kidz, Snapology, iD Tech, libraries: no new announcements.",
+  "High Meadows: header button 'Registration begins - Jan 6 at 1pm' (no year); body says registration for Summer 2027 begins in early January. No Dec 21 capture to compare; left for nightly recheck."
+ ]
+}
