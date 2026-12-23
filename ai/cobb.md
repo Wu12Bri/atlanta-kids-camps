@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/cobb/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-23
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 102 (78 camps, 24 classes)
-- 2027 registration open: 18
-- 2027 dates or sessions published: 42
-- Numeric starting prices on file: Free to $550 across 41 listings (61 have no numeric starting price)
+- Listings: 104 (80 camps, 24 classes)
+- 2027 registration open: 19
+- 2027 dates or sessions published: 44
+- Numeric starting prices on file: Free to $550 across 43 listings (61 have no numeric starting price)
 - Free or library listings: 7 (Salvation Army of Cobb After School Program, Cobb Library “The Basics” Storytime, Cobb Library Family Storytime (Vinings), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill) and Cobb Library LEGO Club (Powder Springs))
 
 ## 2027 registration open or dates announced
@@ -39,7 +39,7 @@
 - [Club SciKidz Special Effects & Filmmaking Camps](https://atlantakidscamps.com/camps/club-scikidz-special-effects-and-filmmaking-camps/): Published sessions: Jun 14–25, 2027; Jul 5–23, 2027
 - [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
 - [Brittany Leazer Productions Theatre Camps (East Cobb)](https://atlantakidscamps.com/camps/brittany-leazer-productions-theatre-camps-east-cobb/): 2027 registration open · Published sessions: Jun 7–12, 2027; Jun 14–19, 2027; Jul 19–23, 2027
-- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 camps posted; summer registration opens January 1 · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
+- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
 - [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
@@ -57,6 +57,8 @@
 - [Marietta Community School Summer Camp in the City](https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/): Published sessions: Jun 3 – Jul 16, 2027
 - [Strand Academy Summer Theatre Camps (Marietta Square)](https://atlantakidscamps.com/camps/strand-academy-summer-theatre-camps-marietta-square/): Published sessions: Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027
 - [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date now listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
+- [Atlanta Falcons Flag Football Summer Camps](https://atlantakidscamps.com/camps/atlanta-falcons-flag-football-summer-camps/): 2027 registration open · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
+- [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
 
 ## All programs
 
@@ -144,7 +146,7 @@
 - Hours / location: Hours: not announced yet. Location: Kennesaw / Woodstock area
 - 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. Christmas Break Camps (ages 4–12): December…
 - Sign-up: The official camps page now links “Sign up for Christmas Break Camps” to Snapology of Kennesaw's winter break camps page, which lists camp dates December 21–23, 2026, December 28–30, 2026 and January 4, 2027, with…
-- Checked: 2026-12-14
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/
 - Official provider: https://www.snapology.com/georgia-kennesaw/camps/
 
@@ -340,9 +342,9 @@
 - Ages: Ages 2½–10 (must be potty independent)
 - Price: See provider page
 - Hours / location: Camp day 9am–3pm; before-care from 8am, after-care to 5pm. Location: 1306 Concord Rd, Smyrna
-- 2027 dates / status: Summer 2027 camps posted; summer registration opens January 1 · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
+- 2027 dates / status: Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
 - Sign-up: Spring 2027 camp registration is open: the official camps page says “spring 2027 Camp Registration now open” (opened Wed Dec 16, 2026 at 10 a.m.). The new “Summer Camps 2027” page (linked from the site menu since this…
-- Checked: 2026-12-22
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/
 - Official provider: https://www.jitterbugperformingarts.com/camps
 
@@ -533,6 +535,28 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-sparkles-smyrna/
 - Official provider: https://sparklesatlanta.com/smyrna/s-camp-sparkles/
 
+### Atlanta Falcons Flag Football Summer Camps
+- Type: Camp
+- Ages: Rising K–8
+- Price: $525 per week
+- Hours / location: Camp day 8:45am–3pm; before-care from 8am, after-care to 4pm (2027 hours). Location: Multiple: Walker School (Marietta), Weber School & Holy Spirit Prep (Atlanta), Agnes Scott College (Decatur)
+- 2027 dates / status: 2027 registration open · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
+- Sign-up: 2027 registration is open now (checked Wed Dec 23, 2026). No walk-up registrations; full sessions offer a free waitlist. Register at https://www.atlantafalcons.com/summercamps/. FAQ…
+- Checked: 2026-12-23
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-falcons-flag-football-summer-camps/
+- Official provider: https://www.atlantafalcons.com/summercamps/
+
+### Cheer Your Heart Out GA Summer & Break Camps (Marietta)
+- Type: Camp
+- Ages: Ages 4–13 (no experience required; ActiveKids lists 4–12 for July 5–9)
+- Price: $250/week (July 5–9 on ActiveKids; other weeks see provider)
+- Hours / location: Camp day 7:30am–5:30pm; before/after-care not listed (2027 hours). Location: Marietta Center for Advanced Academics, 311 Aviation Rd, Marietta (summer); 1440 Lucile Ave, Marietta (school breaks)
+- 2027 dates / status: Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
+- Sign-up: Summer 2027 dates posted on the official camps page (checked Wed Dec 23, 2026). July 5–9 'Best Week Ever' listed on ActiveKids at $250 (https://www.activekids.com/marietta-ga/performing-arts/camp/best-week-ever-2027).…
+- Checked: 2026-12-23
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/
+- Official provider: https://www.cheeryourheartoutga.com/camps
+
 ### Cobb PARKS Tennis Camps
 - Type: Camp
 - Ages: Ages 4–18
@@ -704,8 +728,8 @@
 - Price: $499/week (2026 summer example)
 - Hours / location: Camp day 8:30am–4pm; before-care from 8am, after-care to 5pm (published 2026 hours; 2027 hours not announced yet). Location: 4281 Roswell Rd, Marietta (East Cobb)
 - 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: See studio schedule
-- Checked: 2026-12-14
+- Sign-up: See studio schedule (checked Wed Dec 23, 2026: linked DuckDojo event is the completed July 27–31, 2026 week; main register page requires sign-in, and 2027 dates are not yet publicly posted).
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/flour-power-east-cobb-cooking-camps/
 - Official provider: https://flourpower.duckdojo.com/eastcobb/register/event/4644E6E74959406
 

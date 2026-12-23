@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-23
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -17,7 +17,7 @@
 - [Cobb 4-H Wilderness Challenge Camp at Wahsega (overnight)](https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/): Published sessions: Jul 12–16, 2027
 - [Georgia Bushcraft Adventure Summer Camp](https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
 - [Atlanta Archery Club “Way of the Bow” Summer Camp](https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/): Summer; 2027 dates not yet posted
-- [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Mon Dec 14…
+- [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 23…
 - [Bert Adams Scout Camp Summer Camp (Scouts BSA troops)](https://atlantakidscamps.com/camps/bert-adams-scout-camp-summer-camp-scouts-bsa-troops/): Published sessions: Jun 6 – Jul 3, 2027
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
@@ -81,9 +81,9 @@
 - Ages: Learn-to-Row general sessions: rising 7th–12th grade (no experience required). A high-school-only Learn-to-Row option is listed for rising 9th–12th.
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Roswell (AJRA Boathouse at Roswell River Landing, 245 Azalea Drive)
-- 2027 dates / status: 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Mon Dec 14…
-- Sign-up: The official page says “2027 Dates, Times, Pricing & Registration Coming Soon!” (checked Mon Dec 14, 2026).
-- Checked: 2026-12-14
+- 2027 dates / status: 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 23…
+- Sign-up: The official page says “2027 Dates, Times, Pricing & Registration Coming Soon!” (checked Wed Dec 23, 2026).
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/
 - Official provider: https://www.atlantajuniors.com/summer-camps
 

@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/unique-camps-atlanta/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-23
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -309,8 +309,8 @@
 - Price: $499/week (2026 summer example)
 - Hours / location: Camp day 8:30am–4pm; before-care from 8am, after-care to 5pm (published 2026 hours; 2027 hours not announced yet). Location: 4281 Roswell Rd, Marietta (East Cobb)
 - 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: See studio schedule
-- Checked: 2026-12-14
+- Sign-up: See studio schedule (checked Wed Dec 23, 2026: linked DuckDojo event is the completed July 27–31, 2026 week; main register page requires sign-in, and 2027 dates are not yet publicly posted).
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/flour-power-east-cobb-cooking-camps/
 - Official provider: https://flourpower.duckdojo.com/eastcobb/register/event/4644E6E74959406
 

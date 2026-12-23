@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/roswell-summer-camps/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-23
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -13,7 +13,7 @@
 
 ## 2027 registration open or dates announced
 
-- [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Mon Dec 14…
+- [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 23…
 - [Camp Kingfisher Survival & Grow Specialty Camps](https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/): Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - [Camp Kingfisher at the Chattahoochee Nature Center](https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/): Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - [High Meadows Camp](https://atlantakidscamps.com/camps/high-meadows-camp-roswell/): Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
@@ -26,9 +26,9 @@
 - Ages: Learn-to-Row general sessions: rising 7th–12th grade (no experience required). A high-school-only Learn-to-Row option is listed for rising 9th–12th.
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Roswell (AJRA Boathouse at Roswell River Landing, 245 Azalea Drive)
-- 2027 dates / status: 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Mon Dec 14…
-- Sign-up: The official page says “2027 Dates, Times, Pricing & Registration Coming Soon!” (checked Mon Dec 14, 2026).
-- Checked: 2026-12-14
+- 2027 dates / status: 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 23…
+- Sign-up: The official page says “2027 Dates, Times, Pricing & Registration Coming Soon!” (checked Wed Dec 23, 2026).
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/
 - Official provider: https://www.atlantajuniors.com/summer-camps
 

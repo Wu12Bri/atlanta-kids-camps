@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/spring-break-camps-cobb/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-23
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 16 (16 camps, 0 classes)
+- Listings: 17 (17 camps, 0 classes)
 - 2027 registration open: 4
-- 2027 dates or sessions published: 11
-- Numeric starting prices on file: $150 to $550 across 10 listings (6 have no numeric starting price)
+- 2027 dates or sessions published: 12
+- Numeric starting prices on file: $150 to $550 across 11 listings (6 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -19,10 +19,11 @@
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date now listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
+- [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
 - [Cobb PARKS Creative Art Camps](https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/): The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
 - [Cobb PARKS Recreation Center Day Camps](https://atlantakidscamps.com/camps/cobb-parks-recreation-center-day-camps/): The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball…
 - [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
-- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 camps posted; summer registration opens January 1 · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
+- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 
 ## All programs
@@ -93,6 +94,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
 
+### Cheer Your Heart Out GA Summer & Break Camps (Marietta)
+- Type: Camp
+- Ages: Ages 4–13 (no experience required; ActiveKids lists 4–12 for July 5–9)
+- Price: $250/week (July 5–9 on ActiveKids; other weeks see provider)
+- Hours / location: Camp day 7:30am–5:30pm; before/after-care not listed (2027 hours). Location: Marietta Center for Advanced Academics, 311 Aviation Rd, Marietta (summer); 1440 Lucile Ave, Marietta (school breaks)
+- 2027 dates / status: Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
+- Sign-up: Summer 2027 dates posted on the official camps page (checked Wed Dec 23, 2026). July 5–9 'Best Week Ever' listed on ActiveKids at $250 (https://www.activekids.com/marietta-ga/performing-arts/camp/best-week-ever-2027).…
+- Checked: 2026-12-23
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/
+- Official provider: https://www.cheeryourheartoutga.com/camps
+
 ### Cobb PARKS Creative Art Camps
 - Type: Camp
 - Ages: Ages 6–15
@@ -131,9 +143,9 @@
 - Ages: Ages 2½–10 (must be potty independent)
 - Price: See provider page
 - Hours / location: Camp day 9am–3pm; before-care from 8am, after-care to 5pm. Location: 1306 Concord Rd, Smyrna
-- 2027 dates / status: Summer 2027 camps posted; summer registration opens January 1 · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
+- 2027 dates / status: Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
 - Sign-up: Spring 2027 camp registration is open: the official camps page says “spring 2027 Camp Registration now open” (opened Wed Dec 16, 2026 at 10 a.m.). The new “Summer Camps 2027” page (linked from the site menu since this…
-- Checked: 2026-12-22
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/
 - Official provider: https://www.jitterbugperformingarts.com/camps
 
@@ -187,8 +199,8 @@
 - Price: $499/week (2026 summer example)
 - Hours / location: Camp day 8:30am–4pm; before-care from 8am, after-care to 5pm (published 2026 hours; 2027 hours not announced yet). Location: 4281 Roswell Rd, Marietta (East Cobb)
 - 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: See studio schedule
-- Checked: 2026-12-14
+- Sign-up: See studio schedule (checked Wed Dec 23, 2026: linked DuckDojo event is the completed July 27–31, 2026 week; main register page requires sign-in, and 2027 dates are not yet publicly posted).
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/flour-power-east-cobb-cooking-camps/
 - Official provider: https://flourpower.duckdojo.com/eastcobb/register/event/4644E6E74959406
 

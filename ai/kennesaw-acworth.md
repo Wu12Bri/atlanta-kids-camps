@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-23
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -98,7 +98,7 @@
 - Hours / location: Hours: not announced yet. Location: Kennesaw / Woodstock area
 - 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. Christmas Break Camps (ages 4–12): December…
 - Sign-up: The official camps page now links “Sign up for Christmas Break Camps” to Snapology of Kennesaw's winter break camps page, which lists camp dates December 21–23, 2026, December 28–30, 2026 and January 4, 2027, with…
-- Checked: 2026-12-14
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/
 - Official provider: https://www.snapology.com/georgia-kennesaw/camps/
 

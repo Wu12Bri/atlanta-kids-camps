@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/full-day-camps-working-parents/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-23
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 25 (25 camps, 0 classes)
+- Listings: 26 (26 camps, 0 classes)
 - 2027 registration open: 13
-- 2027 dates or sessions published: 18
-- Numeric starting prices on file: $80 to $499 across 19 listings (6 have no numeric starting price)
+- 2027 dates or sessions published: 19
+- Numeric starting prices on file: $80 to $499 across 20 listings (6 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -27,6 +27,7 @@
 - [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
 - [Camp Invention at Sedalia Park Elementary (East Cobb)](https://atlantakidscamps.com/camps/camp-invention-at-sedalia-park-elementary-east-cobb/): Published sessions: Jun 7–10, 2027
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
+- [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
 - [MODA Design Camp 2027](https://atlantakidscamps.com/camps/moda-design-camp-2027/): Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027 (+1 more)
 - [Marietta Community School Summer Camp in the City](https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/): Published sessions: Jun 3 – Jul 16, 2027
 - [Sandy Springs Racquet Center Junior Tennis Summer Camp](https://atlantakidscamps.com/camps/sandy-springs-racquet-center-junior-tennis-summer-camp/): 2027 brochure & pricing posted · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
@@ -188,6 +189,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/camps
 
+### Cheer Your Heart Out GA Summer & Break Camps (Marietta)
+- Type: Camp
+- Ages: Ages 4–13 (no experience required; ActiveKids lists 4–12 for July 5–9)
+- Price: $250/week (July 5–9 on ActiveKids; other weeks see provider)
+- Hours / location: Camp day 7:30am–5:30pm; before/after-care not listed (2027 hours). Location: Marietta Center for Advanced Academics, 311 Aviation Rd, Marietta (summer); 1440 Lucile Ave, Marietta (school breaks)
+- 2027 dates / status: Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
+- Sign-up: Summer 2027 dates posted on the official camps page (checked Wed Dec 23, 2026). July 5–9 'Best Week Ever' listed on ActiveKids at $250 (https://www.activekids.com/marietta-ga/performing-arts/camp/best-week-ever-2027).…
+- Checked: 2026-12-23
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/
+- Official provider: https://www.cheeryourheartoutga.com/camps
+
 ### MODA Design Camp 2027
 - Type: Camp
 - Ages: Young creators aged 6–18; camps are grouped as grades 1–4, 5–8, and 9–12.
@@ -238,8 +250,8 @@
 - Price: $499/week (2026 summer example)
 - Hours / location: Camp day 8:30am–4pm; before-care from 8am, after-care to 5pm (published 2026 hours; 2027 hours not announced yet). Location: 4281 Roswell Rd, Marietta (East Cobb)
 - 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: See studio schedule
-- Checked: 2026-12-14
+- Sign-up: See studio schedule (checked Wed Dec 23, 2026: linked DuckDojo event is the completed July 27–31, 2026 week; main register page requires sign-in, and 2027 dates are not yet publicly posted).
+- Checked: 2026-12-23
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/flour-power-east-cobb-cooking-camps/
 - Official provider: https://flourpower.duckdojo.com/eastcobb/register/event/4644E6E74959406
 
