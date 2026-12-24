@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/theater-camps-atlanta/
-> Last verified listings on this hub: 2026-12-23
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -42,8 +42,8 @@
 - Price: See provider page
 - Hours / location: Hours as listed in the dates line. Location: 2863 Johnson Ferry Rd, Marietta (East Cobb)
 - 2027 dates / status: 2027 registration open · Published sessions: Jun 7–12, 2027; Jun 14–19, 2027; Jul 19–23, 2027
-- Sign-up: Registration for the 2027 summer camps is open (checked Tue Dec 15, 2026). The official camps page no longer says registration opens Monday, December 14, 2026; each camp now has a “Details & Registration” link. The…
-- Checked: 2026-12-15
+- Sign-up: Registration for the 2027 summer camps is open (checked Thu Dec 24, 2026). The official camps page no longer says registration opens Monday, December 14, 2026; each camp now has a “Details & Registration” link. The…
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/brittany-leazer-productions-theatre-camps-east-cobb/
 - Official provider: https://www.brittanyleazerproductions.com/copy-of-east-cobb-theatrical-501c3
 
@@ -131,7 +131,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 15–19…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-broadway-musical-mania-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -142,7 +142,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (Upper School campus, 2509 Post Oak Tritt Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 29–July 3…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-maui-and-moanas-musical-dance-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 

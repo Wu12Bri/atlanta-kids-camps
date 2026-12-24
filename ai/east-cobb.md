@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/east-cobb-summer-camps/
-> Last verified listings on this hub: 2026-12-23
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -31,8 +31,8 @@
 - Price: See provider page
 - Hours / location: Hours as listed in the dates line. Location: 2863 Johnson Ferry Rd, Marietta (East Cobb)
 - 2027 dates / status: 2027 registration open · Published sessions: Jun 7–12, 2027; Jun 14–19, 2027; Jul 19–23, 2027
-- Sign-up: Registration for the 2027 summer camps is open (checked Tue Dec 15, 2026). The official camps page no longer says registration opens Monday, December 14, 2026; each camp now has a “Details & Registration” link. The…
-- Checked: 2026-12-15
+- Sign-up: Registration for the 2027 summer camps is open (checked Thu Dec 24, 2026). The official camps page no longer says registration opens Monday, December 14, 2026; each camp now has a “Details & Registration” link. The…
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/brittany-leazer-productions-theatre-camps-east-cobb/
 - Official provider: https://www.brittanyleazerproductions.com/copy-of-east-cobb-theatrical-501c3
 
@@ -197,7 +197,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 8–12…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-amazing-race-virtual-kids-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -208,7 +208,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 15–19…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-broadway-musical-mania-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -219,7 +219,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (Upper School campus, 2509 Post Oak Tritt Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 15–18 and July…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-cal-boyd-dish-and-swish-basketball-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -230,7 +230,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (Upper School campus, 2509 Post Oak Tritt Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 8–11…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-co-ed-flag-football-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -241,7 +241,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: July 6–10…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-filmmaking-and-video-production-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -252,7 +252,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 22–26 and July…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-fun-in-the-sun-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -263,7 +263,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (Upper School campus, 2509 Post Oak Tritt Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 1–5, Monday–Friday…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-inside-out-yoga-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -274,7 +274,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 15–19…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-lights-camera-cheer-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -285,7 +285,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (Upper School campus, 2509 Post Oak Tritt Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 29–July 3…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-maui-and-moanas-musical-dance-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -296,7 +296,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: May 26–29, 8am–12pm…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-og-reading-and-literacy-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -307,7 +307,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: May 26–29…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-olympics-yoga-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -318,7 +318,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 29–July 2…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-p-l-a-y-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -329,7 +329,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: July 6–10…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-paint-studio-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -340,7 +340,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: May 26–29…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-prodigy-dance-stars-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -351,7 +351,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: July 13–17…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-s-t-e-a-m-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -373,7 +373,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus 4385 Lower Roswell Road and/or Upper School 2509 Post Oak Tritt Road, depending on the week)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 1–5, Monday–Friday…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-the-knight-school-chess-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -384,7 +384,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 1–4…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-the-vbs-pre-party/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -395,7 +395,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (Upper School campus, 2509 Post Oak Tritt Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 1–5, June 8–12…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-total-student-athlete-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -406,7 +406,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 15–19…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-yoga-and-art-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -417,7 +417,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 8–12…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-youtube-and-animation-studio-roblox-code-world/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -439,7 +439,7 @@
 - Hours / location: Hours: not announced yet. Location: East Cobb / Marietta (street address not listed on the camps page)
 - 2027 dates / status: 2027 dates not announced yet. The page says session dates for the next season are coming soon and asks…
 - Sign-up: The official camps page says session dates for the next season are coming soon and asks families to join an interest list. 2027 registration is not announced yet. Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/shenanigans-farm-summer-horse-camps/
 - Official provider: https://shenanigansfarmga.com/camps
 
@@ -450,7 +450,7 @@
 - Hours / location: Hours: not announced yet. Location: East Cobb campus at 2663 Johnson Ferry Road, Marietta, GA 30062 (address from the official East Cobb location page). The camps page also lists Buckhead, Emory, and Suwanee campuses.
 - 2027 dates / status: 2027 dates not announced yet.
 - Sign-up: The camps page says registration begins Monday, January 26th, 2026 (that date is in the past). No 2027 registration date is posted. Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-spanish-academy-summer-camps-east-cobb-and-other/
 - Official provider: https://thespanishacademy.com/programs/summer-camps/
 
@@ -471,8 +471,8 @@
 - Price: See Code Ninjas East Cobb
 - Hours / location: Hours: not announced yet. Location: Marietta (East Cobb)
 - 2027 dates / status: Year-round programs, plus multi-week Academies in robotics, AI and more. Session dates are not posted as a…
-- Sign-up: The Code Ninjas Marietta (East Cobb) location page now shows a “LOCATION COMING SOON! Sign up for early access and our best pricing!” banner and lists no street address (checked Tue Dec 15, 2026). Confirm the center is…
-- Checked: 2026-12-15
+- Sign-up: The Code Ninjas Marietta (East Cobb) location page now shows a “LOCATION COMING SOON! Sign up for early access and our best pricing!” banner and lists no street address (checked Thu Dec 24, 2026). Confirm the center is…
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/code-ninjas-east-cobb-year-round-coding-programs/
 - Official provider: https://www.codeninjas.com/ga-marietta
 
@@ -527,7 +527,7 @@
 - Hours / location: Hours: not announced yet. Location: 2469 East Piedmont Road Suite 1101, Marietta, GA 30062
 - 2027 dates / status: Ongoing programs. Little Wing is a weekly group lesson; Rookies leads into Rock 101, which includes a weekly…
 - Sign-up: See the School of Rock East Cobb location page for current enrollment. No 2027 registration date is posted there.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-programs/
 - Official provider: https://www.schoolofrock.com/locations/eastcobb
 

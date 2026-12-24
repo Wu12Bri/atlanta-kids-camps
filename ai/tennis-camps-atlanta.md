@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/tennis-camps-atlanta/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -50,7 +50,7 @@
 - Hours / location: Hours: not announced yet. Location: Kennesaw (1275 Stanley Road NW)
 - 2027 dates / status: 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
 - Sign-up: The official page says “2027 Registration Coming February 1” and “2027 Camp Registration Opens February 1” (it does not print a year next to February 1). Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/
 - Official provider: https://www.mtparanschool.com/about/summer-programs
 

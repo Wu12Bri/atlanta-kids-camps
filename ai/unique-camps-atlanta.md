@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/unique-camps-atlanta/
-> Last verified listings on this hub: 2026-12-23
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -90,7 +90,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta (819 Pickens Industrial Dr, Suite 5)
 - 2027 dates / status: 2027 dates not announced yet. The page now lists May 24–28 (ages 9–11) and June 7–11 (ages 11–18) without a…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/premier-fencing-alliance-beginner-intermediate-summer-camp/
 - Official provider: https://www.startfencingga.com/basic-01
 
@@ -123,7 +123,7 @@
 - Hours / location: Camp day 9:30am–12:30pm; before/after-care not listed (2027 hours). Location: Kennesaw (2829 Cherokee Street NW)
 - 2027 dates / status: Published sessions: Jun 8–11, 2027
 - Sign-up: The official event page says to call the museum or check back soon for a registration link. Phone listed: 770-427-2117.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/southern-museum-model-train-summer-camp/
 - Official provider: https://southernmuseum.org/event/model-train-summer-camp-8/
 
@@ -200,7 +200,7 @@
 - Hours / location: Hours: not announced yet. Location: Pickup and drop-off at the PDK office; business location listed as 1980 5th Street, Chamblee (Atlanta, GA 30341).
 - 2027 dates / status: 2027 session dates not yet posted. The official page says 2027 dates are coming in January 2027.
 - Sign-up: 2027 summer camp registration coming in January 2027. Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/centennial-aviation-academy-aviation-summer-camp/
 - Official provider: https://www.flywithcaa.com/summer-camps
 
@@ -321,7 +321,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 8–12…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-amazing-race-virtual-kids-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -332,7 +332,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: July 6–10…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-filmmaking-and-video-production-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -354,7 +354,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta (80 N Marietta Parkway NW)
 - 2027 dates / status: 2027 dates not announced yet. (2026 sessions, prior season: June 8–9, June 29–30, and July 23–24…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/william-root-house-junior-historian-camps/
 - Official provider: https://www.roothousemuseum.com/jrhistorian.html
 
@@ -365,7 +365,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Atlanta (996 Huff Rd NW, Suite E)
 - 2027 dates / status: 2027 dates not announced yet. The page lists Monday–Thursday, 9am–12pm (drop-off 8:45), with session dates…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-historical-fencing-academy-youth-summer-camp/
 - Official provider: https://fencingatl.com/youth-summer-camp
 
@@ -376,7 +376,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Dunwoody (Donaldson-Bannister Farm, 4831 Chamblee Dunwoody Road)
 - 2027 dates / status: 2027 dates not announced yet. (The live page is for Summer 2026: registration was listed as opening January…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-flashback-at-donaldson-bannister-farm/
 - Official provider: https://dunwoodypreservationtrust.org/camp-flashback-summer-2026/
 

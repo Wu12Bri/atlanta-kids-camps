@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
-> Last verified listings on this hub: 2026-12-23
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -43,7 +43,7 @@
 - Hours / location: Hours: not announced yet. Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
 - 2027 dates / status: Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
 - Sign-up: Open now for Thanksgiving, holiday, spring and summer 2027 camps (register on the Team CRG page; no opening date or session weeks posted)
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
 
@@ -76,7 +76,7 @@
 - Hours / location: Hours: not announced yet. Location: Kennesaw (1275 Stanley Road NW)
 - 2027 dates / status: 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
 - Sign-up: The official page says “2027 Registration Coming February 1” and “2027 Camp Registration Opens February 1” (it does not print a year next to February 1). Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/
 - Official provider: https://www.mtparanschool.com/about/summer-programs
 
@@ -109,7 +109,7 @@
 - Hours / location: Camp day 9:30am–12:30pm; before/after-care not listed (2027 hours). Location: Kennesaw (2829 Cherokee Street NW)
 - 2027 dates / status: Published sessions: Jun 8–11, 2027
 - Sign-up: The official event page says to call the museum or check back soon for a registration link. Phone listed: 770-427-2117.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/southern-museum-model-train-summer-camp/
 - Official provider: https://southernmuseum.org/event/model-train-summer-camp-8/
 

@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/free-kids-programs-cobb/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -93,7 +93,7 @@
 - Hours / location: Hours: not announced yet. Location: Decatur (605 W. Ponce de Leon Ave.)
 - 2027 dates / status: Ongoing youth clubs; 2027 summer camp dates are not announced on this official page.
 - Sign-up: 2027 registration dates are not announced on the official youth-programs page. Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/decatur-makers-youth-programs/
 - Official provider: https://www.decaturmakers.org/youth-programs
 

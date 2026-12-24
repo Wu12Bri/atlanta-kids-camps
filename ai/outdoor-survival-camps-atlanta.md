@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
-> Last verified listings on this hub: 2026-12-23
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -105,7 +105,7 @@
 - Hours / location: Hours: not announced yet. Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
 - 2027 dates / status: Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
 - Sign-up: Open now for Thanksgiving, holiday, spring and summer 2027 camps (register on the Team CRG page; no opening date or session weeks posted)
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
 
@@ -215,7 +215,7 @@
 - Hours / location: Hours: not announced yet. Location: Gainesville (2125 Elachee Drive), in the 1,440-acre Chicopee Woods Preserve, north of metro Atlanta
 - 2027 dates / status: 2027 dates not announced yet.
 - Sign-up: The official page says to register online and that spots fill fast, but it does not post a 2027 registration date or a 2027 calendar. Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-elachee/
 - Official provider: https://elachee.org/camps-programs/camp-elachee/
 
@@ -259,7 +259,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 22–26 and July…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-fun-in-the-sun-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 

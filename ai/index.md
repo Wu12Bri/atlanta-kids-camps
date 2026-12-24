@@ -12,7 +12,7 @@ Citation-ready Markdown summaries of each area and category hub. Facts come from
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/ai/spring-break-camps-cobb.md): 17 listings. HTML: https://atlantakidscamps.com/spring-break-camps-cobb/
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/ai/horse-farm-camps-atlanta.md): 10 listings. HTML: https://atlantakidscamps.com/horse-farm-camps-atlanta/
 - [Free kids' programs in Cobb County](https://atlantakidscamps.com/ai/free-kids-programs-cobb.md): 20 listings. HTML: https://atlantakidscamps.com/free-kids-programs-cobb/
-- [Full-day camps for working parents](https://atlantakidscamps.com/ai/full-day-camps-working-parents.md): 26 listings. HTML: https://atlantakidscamps.com/full-day-camps-working-parents/
+- [Full-day camps for working parents](https://atlantakidscamps.com/ai/full-day-camps-working-parents.md): 30 listings. HTML: https://atlantakidscamps.com/full-day-camps-working-parents/
 - [Outdoor and survival camps near Atlanta](https://atlantakidscamps.com/ai/outdoor-survival-camps-atlanta.md): 21 listings. HTML: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
 - [Kids' tennis camps, lessons and clinics in Atlanta](https://atlantakidscamps.com/ai/tennis-camps-atlanta.md): 7 listings. HTML: https://atlantakidscamps.com/tennis-camps-atlanta/
 - [Theater and acting camps for kids in Atlanta and Cobb](https://atlantakidscamps.com/ai/theater-camps-atlanta.md): 11 listings. HTML: https://atlantakidscamps.com/theater-camps-atlanta/

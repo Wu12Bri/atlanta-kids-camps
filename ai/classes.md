@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/classes/
-> Last verified listings on this hub: 2026-12-22
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -89,7 +89,7 @@
 - Hours / location: Hours: not announced yet. Location: 30 Atlanta St SE, Marietta Square
 - 2027 dates / status: Ongoing studio classes (clay, printmaking, stained glass, glass fusing, painting, drawing, digital art and…
 - Sign-up: See the museum’s classes page and individual class listings. No single 2027 registration date is posted on the hub page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-studio-and-youth-classes/
 - Official provider: https://mariettacobbartmuseum.org/learn/classes
 
@@ -111,7 +111,7 @@
 - Hours / location: Hours: not announced yet. Location: Cleveland, GA (White County High School), a longer day trip north of metro Atlanta
 - 2027 dates / status: January 22–24, 2027, at White County High School, Cleveland, GA.
 - Sign-up: The official page says to email buster@georgiamountainfalconry.com to sign up. No public registration-open date is listed.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/georgia-mountain-falconry-apprentice-academy/
 - Official provider: https://georgiamountainfalconry.com/apprentice-academy-2/
 
@@ -122,7 +122,7 @@
 - Hours / location: Hours: not announced yet. Location: Decatur (605 W. Ponce de Leon Ave.)
 - 2027 dates / status: Ongoing youth clubs; 2027 summer camp dates are not announced on this official page.
 - Sign-up: 2027 registration dates are not announced on the official youth-programs page. Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/decatur-makers-youth-programs/
 - Official provider: https://www.decaturmakers.org/youth-programs
 
@@ -221,7 +221,7 @@
 - Hours / location: Hours: not announced yet. Location: Ivy Walk plaza #102, corner of Cumberland Parkway and South Atlanta Road, Smyrna
 - 2027 dates / status: Ongoing children’s group art classes; see the current class schedule on the school’s classes page (do not…
 - Sign-up: Pay and register through the school’s classes page (child registration form and ProCare link for first-time students). No 2027 term registration date is posted as a single deadline.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/vinings-school-of-art-childrens-classes-smyrna/
 - Official provider: https://www.viningsschoolofart.com/classes.html
 
@@ -232,7 +232,7 @@
 - Hours / location: Hours: not announced yet. Location: 542 Fairground Street SE, Marietta, GA 30060 (Larry Bell Fitness Complex, behind the Cobb Civic Center)
 - 2027 dates / status: Winter session listed as Nov. 30–Feb. 26 (year not stated on the page). See the Rec1 catalog for the…
 - Sign-up: The gymnastics programs page says winter registration opens Nov. 17 at 6 p.m. (session Nov. 30–Feb. 26; year not stated). Register through the Cobb PARKS Rec1 gymnastics catalog.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-gymnastics-center-classes-tumble-tots-girls-and-boys/
 - Official provider: https://www.cobbcounty.gov/parks/programs/gymnastics
 
@@ -254,7 +254,7 @@
 - Hours / location: Hours: not announced yet. Location: 2469 East Piedmont Road Suite 1101, Marietta, GA 30062
 - 2027 dates / status: Ongoing programs. Little Wing is a weekly group lesson; Rookies leads into Rock 101, which includes a weekly…
 - Sign-up: See the School of Rock East Cobb location page for current enrollment. No 2027 registration date is posted there.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-programs/
 - Official provider: https://www.schoolofrock.com/locations/eastcobb
 
@@ -264,8 +264,8 @@
 - Price: See Code Ninjas East Cobb
 - Hours / location: Hours: not announced yet. Location: Marietta (East Cobb)
 - 2027 dates / status: Year-round programs, plus multi-week Academies in robotics, AI and more. Session dates are not posted as a…
-- Sign-up: The Code Ninjas Marietta (East Cobb) location page now shows a “LOCATION COMING SOON! Sign up for early access and our best pricing!” banner and lists no street address (checked Tue Dec 15, 2026). Confirm the center is…
-- Checked: 2026-12-15
+- Sign-up: The Code Ninjas Marietta (East Cobb) location page now shows a “LOCATION COMING SOON! Sign up for early access and our best pricing!” banner and lists no street address (checked Thu Dec 24, 2026). Confirm the center is…
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/code-ninjas-east-cobb-year-round-coding-programs/
 - Official provider: https://www.codeninjas.com/ga-marietta
 
@@ -276,7 +276,7 @@
 - Hours / location: Hours: not announced yet. Location: Custer Park Sports and Fitness Center, Marietta
 - 2027 dates / status: See the current City of Marietta Rec1 catalog (no term dates posted on the Custer Park page).
 - Sign-up: Register through the City of Marietta Parks Rec1 catalog. No term registration date is posted on the Custer Park page; see the current catalog.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-custer-park-youth-sports-classes-and-leagues/
 - Official provider: https://www.mariettaga.gov/1195/Custer-Park-Sports-and-Fitness-Center
 

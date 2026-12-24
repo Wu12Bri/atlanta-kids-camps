@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/art-camps-atlanta/
-> Last verified listings on this hub: 2026-12-23
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -35,7 +35,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta (street address is not listed on the Camp Ruach page)
 - 2027 dates / status: 2027 dates not announced yet. The page says families may enroll for one week, all nine weeks, or picked…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-ruach/
 - Official provider: https://www.etzchaim.net/learning/camp-ruach/
 
@@ -79,7 +79,7 @@
 - Hours / location: Hours: not announced yet. Location: Kennesaw (1275 Stanley Road NW)
 - 2027 dates / status: 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
 - Sign-up: The official page says “2027 Registration Coming February 1” and “2027 Camp Registration Opens February 1” (it does not print a year next to February 1). Watch the official page.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/
 - Official provider: https://www.mtparanschool.com/about/summer-programs
 
@@ -167,7 +167,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: July 6–10…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-paint-studio-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -178,7 +178,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: July 13–17…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-s-t-e-a-m-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -189,7 +189,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 15–19…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-yoga-and-art-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -200,7 +200,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta (80 N Marietta Parkway NW)
 - 2027 dates / status: 2027 dates not announced yet. (2026 sessions, prior season: June 8–9, June 29–30, and July 23–24…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-15
+- Checked: 2026-12-24
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/william-root-house-junior-historian-camps/
 - Official provider: https://www.roothousemuseum.com/jrhistorian.html
 

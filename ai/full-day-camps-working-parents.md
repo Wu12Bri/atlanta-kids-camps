@@ -2,17 +2,20 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/full-day-camps-working-parents/
-> Last verified listings on this hub: 2026-12-23
+> Last verified listings on this hub: 2026-12-24
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 26 (26 camps, 0 classes)
-- 2027 registration open: 13
-- 2027 dates or sessions published: 19
-- Numeric starting prices on file: $80 to $499 across 20 listings (6 have no numeric starting price)
+- Listings: 30 (30 camps, 0 classes)
+- 2027 registration open: 17
+- 2027 dates or sessions published: 23
+- Numeric starting prices on file: $80 to $499 across 23 listings (7 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
+- [CMC Atlanta Music Camps (Decatur)](https://atlantakidscamps.com/camps/cmc-atlanta-decatur-music-camps/): Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break: reg form lists 04/06–04/10, 2027…
+- [CMC Atlanta Music Camps (Inman Park)](https://atlantakidscamps.com/camps/cmc-atlanta-inman-park-music-camps/): Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break (April in Paris): event page lists…
+- [CMC Atlanta Music Camps (Sandy Springs)](https://atlantakidscamps.com/camps/cmc-atlanta-sandy-springs-music-camps/): Spring Break: April 5–9, 2027 (April in Paris). Summer 2027 (8am–6pm w/ free extended day; core hours…
 - [Camp Acworth Summer Day Camp](https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/): 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date now listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
@@ -23,6 +26,7 @@
 - [McCleskey-East Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/mccleskey-east-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Northeast Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/northeast-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Piedmont Park EnviroVentures Summer Camp](https://atlantakidscamps.com/camps/piedmont-park-enviroventures-summer-camp/): Published sessions: Feb 15–19, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
+- [Snapology of Alpharetta & GROW 360° Summer STEAM Camps](https://atlantakidscamps.com/camps/snapology-of-alpharetta-grow-360-summer-camps/): Summer 2027 weekly dates and themes will be announced by April 1, 2027. Full-day Mon–Fri 9:00 AM–4:00 PM…
 - [Zoo Atlanta Spring Break Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-spring-break-safari-camp/): Published sessions: Apr 5–9, 2027
 - [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
 - [Camp Invention at Sedalia Park Elementary (East Cobb)](https://atlantakidscamps.com/camps/camp-invention-at-sedalia-park-elementary-east-cobb/): Published sessions: Jun 7–10, 2027
@@ -34,6 +38,39 @@
 - [Zoo Atlanta Summer Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/): Published sessions: Jun 1 – Jul 30, 2027
 
 ## All programs
+
+### CMC Atlanta Music Camps (Decatur)
+- Type: Camp
+- Ages: Grades K–5 (ages 5+)
+- Price: $475/wk full day; $375/wk half day (registration form)
+- Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Decatur (189 Sams St, Suite B, Decatur, GA 30030)
+- 2027 dates / status: Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break: reg form lists 04/06–04/10, 2027…
+- Sign-up: Registration is open for Spring & Summer 2027 (checked Thu Dec 24, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
+- Checked: 2026-12-24
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-decatur-music-camps/
+- Official provider: https://www.cmcatlanta.com/index.php/cmc-decatur-camps
+
+### CMC Atlanta Music Camps (Inman Park)
+- Type: Camp
+- Ages: Grades K–5 (ages 5+)
+- Price: $475/wk full day; $375/wk half day (registration form)
+- Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Inman Park, Atlanta (1015 Edgewood Ave NE, Atlanta, GA 30307)
+- 2027 dates / status: Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break (April in Paris): event page lists…
+- Sign-up: Registration is open for Spring & Summer 2027 (checked Thu Dec 24, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
+- Checked: 2026-12-24
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-inman-park-music-camps/
+- Official provider: https://www.cmcatlanta.com/index.php/cmc-l5p-camps
+
+### CMC Atlanta Music Camps (Sandy Springs)
+- Type: Camp
+- Ages: Grades K–5 (ages 5+)
+- Price: $475/wk full day; $375/wk half day (registration form)
+- Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Sandy Springs (1701 Brandon Hall Dr, Sandy Springs, GA 30350)
+- 2027 dates / status: Spring Break: April 5–9, 2027 (April in Paris). Summer 2027 (8am–6pm w/ free extended day; core hours…
+- Sign-up: Registration is open for Spring & Summer 2027 (checked Thu Dec 24, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
+- Checked: 2026-12-24
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-sandy-springs-music-camps/
+- Official provider: https://www.cmcatlanta.com/index.php/cmc-dunwoody-camps
 
 ### Camp Acworth Summer Day Camp
 - Type: Camp
@@ -144,6 +181,17 @@
 - Checked: 2026-12-21
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/piedmont-park-enviroventures-summer-camp/
 - Official provider: https://piedmontpark.org/2027-fun-camp/
+
+### Snapology of Alpharetta & GROW 360° Summer STEAM Camps
+- Type: Camp
+- Ages: Ages 5–11
+- Price: 2027 price TBA (early bird up to 30% off in Jan 2027)
+- Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Johns Creek (Homeschool Haven Collective, 10700 Abbotts Bridge Rd, Suite 140, Johns Creek, GA 30097; near H Mart)
+- 2027 dates / status: Summer 2027 weekly dates and themes will be announced by April 1, 2027. Full-day Mon–Fri 9:00 AM–4:00 PM…
+- Sign-up: Early Bird registration for Summer 2027 opens in January 2027 with up to 30% off (checked Thu Dec 24, 2026). Questions: alpharettaga@snapology.com or (678) 369-5633.
+- Checked: 2026-12-24
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-alpharetta-grow-360-summer-camps/
+- Official provider: https://www.snapology.com/georgia-alpharetta/blog/summer_camps_2027/
 
 ### Zoo Atlanta Spring Break Safari Camp
 - Type: Camp
