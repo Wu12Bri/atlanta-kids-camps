@@ -2,12 +2,12 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/art-camps-atlanta/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 17 (17 camps, 0 classes)
-- 2027 registration open: 6
+- 2027 registration open: 7
 - 2027 dates or sessions published: 11
 - Numeric starting prices on file: $270 to $450 across 4 listings (13 have no numeric starting price)
 
@@ -68,7 +68,7 @@
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: 30 Atlanta St SE, Marietta Square
 - 2027 dates / status: Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - Sign-up: Enrollment open now for 2027; closes the Wednesday before each session
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-youth-art-camps/
 - Official provider: https://mariettacobbartmuseum.org/learn/camps
 
@@ -90,7 +90,7 @@
 - Hours / location: Camp day 9:15am–2:30pm; before-care from 8am, after-care to 5pm (published 2026 hours; 2027 hours not announced yet). Location: Smyrna (Vinings)
 - 2027 dates / status: Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 - Sign-up: Pay online on the provider site, then register first-time students
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/
 - Official provider: https://www.viningsschoolofart.com/summer-camps.html
 
@@ -123,7 +123,7 @@
 - Hours / location: Hours: not announced yet. Location: Dallas, GA (420 Ponderosa Trail, Paulding County), west of Cobb / near Powder Springs, on a family farm (per the studio home page)
 - 2027 dates / status: 2027 dates not announced yet. The official camp page lists June 8–12, June 22–26, July 6–10, and July 20–24…
 - Sign-up: The official camp page says registration is open, but the listed session dates are not labeled as 2027. Watch the official page.
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/eks-art-barn-summer-art-and-pottery-camps/
 - Official provider: https://eksartbarn.com/ekab-summer-camp
 
@@ -144,8 +144,8 @@
 - Price: See provider page
 - Hours / location: Camp day 9:30am–3pm; before/after-care not listed. Location: 5339 Chamblee Dunwoody Rd, Dunwoody
 - 2027 dates / status: 2026–27 school-break camps (ages 5–10): Winter Break Dec 21–22, 2026; February Break Feb 15–19; Spring Break…
-- Sign-up: Register through Spruill's camp registration
-- Checked: 2026-12-16
+- Sign-up: Register through Spruill's camp registration. The official Summer Camp page says “Registration for Summer 2027 Opens January 25” and “Registration for summer camp 2027 will open on January 25, 2027” via Amilia SmartRec…
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/spruill-center-for-the-arts-art-camps-dunwoody/
 - Official provider: https://spruillarts.org/camps/
 
@@ -156,7 +156,7 @@
 - Hours / location: Camp day 9:30am–3pm; before/after-care not listed (2027 hours). Location: Canton (208 Roper Road, Cherokee County), described on the official page as conveniently located to Cherokee, Cobb, DeKalb, Fulton and Forsyth
 - 2027 dates / status: 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/
 - Official provider: https://www.theartbarn.com/camp
 
@@ -211,7 +211,7 @@
 - Hours / location: Camp day 9:30am–2:30pm; after-care to 5pm (published 2026 hours; 2027 hours not announced yet). Location: 135 Chastain Park Ave NW, Atlanta (Buckhead)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: 2026 registration began Thu Feb 5, 2026; 2027 not yet announced
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/chastain-arts-center-kickstart-summer-camp/
 - Official provider: https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026
 

@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/full-day-camps-working-parents/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 30 (30 camps, 0 classes)
-- 2027 registration open: 17
-- 2027 dates or sessions published: 23
-- Numeric starting prices on file: $80 to $499 across 23 listings (7 have no numeric starting price)
+- Listings: 31 (31 camps, 0 classes)
+- 2027 registration open: 18
+- 2027 dates or sessions published: 24
+- Numeric starting prices on file: $80 to $500 across 24 listings (7 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -31,6 +31,7 @@
 - [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
 - [Camp Invention at Sedalia Park Elementary (East Cobb)](https://atlantakidscamps.com/camps/camp-invention-at-sedalia-park-elementary-east-cobb/): Published sessions: Jun 7–10, 2027
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
+- [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
 - [MODA Design Camp 2027](https://atlantakidscamps.com/camps/moda-design-camp-2027/): Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027 (+1 more)
 - [Marietta Community School Summer Camp in the City](https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/): Published sessions: Jun 3 – Jul 16, 2027
@@ -112,7 +113,7 @@
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 5:30pm (2027 hours). Location: Host sites across metro Atlanta (e.g., Clairmont Presbyterian, St. James Alpharetta, St. Luke’s Presbyterian)
 - 2027 dates / status: Published sessions: Jun 14–25, 2027; Jul 5–23, 2027
 - Sign-up: 2027 registration open
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/club-scikidz-special-effects-and-filmmaking-camps/
 - Official provider: https://atlanta.clubscikidz.com/camp-categories/film-making-effects/
 
@@ -237,6 +238,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/camps
 
+### Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)
+- Type: Camp
+- Ages: Ages 6–14
+- Price: $500/climber (Kennesaw 2027)
+- Hours / location: Camp day 9am–5pm; before/after-care not listed (2027 hours). Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
+- 2027 dates / status: Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- Sign-up: Team CRG school-break camps page: “Registration Open for Thanksgiving, Holiday, Spring & Summer 2027 Day Camps” at Atlanta and Kennesaw (checked Fri Dec 25, 2026). Kennesaw 2027 Summer Camp sign-up is on…
+- Checked: 2026-12-25
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
+- Official provider: https://www.teamcentralrock.com/school-break-camps
+
 ### Cheer Your Heart Out GA Summer & Break Camps (Marietta)
 - Type: Camp
 - Ages: Ages 4–13 (no experience required; ActiveKids lists 4–12 for July 5–9)
@@ -332,7 +344,7 @@
 - Hours / location: Camp day 8:30am–5pm; before/after-care not listed. Location: Smyrna (Bethany UMC), Marietta (St Joseph, St Andrew UMC); Build & Bounce at trampoline parks
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Balance due 2 weeks before camp
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/bricks-4-kidz-marietta-smyrna-lego-robotics-steam-camps/
 - Official provider: https://bricks4kidz.us/georgia-marietta-smyrna/our-programs/camps/
 
@@ -354,7 +366,7 @@
 - Hours / location: Camp day 9am–4pm; before/after-care not listed. Location: 3910 Canton Rd, Marietta (East Cobb)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Register on the Ninja Quest camp page
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/
 - Official provider: https://www.ninjaquestfitness.com/camp/
 

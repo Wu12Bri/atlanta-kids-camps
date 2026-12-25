@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-24",
+  "verified_date": "2026-12-25",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -587,7 +587,7 @@
    "dates": "2026–2027 school year (Eleyo program window Jul 20, 2026–May 19, 2027). Operates after school until 6:00 p.m. on regular school days, including early dismissal days. Not open on student or district holidays, inclement-weather closures, or asynchronous (virtual learning) days.",
    "registration": "Registration is open for the 2026–2027 school year through the official CCSD ASP portal (Eleyo). Only the Enrolling Adult may submit a contract.",
    "source_url": "https://cobbk12.ce.eleyo.com/",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": true,
    "status_flag": null,
    "county": "cobb",
@@ -654,7 +654,7 @@
    "dates": "Summer plus school breaks, 8:30am–5pm",
    "registration": "Balance due 2 weeks before camp",
    "source_url": "https://bricks4kidz.us/georgia-marietta-smyrna/our-programs/camps/",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -720,7 +720,7 @@
    "dates": "2027: Winter Feb 15–19, Spring Apr 5–9, Summer weeks June 14–18, June 21–25, June 28–July 2, July 12–16, July 19–23 (no July 5 week); 9am–3pm",
    "registration": "Enrollment open now for 2027; closes the Wednesday before each session",
    "source_url": "https://mariettacobbartmuseum.org/learn/camps",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -1017,7 +1017,7 @@
    "dates": "Wed Jan 20, 2027, 10:30–11:30 AM",
    "registration": "No registration required",
    "source_url": "https://www.cobbcounty.gov/events/2027-01-20family-storytime",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": true,
    "status_flag": null,
    "county": "cobb",
@@ -1164,7 +1164,7 @@
    "dates": "2026: June 22–26, 9 a.m.–noon. 2027 dates not yet announced.",
    "registration": "2027 not yet announced (2026 registration was through AYTEF's site)",
    "source_url": "https://www.aytef.org/summercamp",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": true,
    "status_flag": null,
    "county": "cobb",
@@ -1452,7 +1452,7 @@
    "dates": "2026: June 15–19 and July 6–10, 10 a.m.–3 p.m.; 2027 dates not yet announced",
    "registration": "2027 not yet announced (2026 registration was by form, emailed or delivered to the barn)",
    "source_url": "https://www.chastainhorsepark.org/services-5",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -2358,14 +2358,55 @@
   },
   {
    "status_flag": null,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
-   "hours_start": null,
-   "hours_end": null,
+   "hours_start": "09:00",
+   "hours_end": "17:00",
    "before_care": null,
    "after_care": null,
-   "hours_year": null,
-   "sessions": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-05-24",
+     "end": "2027-05-28"
+    },
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-04"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-18"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    },
+    {
+     "start": "2027-07-05",
+     "end": "2027-07-09"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-23"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    }
+   ],
    "summer": true,
    "overnight": false,
    "name": "Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)",
@@ -2373,11 +2414,11 @@
    "area": "CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy",
    "category": "Indoor rock-climbing day camp",
    "ages": "6–14",
-   "price_week": "See CRG registration",
-   "price_low": null,
-   "price_note": "Roped climbing, bouldering and speed climbing every day, plus camp games. Also Thanksgiving and holiday-break camps.",
-   "dates": "Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page",
-   "registration": "Open now for Thanksgiving, holiday, spring and summer 2027 camps (register on the Team CRG page; no opening date or session weeks posted)",
+   "price_week": "$500/climber (Kennesaw 2027)",
+   "price_low": 500,
+   "price_note": "Kennesaw 2027 Summer Camp page lists $500/climber. Roped climbing, bouldering and speed climbing every day, plus camp games. Also Thanksgiving and holiday-break camps. Atlanta location details remain on the Team CRG school-break camps page; Atlanta 2027 weekly prices and session dates are not posted there.",
+   "dates": "Kennesaw 2027 Summer Camp: every week May 24 through July 30, 2027, Monday–Friday 9am–5pm, ages 6–14. The Kennesaw page prints “*June 1st-5th is a 4 day camp due to Memorial Day” (checked Fri Dec 25, 2026). May 31, 2027 is Memorial Day Monday; June 1–4 is Tuesday–Friday and June 5 is Saturday, so the printed June 1st–5th span does not match a 4-day camp week. Team CRG still lists school-break camps at Central Rock Gym Atlanta, 3701 Presidential Parkway, and Central Rock Gym Kennesaw, 2801 George Busbee Parkway, ages 6–14, with registration open for Thanksgiving, holiday, spring and summer 2027 day camps. Atlanta 2027 summer weeks are not posted on the Team CRG page. Kennesaw 2027 page: https://centralrockgym.com/kennesaw/programs/summer-camp-2027/",
+   "registration": "Team CRG school-break camps page: “Registration Open for Thanksgiving, Holiday, Spring & Summer 2027 Day Camps” at Atlanta and Kennesaw (checked Fri Dec 25, 2026). Kennesaw 2027 Summer Camp sign-up is on https://centralrockgym.com/kennesaw/programs/summer-camp-2027/. Atlanta 2027 weekly prices and dates are not posted on the Team CRG page.",
    "source_url": "https://www.teamcentralrock.com/school-break-camps",
    "county": "cobb",
    "interests": [
@@ -2561,7 +2602,7 @@
   },
   {
    "status_flag": null,
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "hours_start": "09:00",
    "hours_end": "16:00",
@@ -2651,7 +2692,7 @@
    "dates": "School-break and summer camp weeks, 9am–4pm (half day 9am–1pm); summer 2027 dates not yet posted",
    "registration": "Register on the Ninja Quest camp page",
    "source_url": "https://www.ninjaquestfitness.com/camp/",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -2689,7 +2730,7 @@
    "dates": "9am–3pm camp days; 2027 camp dates not yet posted (page still titled 'Parkour Camps 2026')",
    "registration": "Sign up on the Atlanta Parkour camps page when dates post",
    "source_url": "https://www.atlparkour.com/camps",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -2913,10 +2954,10 @@
    "price_week": "See provider page",
    "price_low": null,
    "price_note": "Kids' and studio camps run 9:30am–3pm with before- and after-care offered (times on registration). Scholarships available.",
-   "dates": "2026–27 school-break camps (ages 5–10): Winter Break Dec 21–22, 2026; February Break Feb 15–19; Spring Break Apr 5–9. Summer 2027 camp weeks not yet posted",
-   "registration": "Register through Spruill's camp registration",
+   "dates": "2026–27 school-break camps (ages 5–10): Winter Break Dec 21–22, 2026; February Break Feb 15–19; Spring Break Apr 5–9. Summer 2027 camp weeks not yet posted (checked Fri Dec 25, 2026).",
+   "registration": "Register through Spruill's camp registration. The official Summer Camp page says “Registration for Summer 2027 Opens January 25” and “Registration for summer camp 2027 will open on January 25, 2027” via Amilia SmartRec (checked Fri Dec 25, 2026). Summer 2027 week-by-week dates are still not listed. Summer page: https://spruillarts.org/summer-camp/",
    "source_url": "https://spruillarts.org/camps/",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": true,
    "status_flag": null,
    "county": "atlanta",
@@ -2935,7 +2976,12 @@
    "sessions": null,
    "summer": true,
    "overnight": false,
-   "reg_dates": null,
+   "reg_dates": [
+    {
+     "date": "2027-01-25",
+     "label": "Summer 2027 registration opens"
+    }
+   ],
    "type": "camp",
    "slug": "spruill-center-for-the-arts-art-camps-dunwoody"
   },
@@ -2951,7 +2997,7 @@
    "dates": "2026 ran June 8–July 31 (7 weeks), Mon–Fri 9:30am–2:30pm; 2027 dates not yet announced",
    "registration": "2026 registration began Thu Feb 5, 2026; 2027 not yet announced",
    "source_url": "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -2985,7 +3031,7 @@
    "dates": "Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not yet announced",
    "registration": "Pay online on the provider site, then register first-time students",
    "source_url": "https://www.viningsschoolofart.com/summer-camps.html",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -3013,14 +3059,14 @@
    "provider": "School of Rock East Cobb",
    "area": "2469 East Piedmont Rd, Marietta (East Cobb)",
    "category": "Rock band camp (play in a band, Friday show)",
-   "ages": "8–12 Rock 101 (Rookies 6–8; themed camps 7–18)",
+   "ages": "8–12 Rock 101 (Rookies 6–8; themed camps by course, often 11–17)",
    "price_week": "$550/week Rock 101 (2027)",
-   "price_low": 550,
-   "price_note": "Beginners welcome; instruments can be supplied. Rookies camp is half day (9am–noon), $350/week. 4-day Rock 101 (June 1–4) $440; 4-day Rookies $299. Themed camps (Classic Rock Rewind, Best of the 90's, Live Sound, Songwriting & Recording) $550.",
-   "dates": "2027: Winter Break Feb 15–19 and Spring Break Apr 5–9 (Rock 101 9am–3pm; Rookies 9am–noon); Summer Rock 101 weeks June 21–25, July 5–9 and July 19–23, 2027, plus a 4-day Rock 101 week June 1–4; Rookies June 1–4, June 21–25, July 5–9 and July 19–23; Classic Rock Rewind (ages 7–18) June 7–11; Best of the 90's (ages 11–17) and Live Sound July 26–30, 2027",
-   "registration": "Open now via School of Rock East Cobb's Pike13 booking",
+   "price_low": 299,
+   "price_note": "Beginners welcome; instruments can be supplied. Pike13 course pages (checked Fri Dec 25, 2026): Rock 101 $550/week; Rookies Camp half day 9am–noon $299; 4-day Rock 101 (June 1–4) $440; 4-day Rookies $299. Classic Rock Rewind, Best of the 90's and Songwriting & Recording $550. Live Sound Camp $350 (course page describes a half-day camp).",
+   "dates": "2027: Winter Break Feb 15–19 and Spring Break Apr 5–9 (Rock 101 9am–3pm; Rookies 9am–noon). Summer Rock 101 weeks June 21–25, July 5–9 and July 19–23, 2027, plus a 4-day Rock 101 week June 1–4. Rookies half-day weeks June 21–25, July 5–9 and July 19–23, plus 4-day Rookies June 1–4. Classic Rock Rewind (ages 11–17) June 7–11; Best of the 90's (ages 11–17) July 26–30; Songwriting and Recording June 21–25. Live Sound Camp course page lists $350, ages 11–17, and a schedule line “Jul 26, 2027 from 9:00am to 12:00pm” (checked Fri Dec 25, 2026). The Pike13 camps overview page currently lists dates through April 5–9, 2027 and does not print the summer 2027 weeks; those weeks remain on the individual Pike13 course pages.",
+   "registration": "Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Fri Dec 25, 2026); the camps overview at the source URL currently lists upcoming camps through spring break 2027. Call 770-579-0400 or email eastcobb@schoolofrock.com.",
    "source_url": "https://eastcobb-sor.pike13.com/pages/camps",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -3142,7 +3188,7 @@
    "dates": "Holiday Camp Dec 21–23 and Dec 28–31, 2026; summer 2027 dates not yet announced",
    "registration": "Register on the Circus Camp site",
    "source_url": "https://www.circuscamp.org/",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -4494,7 +4540,7 @@
    "dates": "2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.",
    "registration": "2027 dates not announced yet. Watch the official page for 2027 dates and registration.",
    "source_url": "https://www.theartbarn.com/camp",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": "2027 session dates not announced yet",
    "county": "day-trip",
@@ -4880,7 +4926,7 @@
    "dates": "2027 dates not announced yet. The official camp page lists June 8–12, June 22–26, July 6–10, and July 20–24 without a year; June 8–12 falls Monday–Friday in 2026 and Tuesday–Saturday in 2027, so those dates are not recorded as 2027 dates.",
    "registration": "The official camp page says registration is open, but the listed session dates are not labeled as 2027. Watch the official page.",
    "source_url": "https://eksartbarn.com/ekab-summer-camp",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": "2027 dates not announced yet",
    "county": "day-trip",
@@ -5016,7 +5062,7 @@
    "dates": "2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 1–5 at the Upper School, 9am–3pm; June 8–12 and June 22–26 at LS/MS, 9am–3pm.)",
    "registration": "2027 dates not announced yet. Watch the official page for 2027 dates and registration.",
    "source_url": "https://www.mtbethelchristian.org/campus-life/summer-camps",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": "2027 dates not announced yet",
    "county": "cobb",
@@ -5725,9 +5771,9 @@
    "price_low": 345,
    "price_note": "From Trinity's “2027 Summer Camp Pricing By Week” sheet: half-day specialty camps (9am–12pm) $345–$405; camps running to 2pm (lunch included) $425–$605. Before-Camp Care (7:30–9am) $65, Activities in the Afternoon (12–2pm, includes lunch) $135, After-Camp Care (2–4pm) $95. $25 change fee; refund cut-offs May 15 (June camps) and June 30 (Session 5).",
    "dates": "Summer 2027 sessions: Session 1 June 7–11; Session 2 June 14–18; Session 3 June 21–25; Session 4 June 28–July 2; Session 5 July 26–30 (as listed in Trinity's 2027 camp descriptions, grade-level and pricing sheets posted Dec 2026). The summary on the main camps page still prints Session 3 as June 21–26 and Session 4 as June 27–July 2. Full-day option 7:30am–4pm.",
-   "registration": "Summer 2027 registration opens Thu Jan 21, 2027 (“Summer Camp 2027 registration will open on January 21”). The official page now has a “2027 Summer Camp Details” section (it said “2027 Summer Camp Details - Coming in December” on Dec 15) linking 2027 Summer Camp Descriptions, 2027 Summer Camps by Grade Level and 2027 Summer Camp Pricing By Week (checked Wed Dec 16, 2026). The page says many camps fill up, so register early for the best selection.",
+   "registration": "Summer 2027 registration opens Thu Jan 21, 2027 (“Summer Camp 2027 registration will open on January 21”). The official page now has a “2027 Summer Camp Details” section (it said “2027 Summer Camp Details - Coming in December” on Dec 15) linking 2027 Summer Camp Descriptions, 2027 Summer Camps by Grade Level and 2027 Summer Camp Pricing By Week (checked Fri Dec 25, 2026). The page says many camps fill up, so register early for the best selection.",
    "source_url": "https://www.trinityatl.org/campus-life/summer-camp",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-25",
    "free_low_cost": false,
    "status_flag": "2027 camp details and prices posted",
    "county": "atlanta",
@@ -6711,6 +6757,212 @@
    "reg_dates": null,
    "type": "camp",
    "slug": "snapology-of-alpharetta-grow-360-summer-camps"
+  },
+  {
+   "name": "Nike Golf Camp at Legacy Golf Links (Smyrna)",
+   "provider": "Nike Junior Golf Camps / US Sports Camps",
+   "area": "Legacy Golf Links, 1501 Windy Hill Rd SE, Smyrna, GA 30080",
+   "category": "Golf camp (full day and half day)",
+   "ages": "10–16 (co-ed, all abilities)",
+   "price_week": "$375 half day / $650 full day (2027)",
+   "price_low": 375,
+   "price_note": "5-day camps; once-per-season registration fee applies. Lunch is NOT provided. Full day adds afternoon supervised course play when available. Includes Nike Golf Camper amenity package and 25% Srixon code. All 8 half-day and full-day sessions marked “Almost Full” on Dec 25, 2026.",
+   "dates": "2027 weeks May 24–28, June 28–July 2, July 12–16 and July 26–30 (Mon–Fri). Full day 9:00am–3:00pm; half day 9:00am–12:00pm. Check-in 15 minutes prior to camp start. Ages 10–16, co-ed, all abilities (checked Fri Dec 25, 2026).",
+   "registration": "Register on the official Nike Golf Camp page. A deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Registration fees are charged once per camper, per season. All four weeks’ half-day and full-day sessions were marked “Almost Full” (checked Fri Dec 25, 2026).",
+   "source_url": "https://www.ussportscamps.com/golf/nike/nike-golf-camp-legacy-golf-links",
+   "last_checked": "2026-12-25",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "cobb",
+   "interests": [
+    "sports",
+    "day",
+    "outdoor"
+   ],
+   "age_min": 10,
+   "age_max": 16,
+   "hours_start": "09:00",
+   "hours_end": "15:00",
+   "before_care": null,
+   "after_care": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-05-24",
+     "end": "2027-05-28"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    }
+   ],
+   "summer": true,
+   "overnight": false,
+   "reg_dates": null,
+   "type": "camp",
+   "slug": "nike-golf-camp-at-legacy-golf-links-smyrna"
+  },
+  {
+   "name": "Nike Golf Camp at Berry College (Mount Berry, GA)",
+   "provider": "Nike Junior Golf Camps / US Sports Camps",
+   "area": "Berry College, 2277 Martha Berry Hwy NW, Mount Berry, GA 30149",
+   "category": "Golf camp (full day and overnight)",
+   "ages": "10–18 (co-ed, all skill levels)",
+   "price_week": "$879 full day / $1,399 overnight (2027)",
+   "price_low": 879,
+   "price_note": "5-day camp (Sun–Thu). Registration fee applies; balance due 1st of month prior. Refundable $50 room key deposit check. Campers bring own clubs (pro shop rentals subject to availability). Day campers receive lunch daily plus Sunday dinner; overnight includes all meals. Official page states: “This camp SOLD OUT in 2026.”",
+   "dates": "2027 session July 11–15 (Sun–Thu; Sun 5–9pm, Mon–Wed 9am–5pm, Thu 9am–2pm). Registration card, SKU GOXRBC-711, JSON-LD and FAQ all say July 11–15, 2027. The overview paragraph still prints “Dates: July 12-16.” Check-in Sunday 3:30–5:00pm at Centennial Dorm; closing ceremony Thursday 1:00pm; camp ends around 2:00pm (checked Fri Dec 25, 2026). Course play is listed at Stonebridge Golf Club.",
+   "registration": "Register on the official Nike Golf Camp page. Session marked “Limited” for full day; overnight also listed. Deposit secures a spot; balance due by the 1st day of the month prior. Registration fees charged once per camper, per season. Page notes the camp sold out in 2026 (checked Fri Dec 25, 2026).",
+   "source_url": "https://www.ussportscamps.com/golf/nike/nike-golf-camp-berry-college",
+   "last_checked": "2026-12-25",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "day-trip",
+   "interests": [
+    "sports",
+    "outdoor"
+   ],
+   "age_min": 10,
+   "age_max": 18,
+   "hours_start": null,
+   "hours_end": null,
+   "before_care": null,
+   "after_care": null,
+   "hours_year": null,
+   "sessions": [
+    {
+     "start": "2027-07-11",
+     "end": "2027-07-15"
+    }
+   ],
+   "summer": true,
+   "overnight": true,
+   "reg_dates": null,
+   "type": "camp",
+   "slug": "nike-golf-camp-at-berry-college-mount-berry-ga"
+  },
+  {
+   "name": "Nike Soccer Camp with Oglethorpe University (Atlanta / Brookhaven)",
+   "provider": "Nike Soccer Camps / US Sports Camps",
+   "area": "Oglethorpe University, 4484 Peachtree Rd NE, Atlanta, GA 30319",
+   "category": "Soccer camp (day, extended day and overnight)",
+   "ages": "6–18",
+   "price_week": "$499 day / $599 extended day / $699 overnight (2027)",
+   "price_low": 499,
+   "price_note": "4-day camps. Registration fees charged once per camper, per season. Lunch provided for day campers; lunch and dinner for extended-day campers; overnight includes housing and all meals. Camp details list ages “10-18 & 7-9 (Day Camp only)”; registration cards and FAQ say ages 6–18. Overview paragraph says ages 10–18.",
+   "dates": "2027 sessions June 10–13 (Thu–Sun) and July 15–18 (Thu–Sun). Day camp: Thu 12–4pm, Fri–Sat 9am–4pm, Sun 9am–12pm. Extended day: Thu 12–9pm, Fri–Sat 9am–9pm, Sun 9am–12pm. Overnight check-in Thu 11:00am at Jobe Residence Hall; commuter check-in Thu 12:00pm; last-day check-out 12:00pm. Both sessions marked “Limited” (checked Fri Dec 25, 2026). Page notes last year’s sessions sold out.",
+   "registration": "Register on the official Nike Soccer Camp page. Deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Both 2027 sessions marked “Limited” (checked Fri Dec 25, 2026).",
+   "source_url": "https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-oglethorpe",
+   "last_checked": "2026-12-25",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "atlanta",
+   "interests": [
+    "sports",
+    "day",
+    "outdoor"
+   ],
+   "age_min": 6,
+   "age_max": 18,
+   "hours_start": null,
+   "hours_end": null,
+   "before_care": null,
+   "after_care": null,
+   "hours_year": null,
+   "sessions": [
+    {
+     "start": "2027-06-10",
+     "end": "2027-06-13"
+    },
+    {
+     "start": "2027-07-15",
+     "end": "2027-07-18"
+    }
+   ],
+   "summer": true,
+   "overnight": true,
+   "reg_dates": null,
+   "type": "camp",
+   "slug": "nike-soccer-camp-with-oglethorpe-university-atlanta"
+  },
+  {
+   "name": "Nike Basketball Camp at EHB Basketball Club Alpharetta",
+   "provider": "Nike Basketball Camps / US Sports Camps",
+   "area": "EHB Basketball Club, 5740 Commerce Blvd Suite #105, Alpharetta, GA 30004",
+   "category": "Basketball camp (half day and full day)",
+   "ages": "6–17 (co-ed, boys-only and girls-only sessions by week)",
+   "price_week": "$199 half day / $339 full day (2027, 4-day camps)",
+   "price_low": 199,
+   "price_note": "4-day camps. Registration fees charged once per camper, per season. Lunch is not provided. Full day 9am–3pm; AM half day 9am–12pm; PM half day 1–4pm. Six sessions marked “Almost Full” on Dec 25, 2026: June 1–4 girls Guard Skills; June 7–10 co-ed Shooting; June 14–17 girls Complete Skills; June 21–24 girls Advanced Skills; July 12–15 girls Advanced Skills; July 19–22 girls Complete Skills. Other sessions marked “Limited.”",
+   "dates": "2027 4-day weeks: June 1–4 (Tue–Fri), June 7–10, June 14–17, June 21–24, June 28–July 1, July 6–9 (Tue–Fri), July 12–15, July 19–22, July 26–29. Full day 9am–3pm; AM half day 9am–12pm; PM half day 1–4pm. Offerings vary by week (Guard Skills, Jr. Basketball, Shooting, Complete Skills, Advanced Skills, 3-on-3). FAQ: ages 6 to 17, coed, boys-only and girls-only sessions (checked Fri Dec 25, 2026).",
+   "registration": "Register on the official Nike Basketball Camp page. Deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Six sessions marked “Almost Full” and the rest “Limited” (checked Fri Dec 25, 2026).",
+   "source_url": "https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-ehb-basketball-academy-alpharetta",
+   "last_checked": "2026-12-25",
+   "free_low_cost": false,
+   "status_flag": null,
+   "county": "north-fulton",
+   "interests": [
+    "sports",
+    "day"
+   ],
+   "age_min": 6,
+   "age_max": 17,
+   "hours_start": "09:00",
+   "hours_end": "15:00",
+   "before_care": null,
+   "after_care": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-04"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-10"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-17"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-24"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-01"
+    },
+    {
+     "start": "2027-07-06",
+     "end": "2027-07-09"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-15"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-22"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-29"
+    }
+   ],
+   "summer": true,
+   "overnight": false,
+   "reg_dates": null,
+   "type": "camp",
+   "slug": "nike-basketball-camp-at-ehb-basketball-club-alpharetta"
   }
  ]
 }

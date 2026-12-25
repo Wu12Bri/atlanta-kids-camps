@@ -2,19 +2,19 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 11 (9 camps, 2 classes)
-- 2027 registration open: 4
+- 2027 registration open: 5
 - 2027 dates or sessions published: 9
-- Numeric starting prices on file: $100 to $415 across 6 listings (5 have no numeric starting price)
+- Numeric starting prices on file: $100 to $500 across 7 listings (4 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
 - [Camp Acworth Summer Day Camp](https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/): 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
-- [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
+- [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
 - [Josh Powell Camp Summer Day Camp](https://atlantakidscamps.com/camps/josh-powell-camp-summer-day-camp/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+4 more)
 - [Mount Paran Christian School Summer Programs](https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/): 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
@@ -39,11 +39,11 @@
 ### Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)
 - Type: Camp
 - Ages: Ages 6–14
-- Price: See CRG registration
-- Hours / location: Hours: not announced yet. Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
-- 2027 dates / status: Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
-- Sign-up: Open now for Thanksgiving, holiday, spring and summer 2027 camps (register on the Team CRG page; no opening date or session weeks posted)
-- Checked: 2026-12-24
+- Price: $500/climber (Kennesaw 2027)
+- Hours / location: Camp day 9am–5pm; before/after-care not listed (2027 hours). Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
+- 2027 dates / status: Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- Sign-up: Team CRG school-break camps page: “Registration Open for Thanksgiving, Holiday, Spring & Summer 2027 Day Camps” at Atlanta and Kennesaw (checked Fri Dec 25, 2026). Kennesaw 2027 Summer Camp sign-up is on…
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
 

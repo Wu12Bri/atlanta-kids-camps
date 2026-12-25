@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/east-cobb-summer-camps/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 48 (38 camps, 10 classes)
 - 2027 registration open: 5
 - 2027 dates or sessions published: 8
-- Numeric starting prices on file: Free to $550 across 14 listings (34 have no numeric starting price)
+- Numeric starting prices on file: Free to $499 across 14 listings (34 have no numeric starting price)
 - Free or library listings: 1 (Cobb Library LEGO Club (Sewell Mill))
 
 ## 2027 registration open or dates announced
@@ -93,12 +93,12 @@
 
 ### School of Rock East Cobb Music Camps
 - Type: Camp
-- Ages: Ages 8–12 Rock 101 (Rookies 6–8; themed camps 7–18)
+- Ages: Ages 8–12 Rock 101 (Rookies 6–8; themed camps by course, often 11–17)
 - Price: $550/week Rock 101 (2027)
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: 2469 East Piedmont Rd, Marietta (East Cobb)
 - 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
-- Sign-up: Open now via School of Rock East Cobb's Pike13 booking
-- Checked: 2026-12-16
+- Sign-up: Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Fri Dec 25, 2026); the camps overview at the source URL currently lists upcoming camps…
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/
 - Official provider: https://eastcobb-sor.pike13.com/pages/camps
 
@@ -362,7 +362,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus 4385 Lower Roswell Road and/or Upper School 2509 Post Oak Tritt Road, depending on the week)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 1–5 at the Upper…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-the-great-summer-spectacular/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -428,7 +428,7 @@
 - Hours / location: Camp day 9am–4pm; before/after-care not listed. Location: 3910 Canton Rd, Marietta (East Cobb)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Register on the Ninja Quest camp page
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/
 - Official provider: https://www.ninjaquestfitness.com/camp/
 

@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/tennis-camps-atlanta/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -83,7 +83,7 @@
 - Hours / location: Camp day 9am–12pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: 2027 not yet announced (2026 registration was through AYTEF's site)
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
 - Official provider: https://www.aytef.org/summercamp
 

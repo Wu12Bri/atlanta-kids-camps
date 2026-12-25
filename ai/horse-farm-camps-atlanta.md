@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/horse-farm-camps-atlanta/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -51,7 +51,7 @@
 - Hours / location: Hours: not announced yet. Location: Dallas, GA (420 Ponderosa Trail, Paulding County), west of Cobb / near Powder Springs, on a family farm (per the studio home page)
 - 2027 dates / status: 2027 dates not announced yet. The official camp page lists June 8–12, June 22–26, July 6–10, and July 20–24…
 - Sign-up: The official camp page says registration is open, but the listed session dates are not labeled as 2027. Watch the official page.
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/eks-art-barn-summer-art-and-pottery-camps/
 - Official provider: https://eksartbarn.com/ekab-summer-camp
 
@@ -62,7 +62,7 @@
 - Hours / location: Camp day 9:30am–3pm; before/after-care not listed (2027 hours). Location: Canton (208 Roper Road, Cherokee County), described on the official page as conveniently located to Cherokee, Cobb, DeKalb, Fulton and Forsyth
 - 2027 dates / status: 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/
 - Official provider: https://www.theartbarn.com/camp
 
@@ -128,7 +128,7 @@
 - Hours / location: Camp day 10am–3pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: 4371 Powers Ferry Rd NW, Atlanta (Chastain Park)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: 2027 not yet announced (2026 registration was by form, emailed or delivered to the barn)
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/chastain-horse-park-horseback-basics-summer-camp/
 - Official provider: https://www.chastainhorsepark.org/services-5
 

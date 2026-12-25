@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/classes/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -45,7 +45,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Vinings Library, 4290 Paces Ferry Road, Atlanta
 - 2027 dates / status: Wed Jan 20, 2027, 10:30–11:30 AM
 - Sign-up: No registration required
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-20family-storytime
 

@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/smyrna-summer-camps/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 9 (5 camps, 4 classes)
+- Listings: 10 (6 camps, 4 classes)
 - 2027 registration open: 3
-- 2027 dates or sessions published: 5
-- Numeric starting prices on file: Free to $390 across 6 listings (3 have no numeric starting price)
+- 2027 dates or sessions published: 6
+- Numeric starting prices on file: Free to $390 across 7 listings (3 have no numeric starting price)
 - Free or library listings: 1 (Cobb Library Family Storytime (Vinings))
 
 ## 2027 registration open or dates announced
@@ -17,6 +17,7 @@
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date now listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
+- [Nike Golf Camp at Legacy Golf Links (Smyrna)](https://atlantakidscamps.com/camps/nike-golf-camp-at-legacy-golf-links-smyrna/): Published sessions: May 24–28, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 26–30, 2027
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 - [Cobb Library Family Storytime (Vinings)](https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/): Wed Jan 20, 2027, 10:30–11:30 AM
 
@@ -55,6 +56,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/
 - Official provider: https://www.jitterbugperformingarts.com/camps
 
+### Nike Golf Camp at Legacy Golf Links (Smyrna)
+- Type: Camp
+- Ages: Ages 10–16 (co-ed, all abilities)
+- Price: $375 half day / $650 full day (2027)
+- Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: Legacy Golf Links, 1501 Windy Hill Rd SE, Smyrna, GA 30080
+- 2027 dates / status: Published sessions: May 24–28, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 26–30, 2027
+- Sign-up: Register on the official Nike Golf Camp page. A deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Registration fees are charged once per camper, per season. All…
+- Checked: 2026-12-25
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/nike-golf-camp-at-legacy-golf-links-smyrna/
+- Official provider: https://www.ussportscamps.com/golf/nike/nike-golf-camp-legacy-golf-links
+
 ### Vinings School of Art Camps (Smyrna)
 - Type: Camp
 - Ages: Ages 5–13 (groups 5–8 and 9–13)
@@ -62,7 +74,7 @@
 - Hours / location: Camp day 9:15am–2:30pm; before-care from 8am, after-care to 5pm (published 2026 hours; 2027 hours not announced yet). Location: Smyrna (Vinings)
 - 2027 dates / status: Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 - Sign-up: Pay online on the provider site, then register first-time students
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/
 - Official provider: https://www.viningsschoolofart.com/summer-camps.html
 
@@ -73,7 +85,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Vinings Library, 4290 Paces Ferry Road, Atlanta
 - 2027 dates / status: Wed Jan 20, 2027, 10:30–11:30 AM
 - Sign-up: No registration required
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-20family-storytime
 
@@ -84,7 +96,7 @@
 - Hours / location: Camp day 8:30am–5pm; before/after-care not listed. Location: Smyrna (Bethany UMC), Marietta (St Joseph, St Andrew UMC); Build & Bounce at trampoline parks
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Balance due 2 weeks before camp
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/bricks-4-kidz-marietta-smyrna-lego-robotics-steam-camps/
 - Official provider: https://bricks4kidz.us/georgia-marietta-smyrna/our-programs/camps/
 

@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 21 (21 camps, 0 classes)
-- 2027 registration open: 4
-- 2027 dates or sessions published: 16
-- Numeric starting prices on file: $175 to $600 across 10 listings (11 have no numeric starting price)
+- Listings: 24 (24 camps, 0 classes)
+- 2027 registration open: 5
+- 2027 dates or sessions published: 19
+- Numeric starting prices on file: $175 to $879 across 14 listings (10 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -19,12 +19,15 @@
 - [Atlanta Archery Club “Way of the Bow” Summer Camp](https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/): Summer; 2027 dates not yet posted
 - [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 23…
 - [Bert Adams Scout Camp Summer Camp (Scouts BSA troops)](https://atlantakidscamps.com/camps/bert-adams-scout-camp-summer-camp-scouts-bsa-troops/): Published sessions: Jun 6 – Jul 3, 2027
-- [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
+- [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Cobb 4-H Summer Camps (Cloverleaf, Senior Extreme, Marine, Senior)](https://atlantakidscamps.com/camps/cobb-4-h-summer-camps-cloverleaf-senior-extreme-marine/): Published sessions: Jun 14–19, 2027; Jun 28 – Jul 3, 2027
 - [High Meadows Camp](https://atlantakidscamps.com/camps/high-meadows-camp-roswell/): Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
 - [NOC Chattahoochee River Explorer Youth Day Camp (Roswell)](https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/): Summer weeks; 2027 dates not yet posted
 - [NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)](https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/): Summer weeks; 2027 dates not yet posted
+- [Nike Golf Camp at Berry College (Mount Berry, GA)](https://atlantakidscamps.com/camps/nike-golf-camp-at-berry-college-mount-berry-ga/): Published sessions: Jul 11–15, 2027
+- [Nike Golf Camp at Legacy Golf Links (Smyrna)](https://atlantakidscamps.com/camps/nike-golf-camp-at-legacy-golf-links-smyrna/): Published sessions: May 24–28, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 26–30, 2027
+- [Nike Soccer Camp with Oglethorpe University (Atlanta / Brookhaven)](https://atlantakidscamps.com/camps/nike-soccer-camp-with-oglethorpe-university-atlanta/): Published sessions: Jun 10–13, 2027; Jul 15–18, 2027
 - [Piedmont Park EnviroVentures Summer Camp](https://atlantakidscamps.com/camps/piedmont-park-enviroventures-summer-camp/): Published sessions: Feb 15–19, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
 - [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
 - [Trees Atlanta Junior TreeKeeper Camps](https://atlantakidscamps.com/camps/trees-atlanta-junior-treekeeper-camps/): Published sessions: Feb 15–19, 2027; Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027 (+4 more)
@@ -101,11 +104,11 @@
 ### Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)
 - Type: Camp
 - Ages: Ages 6–14
-- Price: See CRG registration
-- Hours / location: Hours: not announced yet. Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
-- 2027 dates / status: Thanksgiving, holiday, spring and summer 2027 school-break camps; summer session weeks not posted on the page
-- Sign-up: Open now for Thanksgiving, holiday, spring and summer 2027 camps (register on the Team CRG page; no opening date or session weeks posted)
-- Checked: 2026-12-24
+- Price: $500/climber (Kennesaw 2027)
+- Hours / location: Camp day 9am–5pm; before/after-care not listed (2027 hours). Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
+- 2027 dates / status: Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- Sign-up: Team CRG school-break camps page: “Registration Open for Thanksgiving, Holiday, Spring & Summer 2027 Day Camps” at Atlanta and Kennesaw (checked Fri Dec 25, 2026). Kennesaw 2027 Summer Camp sign-up is on…
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
 
@@ -163,6 +166,39 @@
 - Checked: 2026-12-22
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/
 - Official provider: https://noc.com/chattahoochee-youth-programs/
+
+### Nike Golf Camp at Berry College (Mount Berry, GA)
+- Type: Camp
+- Ages: Ages 10–18 (co-ed, all skill levels)
+- Price: $879 full day / $1,399 overnight (2027)
+- Hours / location: Hours as listed in the dates line. Location: Berry College, 2277 Martha Berry Hwy NW, Mount Berry, GA 30149
+- 2027 dates / status: Published sessions: Jul 11–15, 2027
+- Sign-up: Register on the official Nike Golf Camp page. Session marked “Limited” for full day; overnight also listed. Deposit secures a spot; balance due by the 1st day of the month prior. Registration fees charged once per…
+- Checked: 2026-12-25
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/nike-golf-camp-at-berry-college-mount-berry-ga/
+- Official provider: https://www.ussportscamps.com/golf/nike/nike-golf-camp-berry-college
+
+### Nike Golf Camp at Legacy Golf Links (Smyrna)
+- Type: Camp
+- Ages: Ages 10–16 (co-ed, all abilities)
+- Price: $375 half day / $650 full day (2027)
+- Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: Legacy Golf Links, 1501 Windy Hill Rd SE, Smyrna, GA 30080
+- 2027 dates / status: Published sessions: May 24–28, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 26–30, 2027
+- Sign-up: Register on the official Nike Golf Camp page. A deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Registration fees are charged once per camper, per season. All…
+- Checked: 2026-12-25
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/nike-golf-camp-at-legacy-golf-links-smyrna/
+- Official provider: https://www.ussportscamps.com/golf/nike/nike-golf-camp-legacy-golf-links
+
+### Nike Soccer Camp with Oglethorpe University (Atlanta / Brookhaven)
+- Type: Camp
+- Ages: Ages 6–18
+- Price: $499 day / $599 extended day / $699 overnight (2027)
+- Hours / location: Hours as listed in the dates line. Location: Oglethorpe University, 4484 Peachtree Rd NE, Atlanta, GA 30319
+- 2027 dates / status: Published sessions: Jun 10–13, 2027; Jul 15–18, 2027
+- Sign-up: Register on the official Nike Soccer Camp page. Deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Both 2027 sessions marked “Limited” (checked Fri Dec 25, 2026).
+- Checked: 2026-12-25
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/nike-soccer-camp-with-oglethorpe-university-atlanta/
+- Official provider: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-oglethorpe
 
 ### Piedmont Park EnviroVentures Summer Camp
 - Type: Camp

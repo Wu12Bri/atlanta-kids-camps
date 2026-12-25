@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/unique-camps-atlanta/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-25
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -107,12 +107,12 @@
 
 ### School of Rock East Cobb Music Camps
 - Type: Camp
-- Ages: Ages 8–12 Rock 101 (Rookies 6–8; themed camps 7–18)
+- Ages: Ages 8–12 Rock 101 (Rookies 6–8; themed camps by course, often 11–17)
 - Price: $550/week Rock 101 (2027)
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: 2469 East Piedmont Rd, Marietta (East Cobb)
 - 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
-- Sign-up: Open now via School of Rock East Cobb's Pike13 booking
-- Checked: 2026-12-16
+- Sign-up: Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Fri Dec 25, 2026); the camps overview at the source URL currently lists upcoming camps…
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/
 - Official provider: https://eastcobb-sor.pike13.com/pages/camps
 
@@ -145,7 +145,7 @@
 - Hours / location: Camp day 9am–3pm; before/after-care not listed. Location: 2335 Adams Dr NW, Atlanta (Westside)
 - 2027 dates / status: 9am–3pm camp days; 2027 camp dates not yet posted (page still titled 'Parkour Camps 2026')
 - Sign-up: Sign up on the Atlanta Parkour camps page when dates post
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-parkour-camps/
 - Official provider: https://www.atlparkour.com/camps
 
@@ -244,7 +244,7 @@
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 5:30pm (2027 hours). Location: Host sites across metro Atlanta (e.g., Clairmont Presbyterian, St. James Alpharetta, St. Luke’s Presbyterian)
 - 2027 dates / status: Published sessions: Jun 14–25, 2027; Jul 5–23, 2027
 - Sign-up: 2027 registration open
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/club-scikidz-special-effects-and-filmmaking-camps/
 - Official provider: https://atlanta.clubscikidz.com/camp-categories/film-making-effects/
 
@@ -277,7 +277,7 @@
 - Hours / location: Camp day 9:30am–3pm; before/after-care not listed (2027 hours). Location: Canton (208 Roper Road, Cherokee County), described on the official page as conveniently located to Cherokee, Cobb, DeKalb, Fulton and Forsyth
 - 2027 dates / status: 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/
 - Official provider: https://www.theartbarn.com/camp
 
@@ -343,7 +343,7 @@
 - Hours / location: Camp day 9am–4pm; before/after-care not listed. Location: 3910 Canton Rd, Marietta (East Cobb)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Register on the Ninja Quest camp page
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/
 - Official provider: https://www.ninjaquestfitness.com/camp/
 
@@ -398,7 +398,7 @@
 - Hours / location: Camp day 10am–3pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: 4371 Powers Ferry Rd NW, Atlanta (Chastain Park)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: 2027 not yet announced (2026 registration was by form, emailed or delivered to the barn)
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/chastain-horse-park-horseback-basics-summer-camp/
 - Official provider: https://www.chastainhorsepark.org/services-5
 
@@ -409,7 +409,7 @@
 - Hours / location: Hours: not announced yet. Location: 421 DeKalb Industrial Way, Decatur
 - 2027 dates / status: Holiday Camp Dec 21–23 and Dec 28–31, 2026; summer 2027 dates not yet announced
 - Sign-up: Register on the Circus Camp site
-- Checked: 2026-12-16
+- Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/circus-camp-decatur/
 - Official provider: https://www.circuscamp.org/
 
