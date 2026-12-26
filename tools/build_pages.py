@@ -298,7 +298,8 @@ def town_page(t, items, dialog):
             f'{grid(camps)}' + (f'<div class="sec-head lp-sub"><h2>{len(classes)} kids’ classes in {e(town)}</h2><p>Year-round and recurring programs.</p></div>{grid(classes)}' if classes else "") +
             f'<div class="lp-more"><h2>Other towns</h2><div class="chips">{others}<a class="chip" href="/cobb/">All of Cobb County</a></div></div></section>\n')
     if t["slug"] == "roswell-summer-camps": body = body.replace('data-area="Cobb"', 'data-area="North Fulton"')
-    return head(title, desc, url, ld) + body + foot(V, dialog)
+    html = head(title, desc, url, ld) + body + foot(V, dialog)
+    return html.replace('<script src="/app.js" defer></script>', '<script src="/camps.embedded.js" defer></script><script src="/app.js" defer></script>', 1)
 
 def build():
     home = open(f"{R}/index.html").read()

@@ -60,6 +60,9 @@ def nav_html(prefix="", current=None):
         + "</div></nav>"
     )
 
+_ff_sp = __import__("importlib.util").util.spec_from_file_location("filter_flags", f"{R}/tools/filter_flags.py")
+ff = __import__("importlib.util").util.module_from_spec(_ff_sp); _ff_sp.loader.exec_module(ff)
+
 def slugify(name):
     s = name.lower().replace("&", " and ").replace("’", "").replace("'", "")
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
@@ -136,7 +139,7 @@ def card(c, extra=None):
     nt = "".join(f'<p class="lp-note">{e(n)}</p>' for n in notes)
     ck = next((k for k in CAT_KEY_ORDER if k in tags(c)), (tags(c) or [""])[0])
     area = COUNTY[c["county"]] if c["county"] in COUNTY and c["county"] not in ("metro", "day-trip") else ""
-    return (f'<article class="card"><div class="badges">{b}</div><h3><a href="{e(camp_url(c))}">{e(c["name"])}</a></h3><p class="meta">{e(c["category"])} · {e(c["area"])}{cn}</p>{tgs}{flag}{nt}'
+    return (f'<article class="card" data-slug="{e(c.get("slug") or "")}"><div class="badges">{b}</div><h3><a href="{e(camp_url(c))}">{e(c["name"])}</a></h3><p class="meta">{e(c["category"])} · {e(c["area"])}{cn}</p>{tgs}{flag}{nt}'
             f'<dl><dt>Price</dt><dd>{e(c["price_week"])}' + (f' <span class="small">{e(c["price_note"])}</span>' if c["price_note"] else "") +
             f'</dd><dt>Dates</dt><dd>{e(c["dates"])}</dd><dt>Sign-up</dt><dd>{e(c["registration"])}</dd></dl>'
             f'<p class="src"><a href="{e(camp_url(c))}">Full details</a> · <a href="{e(c["source_url"])}" target="_blank" rel="noopener">Provider page ↗</a> <span class="small">checked {e(c["last_checked"])}</span></p>'
@@ -150,6 +153,33 @@ def spring_ok(c):
     txt = c["dates"].lower()
     camp_like = "break" in tags(c) or "school break" in txt or bool(SPRING.search(c["dates"]))
     return is_camp(c) and in_cobb(c) and camp_like and "after" not in tags(c) and "fall break)" not in txt
+def feb_ok(c):
+    """Cobb/metro camps whose provider-published dates or sessions cover February / Winter Break 2027."""
+    return is_camp(c) and in_cobb(c) and ff.covers_february_2027(c)
+def hub_filters_html(items):
+    kinds = {c.get("type") or "camp" for c in items}
+    typ = ""
+    if "camp" in kinds and "class" in kinds:
+        typ = '<label>Type<select id="hub-type"><option value="all">All types</option><option value="camp">Camps</option><option value="class">Classes</option></select></label>'
+    interests = sorted({k for c in items for k in (c.get("interests") or []) if k not in ("free",)})
+    cat = ""
+    if len(interests) > 1:
+        cat = '<label>Category<select id="hub-cat"><option value="all">All categories</option>' + "".join(
+            f'<option value="{e(k)}">{e(LAB.get(k, k))}</option>' for k in interests) + "</select></label>"
+    ages = '<option value="">Any age</option><option value="0">Under 1</option>' + "".join(f'<option value="{i}">{i}</option>' for i in range(1, 19))
+    return (
+        '<!--hub-filters--><form class="filters hub-filters" id="hub-filters" role="search" aria-label="Filter programs on this page" onsubmit="return false">'
+        '<label>Search<input id="hub-q" type="search" placeholder="Name, activity, place…"></label>'
+        f"{typ}{cat}"
+        f'<label>Child’s age<select id="hub-age">{ages}</select></label>'
+        '<label>Sort<select id="hub-sort"><option value="page" selected>Page order</option><option value="name">Name A–Z</option><option value="price">Lowest price</option></select></label>'
+        '<div class="filter-actions"><label class="chk"><input id="hub-open" type="checkbox"> 2027 open now</label>'
+        '<label class="chk"><input id="hub-care" type="checkbox"> Extended care</label>'
+        '<label class="chk"><input id="hub-low" type="checkbox"> Free / low-cost</label>'
+        '<button type="button" id="hub-reset" class="btn ghost sm">Reset</button></div>'
+        f'<p id="hub-count" class="hub-count" aria-live="polite">{len(items)} programs</p>'
+        '</form><p class="empty hub-empty" id="hub-empty" hidden>No programs match. <button type="button" class="btn ghost" id="hub-reset2">Clear filters</button></p><!--/hub-filters-->'
+    )
 def full_day(c):
     if not is_camp(c): return False
     if not (c.get("hours_start") and c.get("hours_end")): return False
@@ -161,6 +191,16 @@ def art_ok(c):
 def free_ok(c): return c["price_low"] == 0 or "free" in tags(c) or "library" in tags(c)
 
 PAGES = [
+  dict(slug="february-break-camps-cobb", search="February break / winter break camps Cobb County",
+       title="February Break Camps in Cobb County (Winter Break 2027) — Atlanta Kids Camps",
+       h1="February break camps in Cobb County",
+       desc="Cobb County February and winter break camps for kids, with each provider's published February 2027 dates (or 'not announced yet'), prices, ages and sign-up details.",
+       intro=("Cobb County schools' 2026–27 calendar marks February 15, 2027 as Presidents' Day (school closed). Many Cobb and metro-wide providers list Winter Break or February Break camps for the week of February 15–19, 2027. "
+              "This page includes only verified Cobb and metro-wide camps whose own pages publish February / winter break 2027 dates. December-only holiday camps are left off."),
+       intro_link=("Cobb schools 2026–27 calendar (PDF)", "https://media.cobbk12.org/media/WWWCobb/medialib/2026-27-year-at-a-glance.59da33112275.pdf"),
+       filter=feb_ok, sort=lambda c: (0 if ff.covers_february_2027(c) else 1, c["name"]), extra=lambda c: [ff.feb_line(c)],
+       directory="cobb/?interest=break#camps", cta=dict(activity="February break camps", cat="break", area="Cobb", seasons="Fall/Winter break"),
+       see_also=("spring-break-camps-cobb", "Spring break camps in Cobb County")),
   dict(slug="spring-break-camps-cobb", search="spring break camps Marietta / Cobb County",
        title="Spring Break Camps in Cobb County & Marietta (2027) — Atlanta Kids Camps",
        h1="Spring break camps in Cobb County & Marietta",
@@ -169,7 +209,8 @@ PAGES = [
               "Where a provider has posted its 2027 spring break week we show it; everyone else is marked “not announced yet”, so you know whom to watch."),
        intro_link=("Cobb schools 2026–27 calendar (PDF)", "https://media.cobbk12.org/media/WWWCobb/medialib/2026-27-year-at-a-glance.59da33112275.pdf"),
        filter=spring_ok, sort=lambda c: (0 if SPRING.search(c["dates"]) else 1, c["name"]), extra=lambda c: [spring_line(c)],
-       directory="cobb/?interest=break#camps", cta=dict(activity="Spring break camps", cat="break", area="Cobb", seasons="Spring break")),
+       directory="cobb/?interest=break#camps", cta=dict(activity="Spring break camps", cat="break", area="Cobb", seasons="Spring break"),
+       see_also=("february-break-camps-cobb", "February break camps in Cobb County")),
   dict(slug="horse-farm-camps-atlanta", search="horse camps / farm camps near Atlanta and Cobb",
        title="Horse & Farm Camps near Atlanta and Cobb County — Atlanta Kids Camps",
        h1="Horse and farm camps near Atlanta",
@@ -265,6 +306,7 @@ def page_html(p, items, items2, dialog):
     ctab = (f'<button type="button" class="btn alert-open" data-activity="{e(cta["activity"])}" data-cat="{e(cta["cat"])}" data-area="{e(cta["area"])}" data-seasons="{e(cta["seasons"])}">'
             f'🔔 Email me when {e(cta["activity"].lower())} sign-ups open</button>')
     intro_link = f' <a href="{e(p["intro_link"][1])}" target="_blank" rel="noopener">{e(p["intro_link"][0])} ↗</a>' if p.get("intro_link") else ""
+    see_also = f' <a class="btn ghost" href="../{p["see_also"][0]}/">{e(p["see_also"][1])}</a>' if p.get("see_also") else ""
     grid2 = ""
     if items2:
         grid2 = (f'<div class="sec-head lp-sub"><h2>{e(p["second"]["h2"])}</h2><p>{len(items2)} programs</p></div>'
@@ -273,11 +315,11 @@ def page_html(p, items, items2, dialog):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(p["title"])}</title><meta name="description" content="{e(p["desc"])}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(p["title"])}"><meta property="og:description" content="{e(p["desc"])}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Atlanta Kids Camps: summer camps 2027 in Atlanta and Cobb"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../og.svg"><link rel="stylesheet" href="../styles.css"><script src="../config.js"></script><script>window.MOGUL_STATS={{endpoint:(window.SITE_CONFIG&&window.SITE_CONFIG.statsEndpoint)||"",site:(window.SITE_CONFIG&&window.SITE_CONFIG.statsSite)||"kids-camps"}};</script><script src="../stats.js" defer></script><script src="../app.js" defer></script><script src="../addcal.js" defer></script><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap nav"><a class="brand" href="../"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#f2a541"/><path d="M5 19 L11 10 L15 15 L18 11 L23 19Z" fill="#1f5f5b"/></svg><span>Atlanta Kids Camps</span></a>
+<link rel="icon" href="../og.svg"><link rel="stylesheet" href="../styles.css"><script src="../config.js"></script><script>window.MOGUL_STATS={{endpoint:(window.SITE_CONFIG&&window.SITE_CONFIG.statsEndpoint)||"",site:(window.SITE_CONFIG&&window.SITE_CONFIG.statsSite)||"kids-camps"}};</script><script src="../stats.js" defer></script><script src="../camps.embedded.js" defer></script><script src="../app.js" defer></script><script src="../addcal.js" defer></script><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap nav"><a class="brand" href="../"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#f2a541"/><path d="M5 19 L11 10 L15 15 L18 11 L23 19Z" fill="#1f5f5b"/></svg><span>Atlanta Kids Camps</span></a>
 {nav_html("../")}</div></header><main id="main">
 <nav class="wrap crumbs" aria-label="Breadcrumb"><a href="../">Home</a> › <span aria-current="page">{e(p["h1"])}</span></nav>
 <section class="hero slim"><div class="wrap"><p class="eyebrow">Popular search</p><h1>{e(p["h1"])}</h1><p class="lede">{e(p["intro"])}{intro_link}</p>
-<p class="lp-actions"><a class="btn ghost" href="../{p["directory"]}">See these in the full directory</a> <a class="btn ghost" href="../planner/">Plan summer weeks in the Planner</a></p></div></section>
+<p class="lp-actions"><a class="btn ghost" href="../{p["directory"]}">See these in the full directory</a> <a class="btn ghost" href="../planner/">Plan summer weeks in the Planner</a>{see_also}</p></div></section>
 <section id="lp-list" class="wrap section"><div class="sec-head"><h2>{len(items)} programs</h2><p>Each card links to the provider’s own page; facts as of the checked date shown.</p></div>
 <div class="act-alert lp-cta"><p><strong>Don’t miss sign-ups.</strong> Get one email when matching registration opens. Change preferences or unsubscribe any time.</p>{ctab}</div>
 <div class="grid lp-grid">{"".join(card(c, p["extra"]) for c in items)}</div>{grid2}

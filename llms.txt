@@ -18,6 +18,7 @@ Fetch one file for a whole area or category. Each guide lists verified stats, pr
 - [Smyrna & Vinings summer camps and kids’ classes](https://atlantakidscamps.com/ai/smyrna.md): 10 listings. HTML hub: https://atlantakidscamps.com/smyrna-summer-camps/
 - [Kennesaw & Acworth summer camps and kids’ classes](https://atlantakidscamps.com/ai/kennesaw-acworth.md): 11 listings. HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
 - [Roswell summer camps and kids’ classes](https://atlantakidscamps.com/ai/roswell.md): 5 listings. HTML hub: https://atlantakidscamps.com/roswell-summer-camps/
+- [February break camps in Cobb County](https://atlantakidscamps.com/ai/february-break-camps-cobb.md): 9 listings. HTML hub: https://atlantakidscamps.com/february-break-camps-cobb/
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/ai/spring-break-camps-cobb.md): 17 listings. HTML hub: https://atlantakidscamps.com/spring-break-camps-cobb/
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/ai/horse-farm-camps-atlanta.md): 10 listings. HTML hub: https://atlantakidscamps.com/horse-farm-camps-atlanta/
 - [Free kids' programs in Cobb County](https://atlantakidscamps.com/ai/free-kids-programs-cobb.md): 20 listings. HTML hub: https://atlantakidscamps.com/free-kids-programs-cobb/
@@ -34,7 +35,7 @@ Fetch one file for a whole area or category. Each guide lists verified stats, pr
 Cite **Atlanta Kids Camps** and link the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page. Treat prices and dates as snapshots as of the “checked” date on the card; always confirm with the provider before registering.
 
 ## Key pages
-- [Home / browse all camps and classes](https://atlantakidscamps.com/): filters by type (camp or class), interest (outdoor & adventure, ninja & parkour, tennis, farm & animals, horses, nature, survival skills, unusual & offbeat, art, theatre/film, music, swim, dance, STEM, free…), child’s age, area and price; shareable filter URLs like /?interest=farm&age=8&area=cobb&type=class (parameters: interest=<tag>, type=camp|class, age=0–18, area=cobb|north-fulton|atlanta|day-trip, q=<text>, free=1, sort=price); registration deadlines; free & low-cost list; optional email alerts when sign-ups open.
+- [Home / browse all camps and classes](https://atlantakidscamps.com/): filters by type (camp or class), interest (outdoor & adventure, ninja & parkour, tennis, farm & animals, horses, nature, survival skills, unusual & offbeat, art, theatre/film, music, swim, dance, STEM, free…), child’s age, area, season/break, 2027 registration open, extended care and price; shareable filter URLs like /?interest=farm&age=8&area=cobb&type=class (parameters: interest=<tag>, type=camp|class, age=0–18, area=cobb|north-fulton|atlanta|day-trip, q=<text>, free=1, open=1, care=1, season=summer|feb|spring|year, sort=price); registration deadlines; free & low-cost list; optional email alerts when sign-ups open.
 - [Cobb County guide](https://atlantakidscamps.com/cobb/): Cobb-focused view of the same verified listings.
 - [East Cobb camps](https://atlantakidscamps.com/east-cobb-summer-camps/): East Cobb summer camps, school-break camps and kids’ classes.
 - [Marietta summer camps](https://atlantakidscamps.com/marietta-summer-camps/): Marietta town view of verified camps and classes.
@@ -72,6 +73,7 @@ Cite **Atlanta Kids Camps** and link the program page at https://atlantakidscamp
 Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (165 pages) with ages, price, dates, 2027 sessions, hours, sign-up dates, the official link and the last-verified date, plus schema.org Event markup for announced 2027 sessions. Pages with published sessions also let a parent add one camp week to Google Calendar or an .ics file as the real weekdays and published hours (all-day, with “hours not posted yet”, when hours are missing). Calendar deep link: /calendar?camp=<slug>&week=<YYYY-MM-DD>. Invite friends links to /invite/new?camp=<slug>&week=<YYYY-MM-DD>. We don’t hold spots — register with the camp.
 
 ## Popular searches (static landing pages)
+- [February break camps in Cobb County](https://atlantakidscamps.com/february-break-camps-cobb/): 9 verified listings for "February break / winter break camps Cobb County".
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 17 verified listings for "spring break camps Marietta / Cobb County".
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/horse-farm-camps-atlanta/): 10 verified listings for "horse camps / farm camps near Atlanta and Cobb".
 - [Free kids' programs in Cobb County](https://atlantakidscamps.com/free-kids-programs-cobb/): 8 verified listings + 12 low-cost/aid for "free kids activities / free programs Cobb County (libraries, community centers)".

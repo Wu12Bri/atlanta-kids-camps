@@ -21,6 +21,8 @@ _sp = importlib.util.spec_from_file_location("build_landing", f"{R}/tools/build_
 bl = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(bl)
 _bp = importlib.util.spec_from_file_location("build_pages", f"{R}/tools/build_pages.py")
 bp = importlib.util.module_from_spec(_bp); _bp.loader.exec_module(bp)
+_ff = importlib.util.spec_from_file_location("filter_flags", f"{R}/tools/filter_flags.py")
+ff = importlib.util.module_from_spec(_ff); _ff.loader.exec_module(ff)
 
 D = json.load(open(f"{R}/data.json")); C = D["camps"]
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
@@ -226,7 +228,7 @@ def table_html(items, listings_where="below"):
     for c in items:
         href = bl.camp_url(c)
         rows.append(
-            "<tr>"
+            f'<tr data-slug="{e(c.get("slug") or "")}">'
             f'<td><a href="{e(href)}">{e(c["name"])}</a></td>'
             f"<td>{e(kind(c))}</td>"
             f"<td>{e(bl.ages_label(c))}</td>"
@@ -496,13 +498,14 @@ def patch_hub(hub):
     s = add_md_link(s, hub["md_href"])
     s = strip_marked(s, "<!--ai-table-->", "<!--/ai-table-->")
     s = strip_marked(s, "<!--ai-faq-->", "<!--/ai-faq-->")
+    s = strip_marked(s, "<!--hub-filters-->", "<!--/hub-filters-->")
     table = table_html(hub["items"], "above" if hub["kind"] == "directory" else "below")
     faq = faq_html(qas)
     if hub["kind"] == "directory":
         # Keep filters near the top of Cobb/classes; table and FAQ follow the listing grid.
         s = insert_before_main_end(s, table + faq)
     else:
-        s = insert_after_hero(s, table)
+        s = insert_after_hero(s, bl.hub_filters_html(hub["items"]) + table)
         s = insert_faq_end(s, faq)
     s = patch_jsonld(s, qas)
     open(path, "w").write(s)
