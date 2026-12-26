@@ -10,7 +10,7 @@ Facts come only from data.json. Anything a provider hasn't published shows as
 "not announced yet". Re-run after any data change:  python3 tools/sync_pages.py
 Also updates sitemap.xml, llms.txt and the homepage "Popular searches" block.
 """
-import json, html, os, re
+import datetime, json, html, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://atlantakidscamps.com"
 D = json.load(open(f"{R}/data.json")); C = D["camps"]
@@ -18,6 +18,42 @@ COUNTY = D["meta"]["county_codes"]; LAB = dict(D["meta"]["interest_tags"]); LAB[
 CAT_KEY_ORDER = ["tennis", "horse", "farm", "survival", "outdoor", "nature", "ninja", "theatre", "music", "art", "stem", "day", "break", "library", "free"]
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 NA = "not announced yet"
+DATES_NOTE = "Dates subject to change — check with the camp."
+
+def dates_payload(c):
+    d = {"dates": c.get("dates") or ""}
+    sess = [{"start": s["start"], "end": s["end"]} for s in (c.get("sessions") or []) if s.get("start") and s.get("end")]
+    if sess:
+        d["sessions"] = sess
+    return d
+
+def dates_attr(c):
+    return e(json.dumps(dates_payload(c), ensure_ascii=False))
+
+def first_upcoming_week(c):
+    today = datetime.date.today().isoformat()
+    starts = [s["start"] for s in (c.get("sessions") or []) if s.get("start") and s.get("end") and s["end"] >= today]
+    return min(starts) if starts else None
+
+def invite_href(c):
+    slug = c.get("slug") or ""
+    href = "/invite/new?camp=" + slug
+    week = first_upcoming_week(c)
+    if week:
+        href += "&week=" + week
+    return href
+
+def save_btn(c, size=""):
+    cls = "btn ghost save-camp" + ((" " + size) if size else "")
+    return (f'<button type="button" class="{cls}" data-camp="{e(c["name"])}" data-slug="{e(c.get("slug") or "")}" '
+            f'data-dates="{dates_attr(c)}" aria-label="Save {e(c["name"])} to my camp calendar">☆ Save</button>')
+
+def invite_link(c, size=""):
+    cls = "btn ghost invite-camp" + ((" " + size) if size else "")
+    return f'<a class="{cls}" href="{e(invite_href(c))}">Invite friends</a>'
+
+def dates_note():
+    return f'<p class="small dates-note">{e(DATES_NOTE)}</p>'
 
 def nav_html(prefix="", current=None):
     """Top nav shared by every page. prefix is '', '../', or '/'.
@@ -143,7 +179,7 @@ def card(c, extra=None):
             f'<dl><dt>Price</dt><dd>{e(c["price_week"])}' + (f' <span class="small">{e(c["price_note"])}</span>' if c["price_note"] else "") +
             f'</dd><dt>Dates</dt><dd>{e(c["dates"])}</dd><dt>Sign-up</dt><dd>{e(c["registration"])}</dd></dl>'
             f'<p class="src"><a href="{e(camp_url(c))}">Full details</a> · <a href="{e(c["source_url"])}" target="_blank" rel="noopener">Provider page ↗</a> <span class="small">checked {e(c["last_checked"])}</span></p>'
-            f'<div class="card-actions"><button type="button" class="btn sm add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button><button type="button" class="btn ghost sm alert-open" data-camp="{e(c["name"])}" data-activity="{e(c["category"])}" data-cat="{e(ck)}" data-area="{e(area)}">🔔 Email me when sign-ups open</button><button type="button" class="btn ghost sm save-camp" data-camp="{e(c["name"])}" aria-label="Save {e(c["name"])} to my camp calendar">☆ Save</button></div></article>')
+            f'<div class="card-actions"><button type="button" class="btn sm add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button><button type="button" class="btn ghost sm alert-open" data-camp="{e(c["name"])}" data-activity="{e(c["category"])}" data-cat="{e(ck)}" data-area="{e(area)}">🔔 Email me when sign-ups open</button>{save_btn(c, "sm")}{invite_link(c, "sm")}</div>{dates_note()}</article>')
 
 # ---------------------------------------------------------------- page definitions
 def has(*ks): return lambda c: bool(set(tags(c)) & set(ks))

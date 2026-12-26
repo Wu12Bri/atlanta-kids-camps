@@ -358,7 +358,7 @@
     var pend = []; try { pend = JSON.parse(ls(PK) || "[]"); } catch (e) {}
     if (!pend.length) return Promise.resolve();
     ls(PK, null);
-    return pend.reduce(function (p, n) { return p.then(function () { return api("/me/camps", { camp: n }); }); }, Promise.resolve()).then(function () { msg("app-msg", "Saved " + pend.join(", ") + "."); });
+    return pend.reduce(function (p, n) { var body = typeof n === "string" ? { camp: n } : n; return p.then(function () { return api("/me/camps", body); }); }, Promise.resolve()).then(function () { msg("app-msg", "Saved " + pend.map(function (n) { return typeof n === "string" ? n : (n && n.camp) || ""; }).filter(Boolean).join(", ") + "."); });
   }
   function flushCalendar() {
     var raw = ls(CALP); if (!raw) return Promise.resolve();
