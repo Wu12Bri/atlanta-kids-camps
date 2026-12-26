@@ -11,6 +11,9 @@ tables, fact-grounded FAQs, Markdown hub guides and llms.txt links to those guid
 import json, html, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(f"{R}/data.json")); C = D["camps"]
+import importlib.util as _ilu
+_ff_sp = _ilu.spec_from_file_location("filter_flags", f"{R}/tools/filter_flags.py")
+_ff = _ilu.module_from_spec(_ff_sp); _ff_sp.loader.exec_module(_ff)
 # "Latest check" is computed from the listings themselves (newest last_checked), never hardcoded.
 V = max(c["last_checked"] for c in C)
 if D["meta"].get("verified_date") != V:
@@ -37,7 +40,7 @@ BASE = "https://atlantakidscamps.com"
 INTERESTS = D["meta"]["interest_tags"]; COUNTY = D["meta"]["county_codes"]
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
-open(f"{R}/camps.embedded.js", "w").write("window.CAMPS=" + json.dumps(C, ensure_ascii=False) + ";")
+open(f"{R}/camps.embedded.js", "w").write("window.CAMPS=" + json.dumps([_ff.stamp(c) for c in C], ensure_ascii=False) + ";")
 
 ORDER = ["outdoor","ninja","tennis","farm","horse","nature","garden","survival","trades","unusual","art","theatre","music","dance","swim","sports","gym","stem","day","break","after","library","free"]
 def filters(home, page="home"):
@@ -46,11 +49,17 @@ def filters(home, page="home"):
     area = ('<label>Area<select id="area"><option value="all">All areas</option>' + "".join(f'<option value="{k}">{e(v)}</option>' for k, v in COUNTY.items() if k != "metro") + '</select></label>') if home else ""
     # "All types" stays short enough that the closed select does not clip to "Camps & clas…".
     typ = "" if page == "classes" else '<label>Type<select id="type"><option value="all">All types</option><option value="camp">Camps</option><option value="class">Classes</option></select></label>\n'
+    season = ('<label>Season / break<select id="season"><option value="all">All seasons</option>'
+              '<option value="summer">Summer 2027</option><option value="feb">February / Winter Break</option>'
+              '<option value="spring">Spring Break</option><option value="year">Year-round / Classes</option></select></label>\n')
     chips = [("outdoor","Outdoor & adventure"),("tennis","Tennis"),("farm","Farm & animals"),("horse","Horses"),("nature","Nature"),("unusual","Unusual & offbeat"),("ninja","Ninja & parkour"),("theatre","Theater"),("art","Art"),("music","Rock band"),("swim","Swim"),("dance","Dance"),("stem","LEGO / STEM"),("free","Free")]
     return ('<form class="filters" id="filters" role="search" aria-label="Filter programs" onsubmit="return false"><label>Search<input id="q" type="search" placeholder="Tennis, farm, swim, Smyrna…"></label>\n'
-            f'{typ}<label>Interest<select id="cat">{opts}</select></label>\n<label>Child’s age<select id="age">{ages}</select></label>\n{area}'
+            f'{typ}<label>Interest<select id="cat">{opts}</select></label>\n<label>Child’s age<select id="age">{ages}</select></label>\n{area}{season}'
             '<label>Sort<select id="sort"><option value="soon" selected>Sign-up date</option><option value="name">Name A–Z</option><option value="price">Lowest price</option></select></label>\n'
-            '<div class="filter-actions"><label class="chk"><input id="low" type="checkbox"> Free / low-cost / aid only</label><button type="button" id="reset" class="btn ghost sm">Reset</button></div></form>\n'
+            '<div class="filter-actions"><label class="chk"><input id="low" type="checkbox"> Free / low-cost / aid only</label>'
+            '<label class="chk"><input id="open" type="checkbox"> 2027 registration open</label>'
+            '<label class="chk"><input id="care" type="checkbox"> Extended care / aftercare</label>'
+            '<button type="button" id="reset" class="btn ghost sm">Reset</button></div></form>\n'
             '<div class="chips" role="group" aria-label="Popular interests">' + "".join(f'<button type="button" class="chip" data-cat="{k}">{e(l)}</button>' for k, l in chips) + '</div>\n')
 
 def itemlist(name, items):
@@ -87,11 +96,11 @@ def card(c, show_county=True):
     cn = f' · <strong>{e(COUNTY.get(c["county"], ""))}</strong>' if show_county and c["county"] in COUNTY else ""
     tags = ('<p class="tags">' + "".join(f'<span class="tag">{e(LAB.get(k, k))}</span>' for k in tg) + '</p>') if tg else ""
     flag = flag_html(c)
-    return (f'<article class="card"><div class="badges">{b}</div><h3><a href="{e(camp_url(c))}">{e(c["name"])}</a></h3><p class="meta">{e(c["category"])} · {e(c["area"])}{cn}</p>{tags}{flag}'
+    return (f'<article class="card" data-slug="{e(c.get("slug") or "")}"><div class="badges">{b}</div><h3><a href="{e(camp_url(c))}">{e(c["name"])}</a></h3><p class="meta">{e(c["category"])} · {e(c["area"])}{cn}</p>{tags}{flag}'
             f'<dl><dt>Price</dt><dd>{e(c["price_week"])}' + (f' <span class="small">{e(c["price_note"])}</span>' if c["price_note"] else "") +
             f'</dd><dt>Dates</dt><dd>{e(c["dates"])}</dd><dt>Sign-up</dt><dd>{e(c["registration"])}</dd></dl>'
             f'<p class="src"><a href="{e(camp_url(c))}">Full details</a> · <a href="{e(c["source_url"])}" target="_blank" rel="noopener">Provider page ↗</a> <span class="small">checked {e(c["last_checked"])}</span></p>'
-            f'<div class="card-actions"><button type="button" class="btn sm add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button></div></article>')
+            f'<div class="card-actions"><button type="button" class="btn sm add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button>{_bl0.save_btn(c, "sm")}{_bl0.invite_link(c, "sm")}</div>{_bl0.dates_note()}</article>')
 def static_grid(items, show_county=True):
     # Server-rendered copy of every listing so crawlers/AI and no-JS readers get full facts; app.js re-renders it with filters.
     # Default order matches app.js sort=soon (upcoming sign-up, then published 2027 sessions, then name).
@@ -257,7 +266,9 @@ p = f"{R}/llms.txt"; s = open(p).read()
 s = re.sub(r'Last verified listings: .*', f'Last verified listings: {V}', s)
 s = re.sub(r'Listing count: .*', f'Listing count: {len(C)} programs (' + str(sum(1 for c in C if c.get("type","camp")!="class")) + ' camps, ' + str(sum(1 for c in C if c.get("type")=="class")) + ' classes; incl. outdoor & adventure, swim lessons, tennis, farm/nature, filmmaking, cooking and free library programs)', s)
 s = re.sub(r'Coverage today: .*', 'Coverage today: Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb programs that publish public pages, and a few north Georgia overnight / day-trip outdoor camps.', s)
-s = s.replace('filters by type, age, price;', 'filters by interest (tennis, farm & animals, horses, nature, art, swim, dance, STEM, free…), child’s age, area and price; shareable filter URLs like /?interest=farm&age=8&area=cobb;')
+s = s.replace('filters by type, age, price;', 'filters by interest (tennis, farm & animals, horses, nature, art, swim, dance, STEM, free…), child’s age, area, season/break, 2027 registration, extended care and price; shareable filter URLs like /?interest=farm&age=8&area=cobb;')
+s = s.replace('filters by type (camp or class), interest (outdoor & adventure, ninja & parkour, tennis, farm & animals, horses, nature, survival skills, unusual & offbeat, art, theatre/film, music, swim, dance, STEM, free…), child’s age, area and price; shareable filter URLs like /?interest=farm&age=8&area=cobb&type=class (parameters: interest=<tag>, type=camp|class, age=0–18, area=cobb|north-fulton|atlanta|day-trip, q=<text>, free=1, sort=price);',
+              'filters by type (camp or class), interest (outdoor & adventure, ninja & parkour, tennis, farm & animals, horses, nature, survival skills, unusual & offbeat, art, theatre/film, music, swim, dance, STEM, free…), child’s age, area, season/break, 2027 registration open, extended care and price; shareable filter URLs like /?interest=farm&age=8&area=cobb&type=class (parameters: interest=<tag>, type=camp|class, age=0–18, area=cobb|north-fulton|atlanta|day-trip, q=<text>, free=1, open=1, care=1, season=summer|feb|spring|year, sort=price);')
 # Do not advertise raw bulk JSON dumps in the AI front door.
 s = re.sub(r'(?m)^- \[Machine-readable listings\]\(https://atlantakidscamps.com/data\.json\):.*\n', '', s)
 s = s.replace(' Machine-readable: https://atlantakidscamps.com/events.json', '')

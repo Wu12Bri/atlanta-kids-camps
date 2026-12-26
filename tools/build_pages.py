@@ -126,6 +126,7 @@ def week_section(c):
         '<button type="button" class="btn sm ghost" id="week-ics">Apple / Outlook (.ics)</button>'
         f'<a class="btn sm ghost" id="week-invite" href="{e(invite)}">Invite friends</a>'
         '</div>'
+        '<p class="small dates-note">Dates subject to change — check with the camp.</p>'
         '<p class="small">We don’t hold spots — register with the camp.</p>'
         f'<script type="application/json" id="week-data">{raw}</script>'
         '</section>'
@@ -228,7 +229,7 @@ def camp_page(c, dialog):
     area_lbl = cl if c["county"] not in ("metro", "day-trip") else ""
     actions = (f'<div class="card-actions"><button type="button" class="btn add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button>'
                f'<button type="button" class="btn alert-open" data-camp="{e(c["name"])}" data-activity="{e(c["category"])}" data-cat="{e(ck)}" data-area="{e(area_lbl)}">🔔 Email me when sign-ups open</button>'
-               f'<button type="button" class="btn ghost save-camp" data-camp="{e(c["name"])}" aria-label="Save {e(c["name"])} to my camp calendar">☆ Save</button></div>')
+               f'{bl.save_btn(c)}{bl.invite_link(c)}</div>{bl.dates_note()}')
     tw = towns_for(c)
     side = ['<aside class="camp-side"><h2>Plan around it</h2><ul>',
             '<li><a href="/planner/">Summer Planner</a>: see which 2027 weeks are still open</li>',
@@ -298,7 +299,8 @@ def town_page(t, items, dialog):
             f'{grid(camps)}' + (f'<div class="sec-head lp-sub"><h2>{len(classes)} kids’ classes in {e(town)}</h2><p>Year-round and recurring programs.</p></div>{grid(classes)}' if classes else "") +
             f'<div class="lp-more"><h2>Other towns</h2><div class="chips">{others}<a class="chip" href="/cobb/">All of Cobb County</a></div></div></section>\n')
     if t["slug"] == "roswell-summer-camps": body = body.replace('data-area="Cobb"', 'data-area="North Fulton"')
-    return head(title, desc, url, ld) + body + foot(V, dialog)
+    html = head(title, desc, url, ld) + body + foot(V, dialog)
+    return html.replace('<script src="/app.js" defer></script>', '<script src="/camps.embedded.js" defer></script><script src="/app.js" defer></script>', 1)
 
 def build():
     home = open(f"{R}/index.html").read()

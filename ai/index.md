@@ -9,6 +9,7 @@ Citation-ready Markdown summaries of each area and category hub. Facts come from
 - [Smyrna & Vinings summer camps and kids’ classes](https://atlantakidscamps.com/ai/smyrna.md): 10 listings. HTML: https://atlantakidscamps.com/smyrna-summer-camps/
 - [Kennesaw & Acworth summer camps and kids’ classes](https://atlantakidscamps.com/ai/kennesaw-acworth.md): 11 listings. HTML: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
 - [Roswell summer camps and kids’ classes](https://atlantakidscamps.com/ai/roswell.md): 5 listings. HTML: https://atlantakidscamps.com/roswell-summer-camps/
+- [February break camps in Cobb County](https://atlantakidscamps.com/ai/february-break-camps-cobb.md): 9 listings. HTML: https://atlantakidscamps.com/february-break-camps-cobb/
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/ai/spring-break-camps-cobb.md): 17 listings. HTML: https://atlantakidscamps.com/spring-break-camps-cobb/
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/ai/horse-farm-camps-atlanta.md): 10 listings. HTML: https://atlantakidscamps.com/horse-farm-camps-atlanta/
 - [Free kids' programs in Cobb County](https://atlantakidscamps.com/ai/free-kids-programs-cobb.md): 20 listings. HTML: https://atlantakidscamps.com/free-kids-programs-cobb/
