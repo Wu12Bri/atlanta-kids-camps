@@ -11,6 +11,7 @@ Facts come only from data.json. Anything a provider hasn't published shows as
 Also updates sitemap.xml, llms.txt and the homepage "Popular searches" block.
 """
 import datetime, json, html, os, re
+from urllib.parse import quote
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://atlantakidscamps.com"
 D = json.load(open(f"{R}/data.json")); C = D["camps"]
@@ -27,8 +28,26 @@ def dates_payload(c):
         d["sessions"] = sess
     return d
 
+def clip_dates(s, n=300):
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    if len(s) <= n:
+        return s
+    cut = s[: n - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-")
+    return (cut or s[: n - 1]) + "…"
+
 def dates_attr(c):
-    return e(json.dumps(dates_payload(c), ensure_ascii=False))
+    return e(clip_dates(c.get("dates") or ""))
+
+def save_href(c):
+    slug = c.get("slug") or ""
+    name = c.get("name") or ""
+    dates = clip_dates(c.get("dates") or "")
+    q = "save=" + quote(slug, safe="")
+    if name:
+        q += "&name=" + quote(name, safe="")
+    if dates:
+        q += "&dates=" + quote(dates, safe="")
+    return "/calendar?" + q
 
 def first_upcoming_week(c):
     today = datetime.date.today().isoformat()
@@ -45,8 +64,8 @@ def invite_href(c):
 
 def save_btn(c, size=""):
     cls = "btn ghost save-camp" + ((" " + size) if size else "")
-    return (f'<button type="button" class="{cls}" data-camp="{e(c["name"])}" data-slug="{e(c.get("slug") or "")}" '
-            f'data-dates="{dates_attr(c)}" aria-label="Save {e(c["name"])} to my camp calendar">☆ Save</button>')
+    return (f'<a class="{cls}" href="{e(save_href(c))}" data-camp="{e(c["name"])}" data-slug="{e(c.get("slug") or "")}" '
+            f'data-dates="{dates_attr(c)}" aria-label="Save {e(c["name"])} to my camp calendar">☆ Save</a>')
 
 def invite_link(c, size=""):
     cls = "btn ghost invite-camp" + ((" " + size) if size else "")
