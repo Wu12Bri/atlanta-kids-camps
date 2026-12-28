@@ -2,18 +2,18 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/unique-camps-atlanta/
-> Last verified listings on this hub: 2026-12-25
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 35 (35 camps, 0 classes)
-- 2027 registration open: 10
+- 2027 registration open: 9
 - 2027 dates or sessions published: 23
 - Numeric starting prices on file: $85 to $945 across 21 listings (14 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
-- [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date now listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
+- [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Cobb 4-H Wilderness Challenge Camp at Wahsega (overnight)](https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/): Published sessions: Jul 12–16, 2027
 - [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
 - [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
@@ -44,9 +44,9 @@
 - Ages: Ages 5–11
 - Price: $185 per week for fall, winter, and spring; $200 per week in summer (daily summer $60). Early drop-off and late pick-up $25 per week each.
 - Hours / location: Camp day 9am–5pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Smyrna (official Smyrna Camp Sparkles page)
-- 2027 dates / status: Winter 2027 registration date now listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- Sign-up: The official Registration FAQ now lists “Winter 2027: Opens 12/16/26”, and the heading on the same page now says “Winter REGISTRATION OPENS December 16th!” (on Dec 15 and Dec 16 the FAQ said 12/4/26 and the heading…
-- Checked: 2026-12-17
+- 2027 dates / status: Winter 2027 registration date listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
+- Sign-up: The official Registration FAQ lists “Winter 2027: Opens 12/16/26”, which is December 16, 2026. Spring 2027 and Summer 2027 are still TBA. The “Register Your Camper - Fall, Winter, Spring” button leads to Sparkles…
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-sparkles-smyrna/
 - Official provider: https://sparklesatlanta.com/smyrna/s-camp-sparkles/
 
@@ -57,7 +57,7 @@
 - Hours / location: Hours: not announced yet. Location: Wahsega 4-H Center, Dahlonega (north Georgia mountains)
 - 2027 dates / status: Published sessions: Jul 12–16, 2027
 - Sign-up: Opens Feb 10, 2027
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/
 - Official provider: https://extension.uga.edu/county-offices/cobb/4-h-youth-development/summer-camp.html
 
@@ -189,7 +189,7 @@
 - Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
 - 2027 dates / status: Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - Sign-up: Members: Jan 5, 2027 at 10 a.m.; general: Jan 19, 2027 at 10 a.m.
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/
 - Official provider: https://chattnaturecenter.org/wp-content/uploads/2026/11/CampK_Summer_2027_Dates-and_Rates.pdf
 
@@ -254,8 +254,8 @@
 - Price: $425/week founding-family price if registered by Dec 31, 2026; $475/week from Jan 1, 2027
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 5pm (2027 hours). Location: Watkinsville (Oconee County), about 1–1.5 hrs east of Atlanta
 - 2027 dates / status: Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
-- Sign-up: Registration is open (official page, checked Fri Dec 18, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027…
-- Checked: 2026-12-18
+- Sign-up: Registration is open (official page, checked Mon Dec 28, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027…
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/
 - Official provider: https://www.georgiabushcraft.com/pages/summer-camp
 
@@ -287,8 +287,8 @@
 - Price: $100/day full day (Dec 21 & Jan 4; aftercare +$35/day); $85/day half day (Dec 22 & Dec 30)
 - Hours / location: Hours as listed in the dates line. Location: Oakhurst Garden, 435 Oakview Rd, Decatur
 - 2027 dates / status: Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5…
-- Sign-up: Registration is open via the “Register your child here” form linked from the official camps page (all four holiday dates selectable as of Fri Dec 18, 2026; 24-camper limit per day, first-come first-served).
-- Checked: 2026-12-18
+- Sign-up: Registration is open via the “Register your child here” form linked from the official camps page. As of Mon Dec 28, 2026 the form still lists all four holiday dates as choices: December 21, 2026; December 22, 2026…
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/wylde-center-holiday-break-day-camp/
 - Official provider: https://www.wyldecenter.org/camps/
 
@@ -418,9 +418,9 @@
 - Ages: The page says the camp is open to skaters of all levels and of all ages.
 - Price: 2027 price not announced (2026 camp was $385 per skater)
 - Hours / location: Hours: not announced yet. Location: Starts and ends at SkateATL Sk8park, 3200 Cumberland Dr, Chamblee, with field trips to other metro parks (the 2026 itinerary included Grant Park, McKoy, Powder Springs, Joyland, Hapeville, Brook Run, and Newnan).
-- 2027 dates / status: 2027 dates not announced yet. The official page now says: “Summer Camp Registration is on hold. New dates…
+- 2027 dates / status: 2027 dates not announced yet. The official page says: “Registration is on hold. New dates and pricing will…
 - Sign-up: Registration is on hold per the official page; parents can join the camp’s own email list there for updates (joining that list does not reserve a spot).
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/skateatl-skateboarding-summer-camp/
 - Official provider: https://www.skateatl.com/summer-camp
 

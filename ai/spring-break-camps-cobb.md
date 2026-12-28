@@ -2,12 +2,12 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/spring-break-camps-cobb/
-> Last verified listings on this hub: 2026-12-25
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 17 (17 camps, 0 classes)
-- 2027 registration open: 5
+- 2027 registration open: 4
 - 2027 dates or sessions published: 12
 - Numeric starting prices on file: $150 to $500 across 12 listings (5 have no numeric starting price)
 
@@ -17,7 +17,7 @@
 - [Marietta Cobb Museum of Art Youth Art Camps](https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-youth-art-camps/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date now listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
+- [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
 - [Cobb PARKS Creative Art Camps](https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/): The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
@@ -77,9 +77,9 @@
 - Ages: Ages 5–11
 - Price: $185 per week for fall, winter, and spring; $200 per week in summer (daily summer $60). Early drop-off and late pick-up $25 per week each.
 - Hours / location: Camp day 9am–5pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Smyrna (official Smyrna Camp Sparkles page)
-- 2027 dates / status: Winter 2027 registration date now listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- Sign-up: The official Registration FAQ now lists “Winter 2027: Opens 12/16/26”, and the heading on the same page now says “Winter REGISTRATION OPENS December 16th!” (on Dec 15 and Dec 16 the FAQ said 12/4/26 and the heading…
-- Checked: 2026-12-17
+- 2027 dates / status: Winter 2027 registration date listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
+- Sign-up: The official Registration FAQ lists “Winter 2027: Opens 12/16/26”, which is December 16, 2026. Spring 2027 and Summer 2027 are still TBA. The “Register Your Camper - Fall, Winter, Spring” button leads to Sparkles…
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-sparkles-smyrna/
 - Official provider: https://sparklesatlanta.com/smyrna/s-camp-sparkles/
 
@@ -112,7 +112,7 @@
 - Hours / location: Hours: not announced yet. Location: Mountain View, Mable House, Sewell Mill (East Cobb), Art Station – Big Shanty
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The songwriting camp card in the guide does not print a registration-open date. Guide…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -123,7 +123,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta, Powder Springs, Austell (Fair Oaks, Fullers, Milford, Ron Anderson, Boots Ward, South Cobb rec centers)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The camp cards in the guide do not print a registration-open date. Guide…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-recreation-center-day-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -178,7 +178,7 @@
 - Hours / location: Hours: not announced yet. Location: Terrell Mill (Marietta), Kennworth, Sweetwater, Lost Mountain
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Through Cobb PARKS online registration
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-tennis-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -189,7 +189,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Through Cobb PARKS online registration
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-unlimited-gymnastics-camp/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 

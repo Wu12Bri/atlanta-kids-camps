@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/theater-camps-atlanta/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -18,7 +18,7 @@
 - [Cobb PARKS Performing Arts Camps (Jennie T. Anderson Theatre)](https://atlantakidscamps.com/camps/cobb-parks-performing-arts-camps-jennie-t-anderson-theatre/): The official Winter 2026/2027 Activity Guide lists Moana Jr. Winter Break Theatre Camp at Sewell Mill…
 - [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
 - [Strand Academy Summer Theatre Camps (Marietta Square)](https://atlantakidscamps.com/camps/strand-academy-summer-theatre-camps-marietta-square/): Published sessions: Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027
-- [Alliance Theatre Drama Camps (Midtown)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-midtown/): 2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6, 2027 (weekly session list still to come)
+- [Alliance Theatre Drama Camps (Midtown)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-midtown/): 2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6. The Midtown overview prints June 1 – August 6…
 - [Camp Flix Filmmaking Camp (Emory)](https://atlantakidscamps.com/camps/camp-flix-filmmaking-camp-emory/): Published sessions: Jun 13–18, 2027; Jun 20–25, 2027; Jul 11–16, 2027
 - [Center for Puppetry Arts Puppet Camp](https://atlantakidscamps.com/camps/center-for-puppetry-arts-puppet-camp/): Published sessions: Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - [MJCCA Day Camps (Dunwoody)](https://atlantakidscamps.com/camps/mjcca-day-camps-dunwoody/): Extra 2027 week added: Aug 16–20, 2027 · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027 (+6 more)
@@ -54,7 +54,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists Moana Jr. Winter Break Theatre Camp at Sewell Mill…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The theatre camp cards in the guide do not print a registration-open date. Guide…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-performing-arts-camps-jennie-t-anderson-theatre/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -76,18 +76,18 @@
 - Hours / location: Hours as listed in the dates line. Location: Earl and Rachel Smith Strand Theatre, 117 North Park Square, Marietta Square
 - 2027 dates / status: Published sessions: Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027
 - Sign-up: Registration opens January 2027 (exact date not announced yet).
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/strand-academy-summer-theatre-camps-marietta-square/
 - Official provider: https://earlsmithstrand.org/strand-academy/
 
 ### Alliance Theatre Drama Camps (Midtown)
 - Type: Camp
 - Ages: Rising K–12 (spring break: rising K–8)
-- Price: $435 per 5-day week; $375 per 4-day week
-- Hours / location: Hours: not announced yet. Location: Woodruff Arts Center, 1280 Peachtree St NE, Midtown Atlanta
-- 2027 dates / status: 2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6, 2027 (weekly session list still to come)
-- Sign-up: Updated on the official drama camps pages: Returning Camper Priority Registration is Tue Jan 12–Mon Jan 18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale Tue Jan 19, 2027…
-- Checked: 2026-12-18
+- Price: $450 per 5-day week; $362 per 4-day week
+- Hours / location: Camp day 8:30am–3:30pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Woodruff Arts Center, 1280 Peachtree St NE, Midtown Atlanta
+- 2027 dates / status: 2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6. The Midtown overview prints June 1 – August 6…
+- Sign-up: Official drama camps pages: Returning Camper Priority Registration is January 12–18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale January 19, 2027 (Early Access Week…
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-midtown/
 - Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-midtown/
 
@@ -120,7 +120,7 @@
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: MJCCA Zaban Park, 5342 Tilly Mill Rd, Dunwoody (some camps at The Weber School, 6751 Roswell Rd NE); camp buses from East Cobb, Alpharetta, Roswell, Brookhaven, Johns Creek and more
 - 2027 dates / status: Extra 2027 week added: Aug 16–20, 2027 · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027 (+6 more)
 - Sign-up: Registration opens Sun Jan 10, 2027 at 10am for returning families and MJCCA members, and Thu Jan 14, 2027 at 10am for everyone (CampInTouch).
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mjcca-day-camps-dunwoody/
 - Official provider: https://www.mjccadaycamps.org/wp-content/uploads/2026/11/SDC27_Catalog_111126_LowResComp.pdf
 

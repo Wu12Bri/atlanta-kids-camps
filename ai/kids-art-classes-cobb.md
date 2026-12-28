@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/kids-art-classes-cobb/
-> Last verified listings on this hub: 2026-12-24
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -35,7 +35,7 @@
 - Hours / location: Hours: not announced yet. Location: 5239 Floyd Road, Mableton, GA 30126
 - 2027 dates / status: Ongoing youth classes for children and teens; see the current catalog or brochure for the open term (no term…
 - Sign-up: The official Winter 2026/2027 Activity Guide lists winter class registration starting Dec. 7, 2026 (end dates vary by class, often through late December or early January). Register through the Cobb PARKS Rec1 catalog…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mable-house-arts-center-youth-classes/
 - Official provider: https://www.cobbcounty.gov/arts-center/youth-classes
 
@@ -46,7 +46,7 @@
 - Hours / location: Hours: not announced yet. Location: 3330 Sandy Plains Rd, Marietta, GA 30066
 - 2027 dates / status: Year-round arts classes, including stained glass, painting, drawing, pottery, dance and drama. Term dates…
 - Sign-up: The official Winter 2026/2027 Activity Guide lists winter class registration starting Dec. 7, 2026 (end dates vary by class, often through late December or early January). Register through the Cobb PARKS Rec1 catalog…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-place-at-mountain-view-arts-classes/
 - Official provider: https://www.cobbcounty.gov/art-place-mountain-view
 
@@ -57,7 +57,7 @@
 - Hours / location: Hours: not announced yet. Location: 2050 Kennesaw Due West Rd, Kennesaw, GA 30152
 - 2027 dates / status: Visual arts classes and workshops during fall, winter and spring. See the current Rec1 catalog for the open…
 - Sign-up: The official Winter 2026/2027 Activity Guide lists winter class registration starting Dec. 7, 2026 (end dates vary by class, often through late December or early January). Register through the Cobb PARKS Rec1 catalog…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-station-big-shanty-youth-and-teen-art-classes/
 - Official provider: https://www.cobbcounty.gov/art-station-big-shanty
 

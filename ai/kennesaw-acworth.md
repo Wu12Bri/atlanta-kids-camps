@@ -2,12 +2,12 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
-> Last verified listings on this hub: 2026-12-25
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 11 (9 camps, 2 classes)
-- 2027 registration open: 5
+- 2027 registration open: 6
 - 2027 dates or sessions published: 9
 - Numeric starting prices on file: $100 to $500 across 7 listings (4 have no numeric starting price)
 
@@ -32,7 +32,7 @@
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Acworth Community Center (Overlook Adventure Camp) and Cauble Park (Lake Acworth Adventure Camp)
 - 2027 dates / status: 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - Sign-up: The official Camp Acworth page (updated Thu Dec 17, 2026) now lists the 2027 session dates and says “Registration opens the first Monday of February for Cobb County residents and the second Monday of February for…
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/
 - Official provider: https://acworth-ga.gov/parks-recreation-and-community-resources/programs-and-camps/camp-acworth/
 
@@ -64,8 +64,8 @@
 - Price: $515 (5-day); $415 (4-day holiday week)
 - Hours / location: Hours: not announced yet. Location: Acworth (5242 Wade Green Rd NW); free bus from Buckhead/Vinings, Roswell/East Cobb, Sandy Springs
 - 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+4 more)
-- Sign-up: JPC Outpost early registration (ages 9–12) closed December 1, 2026. Summer 2027 registration, including JPC Outpost for ages 9 to 12, opens Thursday, January 21, 2027 at noon (provider announcement bar).
-- Checked: 2026-12-17
+- Sign-up: The announcement bar says: “Summer 2027 registration, including JPC Outpost for ages 9 to 12, opens January 21 at noon.” The year 2027 is printed in that sentence. Session cards list 2027 dates. A product note on the…
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/josh-powell-camp-summer-day-camp/
 - Official provider: https://www.joshpowellcamp.com/summer-camp-atlanta
 
@@ -120,7 +120,7 @@
 - Hours / location: Hours: not announced yet. Location: Six tennis centers: Fair Oaks (1460 West Booth Road Ext. SW, Marietta 30008); Harrison (2653 Shallowford Road NE, Marietta 30066); Kennworth (3900 South Main Street NW, Acworth 30101); Lost Mountain (4845 Dallas Highway, Powder Springs 30127); Sweetwater (2447 Clay Road, Austell 30168); Terrell Mill (480 Terrell Mill Road, Marietta 30067)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog. The official Winter 2026/2027 Activity Guide lists winter tennis class session dates; a single registration-open date was not clearly printed on the extracted tennis pages…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/tennis
 
@@ -142,7 +142,7 @@
 - Hours / location: Hours: not announced yet. Location: 2050 Kennesaw Due West Rd, Kennesaw, GA 30152
 - 2027 dates / status: Visual arts classes and workshops during fall, winter and spring. See the current Rec1 catalog for the open…
 - Sign-up: The official Winter 2026/2027 Activity Guide lists winter class registration starting Dec. 7, 2026 (end dates vary by class, often through late December or early January). Register through the Cobb PARKS Rec1 catalog…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-station-big-shanty-youth-and-teen-art-classes/
 - Official provider: https://www.cobbcounty.gov/art-station-big-shanty
 

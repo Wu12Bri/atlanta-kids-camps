@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/art-camps-atlanta/
-> Last verified listings on this hub: 2026-12-25
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -46,7 +46,7 @@
 - Hours / location: Hours: not announced yet. Location: Mountain View, Mable House, Sewell Mill (East Cobb), Art Station – Big Shanty
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The songwriting camp card in the guide does not print a registration-open date. Guide…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -134,7 +134,7 @@
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: In-person at Georgia Tech (museum address listed as 1315 Peachtree Street NE, Atlanta)
 - 2027 dates / status: Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027 (+1 more)
 - Sign-up: Priority registration for MODA members at the Family & Friends level and above opens December 1, 2026. Registration for future members opens January 4, 2027.
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/moda-design-camp-2027/
 - Official provider: https://www.museumofdesign.org/design-camp-27
 

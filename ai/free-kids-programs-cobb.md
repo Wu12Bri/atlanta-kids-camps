@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/free-kids-programs-cobb/
-> Last verified listings on this hub: 2026-12-25
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -104,7 +104,7 @@
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Acworth Community Center (Overlook Adventure Camp) and Cauble Park (Lake Acworth Adventure Camp)
 - 2027 dates / status: 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - Sign-up: The official Camp Acworth page (updated Thu Dec 17, 2026) now lists the 2027 session dates and says “Registration opens the first Monday of February for Cobb County residents and the second Monday of February for…
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/
 - Official provider: https://acworth-ga.gov/parks-recreation-and-community-resources/programs-and-camps/camp-acworth/
 
@@ -148,7 +148,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta, Powder Springs, Austell (Fair Oaks, Fullers, Milford, Ron Anderson, Boots Ward, South Cobb rec centers)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The camp cards in the guide do not print a registration-open date. Guide…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-recreation-center-day-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 

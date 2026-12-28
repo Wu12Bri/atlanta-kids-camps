@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/horse-farm-camps-atlanta/
-> Last verified listings on this hub: 2026-12-25
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -40,7 +40,7 @@
 - Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
 - 2027 dates / status: Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - Sign-up: Members: opens Tue Jan 5, 2027 at 10 a.m. General: opens Tue Jan 19, 2027 at 10 a.m.
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/
 - Official provider: https://chattnaturecenter.org/education/camp/summer-camp/
 
@@ -84,7 +84,7 @@
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Grant Park, Atlanta (Education Conservation Gate, Cherokee Ave lot)
 - 2027 dates / status: Published sessions: Jun 1 – Jul 30, 2027
 - Sign-up: Opens Fri Jan 22, 2027 (Zoo Atlanta camp page)
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/
 - Official provider: https://zooatlanta.org/program/summer-camp/
 

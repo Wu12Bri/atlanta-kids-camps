@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/tennis-camps-atlanta/
-> Last verified listings on this hub: 2026-12-25
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -28,7 +28,7 @@
 - Hours / location: Hours: not announced yet. Location: Six tennis centers: Fair Oaks (1460 West Booth Road Ext. SW, Marietta 30008); Harrison (2653 Shallowford Road NE, Marietta 30066); Kennworth (3900 South Main Street NW, Acworth 30101); Lost Mountain (4845 Dallas Highway, Powder Springs 30127); Sweetwater (2447 Clay Road, Austell 30168); Terrell Mill (480 Terrell Mill Road, Marietta 30067)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog. The official Winter 2026/2027 Activity Guide lists winter tennis class session dates; a single registration-open date was not clearly printed on the extracted tennis pages…
-- Checked: 2026-12-17
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/tennis
 
@@ -39,7 +39,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Metro Atlanta (teams play at member facilities)
 - 2027 dates / status: Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
 - Sign-up: Spring 2027 roster registration Jan 1 – Jan 26, 2027; late roster deadline Jan 29
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/
 - Official provider: https://www.altatennis.org/PlayersAndLeagues/League.aspx?league=Junior+Girls
 
@@ -94,7 +94,7 @@
 - Hours / location: Hours: not announced yet. Location: Terrell Mill (Marietta), Kennworth, Sweetwater, Lost Mountain
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Through Cobb PARKS online registration
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-tennis-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 

@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-25",
+  "verified_date": "2026-12-28",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -52,7 +52,7 @@
    "dates": "The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball Training Camp at Milford Recreation Center, ages 7–12, Dec. 21–23, 2026 (activity code 58590); Holiday Break Camp at Boots Ward Recreation Center, ages 6–12, Dec. 21–31, 2026 (activity code 57912); and Kidokinetics Sportsplay Camp at Fullers Recreation Center, ages 6–12, Feb. 15–19, 2027 (activity code 58847). Summer 2027 registration dates are not yet announced on the county camp page.",
    "registration": "Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The camp cards in the guide do not print a registration-open date. Guide: https://assets.cobbcounty.gov/files/2026-12/Winter%202026_2027%20ActivityGuide.pdf (announced in https://www.cobbcounty.gov/news/find-your-winter-fun).",
    "source_url": "https://www.cobbcounty.gov/parks/programs/school-break-camps",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": true,
    "status_flag": null,
    "county": "cobb",
@@ -86,7 +86,7 @@
    "dates": "The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House Arts Center, ages 6–14, Feb. 15–19, 2027 (activity codes 58111, 58112). School-break and summer art camps are also offered at Cobb art centers; 2027 summer session dates are not posted on the county camp page.",
    "registration": "Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The songwriting camp card in the guide does not print a registration-open date. Guide: https://assets.cobbcounty.gov/files/2026-12/Winter%202026_2027%20ActivityGuide.pdf",
    "source_url": "https://www.cobbcounty.gov/parks/programs/school-break-camps",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -120,7 +120,7 @@
    "dates": "The official Winter 2026/2027 Activity Guide lists Moana Jr. Winter Break Theatre Camp at Sewell Mill Cultural Center, ages 9–12, Feb. 6–20, 2027 (activity code 56436), and POP STARS LIVE! Youth Theater Camp at Mable House Arts Center, ages 5–12, Feb. 15–19, 2027 (activity code 58236). Performing arts camps are also offered at Jennie T. Anderson Theatre; 2027 summer session dates are not posted on the county camp page.",
    "registration": "Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The theatre camp cards in the guide do not print a registration-open date. Guide: https://assets.cobbcounty.gov/files/2026-12/Winter%202026_2027%20ActivityGuide.pdf",
    "source_url": "https://www.cobbcounty.gov/parks/programs/school-break-camps",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -153,7 +153,7 @@
    "dates": "School breaks and summer",
    "registration": "Through Cobb PARKS online registration",
    "source_url": "https://www.cobbcounty.gov/parks/programs/school-break-camps",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -187,7 +187,7 @@
    "dates": "School breaks and summer",
    "registration": "Through Cobb PARKS online registration",
    "source_url": "https://www.cobbcounty.gov/parks/programs/school-break-camps",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -221,7 +221,7 @@
    "dates": "Seasonal short weeks",
    "registration": "Through Cobb PARKS online registration",
    "source_url": "https://www.cobbcounty.gov/parks/programs/school-break-camps",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -839,11 +839,11 @@
    "ages": "Classic 5–9; Outpost 9–12",
    "price_week": "$515 (5-day); $415 (4-day holiday week)",
    "price_low": 415,
-   "price_note": "Bus included; extended care $30/day. Page still shows a leftover 2026 'registration is now open' heading alongside 2027 sessions.",
+   "price_note": "Bus included in the published session price; extended care $30/day. Page still shows a leftover 2026 'registration is now open' heading alongside 2027 sessions. Session registration steps also say “Bus is $10/day,” while the pricing section and FAQ say bus service is included.",
    "dates": "Summer 2027: ten sessions June 1–Aug 6 (Session 1 June 1–4 and Session 6 July 6–9 are 4-day weeks)",
-   "registration": "JPC Outpost early registration (ages 9–12) closed December 1, 2026. Summer 2027 registration, including JPC Outpost for ages 9 to 12, opens Thursday, January 21, 2027 at noon (provider announcement bar).",
+   "registration": "The announcement bar says: “Summer 2027 registration, including JPC Outpost for ages 9 to 12, opens January 21 at noon.” The year 2027 is printed in that sentence. Session cards list 2027 dates. A product note on the page says “Outpost Registration open Nov 10th at noon! Classic open January 21st at noon!” and does not print a year for Nov 10. The earlier note that Outpost early registration closed December 1, 2026 is no longer on the page (checked Mon Dec 28, 2026).",
    "source_url": "https://www.joshpowellcamp.com/summer-camp-atlanta",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -904,10 +904,6 @@
    "overnight": false,
    "reg_dates": [
     {
-     "date": "2026-12-01",
-     "label": "Outpost early registration closed"
-    },
-    {
      "date": "2027-01-21",
      "label": "Summer 2027 registration for all campers opens (noon)"
     }
@@ -927,7 +923,7 @@
    "dates": "Emory listed May 31–July 23; Georgia Tech listed June 7–July 23 (official Georgia Tech location page).",
    "registration": "Summer 2027 registration is open for Emory and for Georgia Tech (iD Tech homepage and the official Georgia Tech location page, https://www.idtech.com/locations/georgia-summer-camps/georgia-tech).",
    "source_url": "https://www.idtech.com/",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -957,10 +953,10 @@
    "price_week": "$330 members / $380 non-members per week (2027 spring break and summer)",
    "price_low": 330,
    "price_note": "2027 Spring Break Camp and 2027 Summer Camps: $330 for members, $380 for non-members per week. Extended care (as early as 8:15 a.m., as late as 5:30 p.m.) $100 for the week. All registrations include a $50 non-refundable fee. Spring break themes: Grossology, Science Circus, Amazing Animals, Colorful Chemistry, Out of This World. Summer themes: Time Trekkers, Sink or STEM, Brain Games, Animal Kingdom, Art Attack. Contact Camps@FernbankMuseum.org or 404.929.6311.",
-   "dates": "2026 Winter Break Camp: December 21–24, 2026 and December 28–30, 2026 (sold out). 2027 Spring Break Camp: April 5–9, 2027, Monday–Friday 9:00 a.m.–4:00 p.m. 2027 Summer Camps: June 7 – July 30, 2027, week-long day-camp sessions, Monday–Friday 9 a.m.–4 p.m. (the 2027 spring break and summer information is newly posted on the official camps page and its linked 2027 spring break and summer camp pages; checked Thu Dec 17, 2026).",
-   "registration": "The official camps page still marks the 2026 Winter Break Camp “SOLD OUT” (sessions December 21–24, 2026 and December 28–30, 2026). Winter break registration had opened Tue Nov 3, 2026 at 12 p.m. The page had said “2027 Camps Coming soon! Look out for more information on Tuesday, December 15, 2026.” It now lists “2027 Spring Break Camp April 5 – 9, 2027” and “2027 Summer Camps”, which still says “Coming soon! Look out for more information on 12/15.” but now also gives June 7 – July 30, 2027 (on Dec 16 the page said only “2027 Camps Coming soon!”). Fernbank's 2027 Spring Break Camp page says registration opens on January 12 at 12 p.m. EST, and prints the year as 2026 (the year is printed that way on the page; January 12, 2027 is the Tuesday that matches the weekday printed there). Spring break cost: $330 members, $380 non-members; extended care (from 8:15 a.m., until 5:30 p.m.) $100 for the week. Fernbank's 2027 Summer Camps page says registration opens for members on Tuesday, Jan. 12, 2027 at 12:00 noon EST, and for nonmembers on Tuesday, Jan. 19, 2027 at 12:00 noon EST; cost $330 members, $380 nonmembers; extended care $100 for the week. Registration is on Fernbank's CampSite pages: https://fernbank.campmanagement.com/enroll (new account) and https://fernbank.campmanagement.com/campers (login). Details: https://www.fernbankmuseum.org/learn/community-programs/fernbank-camps/spring-break-camp/ and https://www.fernbankmuseum.org/learn/community-programs/fernbank-camps/summer-camp/ (checked Thu Dec 17, 2026).",
+   "dates": "2026 Winter Break Camp: December 21–24, 2026 and December 28–30, 2026 (sold out; the camps page prints the second session as December 28-30 without repeating the year). 2027 Spring Break Camp: April 5–9, 2027, Monday–Friday 9:00 a.m.–4:00 p.m. 2027 Summer Camps: June 7 – July 30, 2027, week-long day-camp sessions, Monday–Friday 9 a.m.–4 p.m. (checked Mon Dec 28, 2026).",
+   "registration": "The official camps page still marks the 2026 Winter Break Camp “SOLD OUT” (sessions December 21–24, 2026 and December 28-30). Winter break registration had opened Nov 3, 2026 at 12 p.m. The page had said more information on 2027 camps would come December 15, 2026. It still lists “2027 Spring Break Camp April 5 – 9, 2027” and “2027 Summer Camps”, which still says “Coming soon! Look out for more information on 12/15.” and also gives June 7 – July 30, 2027. Fernbank's 2027 Spring Break Camp page says registration opens January 12 at 12 p.m. EST, and prints the year as 2026 (the year is printed that way on the page). Spring break cost: $330 members, $380 non-members; extended care (from 8:15 a.m., until 5:30 p.m.) $100 for the week. Fernbank's 2027 Summer Camps page says registration opens for members on Tuesday, Jan. 12, 2027 at 12:00 noon EST, and for nonmembers on Tuesday, Jan. 19, 2027 at 12:00 noon EST; cost $330 members, $380 nonmembers; extended care $100 for the week. Registration is on Fernbank's CampSite pages: https://fernbank.campmanagement.com/enroll (new account) and https://fernbank.campmanagement.com/campers (login). Details: https://www.fernbankmuseum.org/learn/community-programs/fernbank-camps/spring-break-camp/ and https://www.fernbankmuseum.org/learn/community-programs/fernbank-camps/summer-camp/ (checked Mon Dec 28, 2026).",
    "source_url": "https://www.fernbankmuseum.org/camps",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": "2027 spring break dates posted; 2027 summer dates and registration dates posted",
    "county": "atlanta",
@@ -1119,7 +1115,7 @@
    "dates": "Summer 2027 weeks June 1–July 30 (nine one-week sessions; July 6–9 is a 4-day week)",
    "registration": "Opens Fri Jan 22, 2027 (Zoo Atlanta camp page)",
    "source_url": "https://zooatlanta.org/program/summer-camp/",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -1198,7 +1194,7 @@
    "dates": "Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May 1 and 8",
    "registration": "Spring 2027 roster registration Jan 1 – Jan 26, 2027; late roster deadline Jan 29",
    "source_url": "https://www.altatennis.org/PlayersAndLeagues/League.aspx?league=Junior+Girls",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "metro",
@@ -1352,7 +1348,7 @@
    "dates": "Summer 2027: Tue June 1 – Fri July 30, 2027",
    "registration": "Members: opens Tue Jan 5, 2027 at 10 a.m. General: opens Tue Jan 19, 2027 at 10 a.m.",
    "source_url": "https://chattnaturecenter.org/education/camp/summer-camp/",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": "Last season (2026): several sessions went to waitlist",
    "county": "north-fulton",
@@ -1401,7 +1397,7 @@
    "dates": "Summer 2027 weeks between June 1 and July 30, 2027 (see Sessions, Rates and Dates)",
    "registration": "Members: Jan 5, 2027 at 10 a.m.; general: Jan 19, 2027 at 10 a.m.",
    "source_url": "https://chattnaturecenter.org/wp-content/uploads/2026/11/CampK_Summer_2027_Dates-and_Rates.pdf",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": "Last season (2026): Survival weeks went to waitlist",
    "county": "north-fulton",
@@ -1481,15 +1477,15 @@
    "area": "Dunwoody Park (5343 Roberts Dr); ages 9–13 at Island Ford (Chattahoochee NRA)",
    "category": "Nature day camp (creek days, hiking; canoeing for 9–13)",
    "ages": "4–13 (half day for 4-year-olds)",
-   "price_week": "$400 full day / $280 half day per 5-day week; $320 / $224 for 4-day weeks (June 1–4 & July 6–9)",
+   "price_week": "$400 full day / $280 half day per 5-day week at Dunwoody Park; $320 / $224 for 4-day weeks (June 1–4 & July 6–9). Island Ford (ages 9–13): $440 per week.",
    "price_low": 224,
-   "price_note": "Members get 10% off. Full-day (rising K–5th) runs 9:30 a.m.–3:30 p.m.; half-day (age 4) runs 9:30 a.m.–1:00 p.m. Early drop-off $65 ($52 for 4-day) and late pickup $115 ($92 for 4-day). Confirm 2027 rates when registration opens.",
-   "dates": "Summer 2027 themes and dates: not yet posted (2026 themes shown)",
-   "registration": "2027 summer registration opens Mon Feb 1, 2027",
+   "price_note": "Members get 10% off. Dunwoody Park full-day (rising K–5th) runs 9:30 a.m.–3:30 p.m.; half-day (age 4) runs 9:30 a.m.–1:00 p.m. Early drop-off $65 ($52 for 4-day) and late pickup $115 ($92 for 4-day) for full-day campers. Island Ford camps run 9:00 a.m.–4:00 p.m. with no before or after care; the Island Ford page lists $440 per week. Rates currently posted on the official summer camp and Island Ford pages.",
+   "dates": "Summer 2027 themes and dates are posted. Dunwoody Park: June 1–4 Up in the Air (4-day); June 7–11 Creek Week I; June 14–18 Insect Investigation; June 21–25 Ooey Gooey Science; June 28–July 2 Creek Week II; July 6–9 Nocturnal Nature (4-day); July 12–16 Claws, Paws & Jaws; July 19–23 Reptile Roundup; July 26–30 Creek Week III; August 2–6 Frogs and Bogs (2 full day / 3 half day classes); August 9–13 Where the Wild Things Are (half day only); August 16–20 Bugs and Butterflies (half day only). Island Ford (ages 9–13): June 7–11 Junior Ranger; June 14–18 Wind & Water; June 21–25 Predator, Prey and Decay; June 28–July 2 Outdoor Adventures; July 6–9 Up the Creak (4-day); July 12–16 Let’s Hear it for Herps! and Hunters & Gatherers. Official PDFs: https://dunwoodynature.org/wp-content/uploads/DNC_SummerCamp2027.pdf and https://dunwoodynature.org/wp-content/uploads/DNC_IslandFord2027.pdf (checked Mon Dec 28, 2026).",
+   "registration": "2027 summer registration opens February 1, 2027 (official summer camp page and Island Ford 2027 page). The year is printed on those pages.",
    "source_url": "https://dunwoodynature.org/education/summer-camp/",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
-   "status_flag": null,
+   "status_flag": "2027 summer themes and dates posted",
    "county": "atlanta",
    "interests": [
     "nature"
@@ -1501,7 +1497,56 @@
    "before_care": null,
    "after_care": null,
    "hours_year": null,
-   "sessions": null,
+   "sessions": [
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-04"
+    },
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-18"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    },
+    {
+     "start": "2027-07-06",
+     "end": "2027-07-09"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-23"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    },
+    {
+     "start": "2027-08-02",
+     "end": "2027-08-06"
+    },
+    {
+     "start": "2027-08-09",
+     "end": "2027-08-13"
+    },
+    {
+     "start": "2027-08-16",
+     "end": "2027-08-20"
+    }
+   ],
    "summer": true,
    "overnight": false,
    "reg_dates": [
@@ -1557,9 +1602,9 @@
    "price_low": 85,
    "price_note": "Rates from the official Holiday Break registration form (the separate event listing prints $125; confirm at checkout). 24-camper limit per day (12-camper minimum). Snacks provided; send a packed lunch and labeled water bottle. Optional aftercare 3–5 p.m. ($35/day) is listed for December 21 and January 4. Wylde Center also runs summer garden camps (2027 summer dates not yet posted).",
    "dates": "Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5 p.m.); December 22, 2026, 8:30 a.m.–1 p.m.; December 30, 2026, 8:30 a.m.–1 p.m.; January 4, 2027, 8:30 a.m.–3 p.m. (optional aftercare 3–5 p.m.).",
-   "registration": "Registration is open via the “Register your child here” form linked from the official camps page (all four holiday dates selectable as of Fri Dec 18, 2026; 24-camper limit per day, first-come first-served).",
+   "registration": "Registration is open via the “Register your child here” form linked from the official camps page. As of Mon Dec 28, 2026 the form still lists all four holiday dates as choices: December 21, 2026; December 22, 2026; December 30, 2026; and January 4, 2027. The form description prints the January full day as January 4, 2026 (the year is printed that way on the form), while the date choices print January 4, 2027. December 21 and December 22 have already passed as of this check. 24-camper limit per day, first-come first-served. Form: https://docs.google.com/forms/d/e/1FAIpQLSchvRPNuNUo5qZzLNsBoBHFnFNxNf7sva7osU-K9d3X2IuYUw/viewform",
    "source_url": "https://www.wyldecenter.org/camps/",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -1750,10 +1795,10 @@
    "price_week": "$150/week Cobb residents; $175/week non-Cobb",
    "price_low": 150,
    "price_note": "Cobb County residents $150 per week ($125 camp program fee + $25 non-refundable camp deposit); non-Cobb County residents $175 per week (adds a $25 non-resident fee). Includes before care (7:30–9:00 a.m.), after care (4:00–6:00 p.m.), field trips, a camp t-shirt and supplies. Week 1 (listed as June 01 – June 04 in the session list) must be paid in full at registration.",
-   "dates": "Summer 2027, eight one-week sessions at both Overlook Adventure Camp (Acworth Community Center) and Lake Acworth Adventure Camp (Cauble Park): Week 1 June 01–June 04; Week 2 June 07–June 11; Week 3 June 14–June 17 (no camp Friday, June 18); Week 4 June 21–June 25; Week 5 June 28–July 02; Week 6 July 12–July 16; Week 7 July 19–July 23; Week 8 July 26–July 30. No camp May 24–28, May 31 (Memorial Day) or July 5–9. Drop-off 7:30–9:00 a.m., camp activities 9:00 a.m.–4:00 p.m., pick-up 4:00–6:00 p.m. Ages 6–14 (by Sept. 1, 2027), rising 1st–8th grade. The official page was updated Thu Dec 17, 2026; its program overview still says campers must turn 6 before September 1, 2026 (checked Fri Dec 18, 2026).",
-   "registration": "The official Camp Acworth page (updated Thu Dec 17, 2026) now lists the 2027 session dates and says “Registration opens the first Monday of February for Cobb County residents and the second Monday of February for non-Cobb County residents.” No calendar date or year is printed for registration; the page previously gave the 2026 dates (Monday, February 2nd for Cobb County residents and Monday, February 9th for non-Cobb County residents). It also says the Summer Camp Parent Orientation will be held on the last Thursday of May. Registration is through the Acworth Rec1 portal: https://secure.rec1.com/GA/acworth-parks-recreation/catalog (checked Fri Dec 18, 2026).",
+   "dates": "Summer 2027, eight one-week sessions at both Overlook Adventure Camp (Acworth Community Center) and Lake Acworth Adventure Camp (Cauble Park): Week 1 June 01–June 04; Week 2 June 07–June 11; Week 3 June 14–June 17 (no camp Friday, June 18); Week 4 June 21–June 25; Week 5 June 28–July 02; Week 6 July 12–July 16; Week 7 July 19–July 23; Week 8 July 26–July 30. No camp May 24–28, May 31 (Memorial Day) or July 5–9. Drop-off 7:30–9:00 a.m., camp activities 9:00 a.m.–4:00 p.m., pick-up 4:00–6:00 p.m. Ages 6–14 (by Sept. 1, 2027), rising 1st–8th grade. The official page was updated Thu Dec 17, 2026; its program overview still says campers must turn 6 before September 1, 2026 (checked Mon Dec 28, 2026).",
+   "registration": "The official Camp Acworth page (updated Thu Dec 17, 2026) now lists the 2027 session dates and says “Registration opens the first Monday of February for Cobb County residents and the second Monday of February for non-Cobb County residents.” No calendar date or year is printed for registration; the page previously gave the 2026 dates (Monday, February 2nd for Cobb County residents and Monday, February 9th for non-Cobb County residents). It also says the Summer Camp Parent Orientation will be held on the last Thursday of May. Registration is through the Acworth Rec1 portal: https://secure.rec1.com/GA/acworth-parks-recreation/catalog (checked Mon Dec 28, 2026).",
    "source_url": "https://acworth-ga.gov/parks-recreation-and-community-resources/programs-and-camps/camp-acworth/",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": true,
    "status_flag": "2027 summer session dates posted",
    "county": "cobb",
@@ -1915,7 +1960,7 @@
   },
   {
    "status_flag": null,
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "hours_start": "09:00",
    "hours_end": "16:00",
@@ -1951,7 +1996,7 @@
    "price_low": 425,
    "price_note": "Extended care 8–9 a.m. and 4–5 p.m., $75/week or $10/day. Firecraft, shelters, safe knife use, tracking, map & compass. 32 spots per week.",
    "dates": "2027: June 14–18, June 21–25, June 28–July 2, July 12–16 (off July 4 week); 9 a.m.–4 p.m.",
-   "registration": "Registration is open (official page, checked Fri Dec 18, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027 can switch weeks for free, or cancel, under the terms on the official page.",
+   "registration": "Registration is open (official page, checked Mon Dec 28, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027 can switch weeks for free, or cancel, under the terms on the official page.",
    "source_url": "https://www.georgiabushcraft.com/pages/summer-camp",
    "county": "day-trip",
    "interests": [
@@ -1974,7 +2019,7 @@
   },
   {
    "status_flag": null,
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "hours_start": null,
    "hours_end": null,
@@ -2760,13 +2805,13 @@
    "area": "Woodruff Arts Center, 1280 Peachtree St NE, Midtown Atlanta",
    "category": "Theater, musical theater & acting camp",
    "ages": "Rising K–12 (spring break: rising K–8)",
-   "price_week": "$435 per 5-day week; $375 per 4-day week",
-   "price_low": 375,
-   "price_note": "Tuition from Alliance camp class pages; $25 late fee within 7 days of start; max 16 per camp. Camps include acting, musical theater, camera acting, creative drama and design.",
-   "dates": "2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6, 2027 (weekly session list still to come)",
-   "registration": "Updated on the official drama camps pages: Returning Camper Priority Registration is Tue Jan 12–Mon Jan 18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale Tue Jan 19, 2027 (Early Access Week Jan 19–25); One Day Sale is Tue Jan 26, 2027 at 9am. These replace the previously posted on-sale date of Wed Jan 13, 2027 and One Day Sale of Wed Jan 20, 2027 (official Midtown drama camps page, checked Fri Dec 18, 2026).",
+   "price_week": "$450 per 5-day week; $362 per 4-day week",
+   "price_low": 362,
+   "price_note": "Tuition from the official Midtown acting camp class page (rising grades 3–4): 1 week, 5-day $450; 1 week, 4-day $362. Woodruff Arts Center camps that include a show ticket incur an additional $10 fee; the class page says in summer 2027, Weeks 1–3 (June 1–18) include a show ticket. Late registration: $25 within 30 days of start, $40 within 7 days. Max 16 per camp. Aftercare $25 per day until 6 PM. Drop-off 8:00–8:20 a.m.; pick-up 3:40–4:00 p.m.",
+   "dates": "2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6. The Midtown overview prints June 1 – August 6 without a year on that heading; the acting class page says summer 2027 Weeks 1–3 are June 1–18. The class page also lists theme weeks June 7–11, June 14–18, June 21–25, June 28–July 2, July 5–9, July 12–16, July 19–23, July 26–30, and August 2–6, without printing a year beside those theme dates. Daily schedule on the class page: drop-off 8:00–8:20 a.m., camp sessions 8:30 a.m.–3:30 p.m., pick-up 3:40–4:00 p.m.",
+   "registration": "Official drama camps pages: Returning Camper Priority Registration is January 12–18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale January 19, 2027 (Early Access Week January 19–25); One Day Sale is January 26, 2027 at 9am. Class pages currently say there are no sessions available at this time (official Midtown drama camps page and acting class page, checked Mon Dec 28, 2026).",
    "source_url": "https://www.alliancetheatre.org/classes/drama-camps/theater-camps-midtown/",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -2777,22 +2822,22 @@
    ],
    "age_min": 5,
    "age_max": 18,
-   "hours_start": null,
-   "hours_end": null,
-   "before_care": null,
-   "after_care": null,
-   "hours_year": null,
+   "hours_start": "08:30",
+   "hours_end": "15:30",
+   "before_care": "08:00",
+   "after_care": "18:00",
+   "hours_year": 2027,
    "sessions": null,
    "summer": true,
    "overnight": false,
    "reg_dates": [
     {
      "date": "2027-01-12",
-     "label": "Returning Camper Priority Registration starts (through Mon Jan 18)"
+     "label": "Returning Camper Priority Registration starts (through January 18)"
     },
     {
      "date": "2027-01-19",
-     "label": "On sale (Early Access Week Jan 19–25)"
+     "label": "On sale (Early Access Week January 19–25)"
     },
     {
      "date": "2027-01-26",
@@ -3230,7 +3275,7 @@
      "label": "Winter 2026/2027 class registration begins (windows vary by class; see the official activity guide)"
     }
    ],
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "type": "class",
    "name": "The Art Place at Mountain View Arts Classes",
@@ -3270,7 +3315,7 @@
      "label": "Winter 2026/2027 class registration begins (windows vary by class; see the official activity guide)"
     }
    ],
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "type": "class",
    "name": "Mable House Arts Center Youth Classes",
@@ -3308,7 +3353,7 @@
      "label": "Winter 2026/2027 class registration begins (windows vary by class; see the official activity guide)"
     }
    ],
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "type": "class",
    "name": "The Art Station – Big Shanty Youth & Teen Art Classes",
@@ -3408,7 +3453,7 @@
    "summer": false,
    "overnight": false,
    "reg_dates": null,
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "type": "class",
    "name": "Cobb PARKS Youth Tennis Lessons & Clinics",
@@ -3481,7 +3526,7 @@
      "label": "Winter 2026/2027 class registration begins (windows vary by class; see the official activity guide)"
     }
    ],
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "type": "class",
    "name": "Cobb PARKS Recreation Center Youth & Homeschool Classes",
@@ -4324,7 +4369,7 @@
    "dates": "Summer 2027, Monday–Friday 9:00am–4:00pm (drop-off 8:45–9:00am; pickup 4:00–4:20pm). Weeks listed include June 7–11, June 14–18, June 21–25, June 28–July 2, July 12–16, July 19–23, and July 26–30, 2027 (themes vary by grade band; high-school architecture weeks include June 28–July 2, 2027).",
    "registration": "Priority registration for MODA members at the Family & Friends level and above opens December 1, 2026. Registration for future members opens January 4, 2027.",
    "source_url": "https://www.museumofdesign.org/design-camp-27",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -4747,10 +4792,10 @@
    "price_week": "2027 price not announced (2026 camp was $385 per skater)",
    "price_low": null,
    "price_note": "$385 per skater was listed for the 2026 camp. No 2027 price is posted. Hours on the 2026 itinerary were roughly 9:30am check-in to 3:30pm pickup.",
-   "dates": "2027 dates not announced yet. The official page now says: “Summer Camp Registration is on hold. New dates and pricing will be announced when camp returns.” (checked Fri Dec 18, 2026; the 2026 week-by-week calendar has been removed).",
+   "dates": "2027 dates not announced yet. The official page says: “Registration is on hold. New dates and pricing will be announced when camp returns.” (checked Mon Dec 28, 2026).",
    "registration": "Registration is on hold per the official page; parents can join the camp’s own email list there for updates (joining that list does not reserve a spot).",
    "source_url": "https://www.skateatl.com/summer-camp",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": "2027 dates not announced yet",
    "county": "atlanta",
@@ -4890,9 +4935,9 @@
    "price_low": 150,
    "price_note": "Official Winter & Spring 2027 prices (eight-week sessions, supplies included): $150 for Beginner Pottery and Mixed Media classes; $215 for Intermediate Pottery (Wednesday 7:00–8:30 p.m.).",
    "dates": "Winter 2027 classes begin the week of January 11, 2027 and end the week of March 1, 2027, with makeup week March 8–12, 2027. Spring 2027 classes begin the week of March 22, 2027 and end the week of May 10, 2027, with makeup week May 17–21, 2027. Both sessions are eight weeks of instruction.",
-   "registration": "Pre-registration for Winter and Spring 2027 is open now on the official classes page (checked Fri Dec 18, 2026). Pre-registration is required for all classes. After registering, the studio asks parents to text 404-444-7937 with the child's name, age, class, and session (Winter or Spring).",
+   "registration": "Pre-registration for Winter and Spring 2027 is open now on the official classes page (checked Mon Dec 28, 2026). Pre-registration is required for all classes. After registering, the studio asks parents to text 404-444-7937 with the child's name, age, class, and session (Winter or Spring).",
    "source_url": "https://eksartbarn.com/kids-art-classes",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "day-trip",
@@ -5679,7 +5724,7 @@
    "dates": "Summer 2027 weekly sessions: Pre-week May 24–28; Week 1 June 1–4 (4-day); June 7–11; June 14–18; June 21–25; June 28–July 2; July 5–9; July 12–16; July 19–23; July 26–30; Aug 2–6; Aug 9–13; Aug 16–20, 2027. The official 2027 catalog PDF (re-saved Thu Dec 17, 2026) added a final week, 8/16–8/20, labeled Week 12 in the week grid and Week 11 on the camps-by-grade page; the 2027 Dates & Rates page lists camp dates May 24 – August 20, 2027. Camp day 9am–4pm.",
    "registration": "Registration opens Sun Jan 10, 2027 at 10am for returning families and MJCCA members, and Thu Jan 14, 2027 at 10am for everyone (CampInTouch).",
    "source_url": "https://www.mjccadaycamps.org/wp-content/uploads/2026/11/SDC27_Catalog_111126_LowResComp.pdf",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": "Extra 2027 week added: Aug 16–20, 2027",
    "county": "atlanta",
@@ -5831,10 +5876,10 @@
    "price_week": "$325 for the week",
    "price_low": 325,
    "price_note": "Payment plans available. Leaders-in-Training spots for grades 7–9: $225.",
-   "dates": "2027: June 7–10, 2027, 8:00am–4:00pm (4 days, Monday–Thursday). The official program page previously listed June 14–17, 2027; it now lists June 7–10, 2027 (checked Fri Dec 18, 2026).",
+   "dates": "2027: June 7–10, 2027, 8:00am–4:00pm (4 days, Monday–Thursday). The official program page previously listed June 14–17, 2027; it now lists June 7–10, 2027 (checked Mon Dec 28, 2026).",
    "registration": "Registration is open on the official program page (Register for Camp).",
    "source_url": "https://www.invent.org/program-search/camp-invention/ga22/17526",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -5872,7 +5917,7 @@
    "dates": "2027: June 7–11, 2027, 9am–1pm (arrival 8:45–9:00, pickup 1–1:15).",
    "registration": "Registration date not announced yet (the official page says to save the date to be the first to register).",
    "source_url": "https://mercyhill.com/campdiscover/",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -5913,7 +5958,7 @@
    "dates": "2027: seven weeks, June 3 – July 16, 2027, Monday–Friday 7:30am–5:30pm.",
    "registration": "Registration is open now on the official registration page (by the week or the Total Package).",
    "source_url": "https://mariettacommunityschool.arux.app/courses/category/232/summer-camp-2027",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -5951,7 +5996,7 @@
    "dates": "Summer 2027: Swords & Soliloquies June 21–25; PERFORMULA July 5–9 (showcase Fri July 9, 3pm); Musical Theatre Boot Camp July 19–23, 2027. Times vary by camp (one is listed as TBD).",
    "registration": "Registration opens January 2027 (exact date not announced yet).",
    "source_url": "https://earlsmithstrand.org/strand-academy/",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "cobb",
@@ -5995,9 +6040,9 @@
    "price_low": 241,
    "price_note": "Official Schedule of Fees dated Dec. 3, 2026. Before care $50 (5-day) / $40 (4-day); after care $75 / $60. One camp shirt is included with summer registration. Limited need-based scholarships; a $25 registration fee is required to confirm a scholarship spot. The official winter event page still printed older school-break prices ($295 / $130 / $195); the dated fee schedule and main camp page list $320 / $140 / $210.",
    "dates": "School-break camps (APS calendar): Winter Break Feb 15–19, 2027; Spring Break Apr 5–9, 2027. Summer 2027 weekly sessions June 1–July 30 (no camp the week of July 4): Session 1 June 1–4 (4-day, Monday off, Canopy Critters); Session 2 June 7–11 (Roots, Rocks, and Ridges); Session 3 June 14–17 (4-day, Friday off, Pollination Nation I); Session 4 June 21–25 (Aqua Adventure I); Session 5 June 28–July 2 (Forest Floor Friends); Session 6 July 12–16 (Urban Forest Investigators); Session 7 July 19–23 (Aqua Adventures II); Session 8 July 26–30 (4-day, Friday off, Pollination Nation II). Summer hours 9:00 a.m.–3:15 p.m.; before care 8:00–8:30 a.m.; after care 3:30–5:30 p.m.",
-   "registration": "Summer 2027 registration is open now via Doubleknot (June and July portals linked from the official camp page, checked Fri Dec 18, 2026); Early Bird rates run through Thursday, January 7, 2027 (official Schedule of Fees, version Dec. 3, 2026). Winter Break Camp 2027 registration opens Monday, January 11, 2027 via Doubleknot. Register and confirm current prices with Trees Atlanta.",
+   "registration": "Summer 2027 registration is open now via Doubleknot (June and July portals linked from the official camp page, checked Mon Dec 28, 2026). The camp page says “Get 10% off with our Early Bird Special until January 7” and does not print the year beside that date; the official Schedule of Fees (version 12.3.26) says summer early-bird rates are effective December 9, 2026 – January 7, 2027. The camp page no longer lists a Winter Break Camp registration-open date (on Dec 18 it said Monday, January 11, 2027). Register and confirm current prices with Trees Atlanta.",
    "source_url": "https://www.treesatlanta.org/camp/",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -6062,10 +6107,6 @@
     {
      "date": "2027-01-07",
      "label": "Summer early-bird rates end"
-    },
-    {
-     "date": "2027-01-11",
-     "label": "Winter Break Camp registration opens"
     }
    ],
    "type": "camp",
@@ -6081,11 +6122,11 @@
    "price_low": 185,
    "price_note": "Weekly rate includes breakfast, lunch, and two snacks. A $15 sibling discount is applied automatically. Payments are non-refundable but transferable within 90 days under the terms on the official page. All campers must be pre-registered, including dailies. Registration is due no later than the Wednesday before the camp week.",
    "dates": "Winter Break February 2027, week of Feb 15–19. Spring Break April 2027, week of Apr 5–9 (the official page now prints “WEEK OF: APRIL 5TH-9TH”). Hours 9:00 a.m.–5:00 p.m. Monday–Friday; early drop-off as early as 7:30 a.m.; late pick-up until 6:00 p.m. Summer 2027 dates are listed as TBA.",
-   "registration": "The official Registration FAQ now lists “Winter 2027: Opens 12/16/26”, and the heading on the same page now says “Winter REGISTRATION OPENS December 16th!” (on Dec 15 and Dec 16 the FAQ said 12/4/26 and the heading said December 21st). Spring 2027 and Summer 2027 are still TBA. The “Register Your Camper - Fall, Winter, Spring” button leads to Sparkles Smyrna's online booking page, which loaded on Dec 17 and shows the Camp Spring, Fall, Winter booking ($185). Register and confirm current availability on the official Smyrna Camp Sparkles page (checked Thu Dec 17, 2026). A facility waiver is required. Booking: https://sparklessmyrna.centeredgeonline.com/event/description/1a0fb071-f830-4420-8375-3438737d5bef",
+   "registration": "The official Registration FAQ lists “Winter 2027: Opens 12/16/26”, which is December 16, 2026. Spring 2027 and Summer 2027 are still TBA. The “Register Your Camper - Fall, Winter, Spring” button leads to Sparkles Smyrna's online booking page, which loaded on Dec 28 and shows the Camp Spring, Fall, Winter booking ($185). Register and confirm current availability on the official Smyrna Camp Sparkles page (checked Mon Dec 28, 2026). A facility waiver is required. Booking: https://sparklessmyrna.centeredgeonline.com/event/description/1a0fb071-f830-4420-8375-3438737d5bef",
    "source_url": "https://sparklesatlanta.com/smyrna/s-camp-sparkles/",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-28",
    "free_low_cost": false,
-   "status_flag": "Winter 2027 registration date now listed as Dec 16, 2026",
+   "status_flag": "Winter 2027 registration date listed as Dec 16, 2026",
    "county": "cobb",
    "interests": [
     "sports",

@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
-> Last verified listings on this hub: 2026-12-25
+> Last verified listings on this hub: 2026-12-28
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -42,7 +42,7 @@
 - Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
 - 2027 dates / status: Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - Sign-up: Members: Jan 5, 2027 at 10 a.m.; general: Jan 19, 2027 at 10 a.m.
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/
 - Official provider: https://chattnaturecenter.org/wp-content/uploads/2026/11/CampK_Summer_2027_Dates-and_Rates.pdf
 
@@ -53,7 +53,7 @@
 - Hours / location: Hours: not announced yet. Location: Wahsega 4-H Center, Dahlonega (north Georgia mountains)
 - 2027 dates / status: Published sessions: Jul 12–16, 2027
 - Sign-up: Opens Feb 10, 2027
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/
 - Official provider: https://extension.uga.edu/county-offices/cobb/4-h-youth-development/summer-camp.html
 
@@ -63,8 +63,8 @@
 - Price: $425/week founding-family price if registered by Dec 31, 2026; $475/week from Jan 1, 2027
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 5pm (2027 hours). Location: Watkinsville (Oconee County), about 1–1.5 hrs east of Atlanta
 - 2027 dates / status: Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
-- Sign-up: Registration is open (official page, checked Fri Dec 18, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027…
-- Checked: 2026-12-18
+- Sign-up: Registration is open (official page, checked Mon Dec 28, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027…
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/
 - Official provider: https://www.georgiabushcraft.com/pages/summer-camp
 
@@ -228,8 +228,8 @@
 - Price: School-break full week $320 (Mon–Tue $140, Wed–Fri $210). Summer 5-day weeks $335–$385 standard / $302–$347 early bird, depending on grade group; 4-day weeks $268–$308 standard / $241–$277 early bird.
 - Hours / location: Camp day 9am–3:15pm; before-care from 8am, after-care to 5:30pm (2027 hours). Location: Kendeda TreeHouse, 825 Warner Street SW, Atlanta (Atlanta Beltline Arboretum)
 - 2027 dates / status: Published sessions: Feb 15–19, 2027; Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027 (+4 more)
-- Sign-up: Summer 2027 registration is open now via Doubleknot (June and July portals linked from the official camp page, checked Fri Dec 18, 2026); Early Bird rates run through Thursday, January 7, 2027 (official Schedule of…
-- Checked: 2026-12-18
+- Sign-up: Summer 2027 registration is open now via Doubleknot (June and July portals linked from the official camp page, checked Mon Dec 28, 2026). The camp page says “Get 10% off with our Early Bird Special until January 7” and…
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/trees-atlanta-junior-treekeeper-camps/
 - Official provider: https://www.treesatlanta.org/camp/
 
@@ -284,7 +284,7 @@
 - Hours / location: Hours: not announced yet. Location: West Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Through Cobb PARKS online registration
-- Checked: 2026-12-18
+- Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-nature-camps-green-meadows/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
