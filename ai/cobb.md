@@ -7,8 +7,8 @@
 
 ## Summary
 - Listings: 105 (81 camps, 24 classes)
-- 2027 registration open: 20
-- 2027 dates or sessions published: 45
+- 2027 registration open: 21
+- 2027 dates or sessions published: 46
 - Numeric starting prices on file: Free to $525 across 45 listings (60 have no numeric starting price)
 - Free or library listings: 7 (Salvation Army of Cobb After School Program, Cobb Library “The Basics” Storytime, Cobb Library Family Storytime (Vinings), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill) and Cobb Library LEGO Club (Powder Springs))
 
@@ -31,22 +31,23 @@
 - [ALTA Junior Tennis Leagues (Spring 2027)](https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/): Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
 - [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
 - [Camp Acworth Summer Day Camp](https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/): 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
+- [Cobb Library LEGO Club (Sewell Mill)](https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/): Tuesdays 4–5 p.m. The latest Sewell Mill LEGO Club session posted on the county events calendar is Tuesday…
 - [Cobb Library LEGO Club (Powder Springs)](https://atlantakidscamps.com/camps/cobb-library-lego-club-powder-springs/): 1st and 3rd Tuesday of every month, Jan–Apr 2027, 4:00–5:00 p.m. (e.g., Tue Jan 5, Tue Jan 19, Tue Feb 2…
 - [Cobb 4-H Wilderness Challenge Camp at Wahsega (overnight)](https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/): Published sessions: Jul 12–16, 2027
 - [Cobb 4-H Summer Camps (Cloverleaf, Senior Extreme, Marine, Senior)](https://atlantakidscamps.com/camps/cobb-4-h-summer-camps-cloverleaf-senior-extreme-marine/): Published sessions: Jun 14–19, 2027; Jun 28 – Jul 3, 2027
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Club SciKidz Special Effects & Filmmaking Camps](https://atlantakidscamps.com/camps/club-scikidz-special-effects-and-filmmaking-camps/): Published sessions: Jun 14–25, 2027; Jul 5–23, 2027
-- [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
+- [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
 - [Brittany Leazer Productions Theatre Camps (East Cobb)](https://atlantakidscamps.com/camps/brittany-leazer-productions-theatre-camps-east-cobb/): 2027 registration open · Published sessions: Jun 7–12, 2027; Jun 14–19, 2027; Jul 19–23, 2027
 - [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
-- [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
+- [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
 - [Marietta Cobb Museum of Art Studio & Youth Classes](https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-studio-and-youth-classes/): Ongoing studio classes (clay, printmaking, stained glass, glass fusing, painting, drawing, digital art and…
 - [Cobb PARKS Youth Tennis Lessons & Clinics](https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/): The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
 - [Southern Museum Model Train Summer Camp](https://atlantakidscamps.com/camps/southern-museum-model-train-summer-camp/): Published sessions: Jun 8–11, 2027
-- [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
+- [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms show Class is Full · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
 - [Premier Fencing Alliance Beginner/Intermediate Summer Camp](https://atlantakidscamps.com/camps/premier-fencing-alliance-beginner-intermediate-summer-camp/): 2027 dates not announced yet. The page now lists May 24–28 (ages 9–11) and June 7–11 (ages 11–18) without a…
 - [Georgia Ballet Princess Camp and Dance Camp](https://atlantakidscamps.com/camps/georgia-ballet-princess-camp-and-dance-camp/): 2027 dates not announced yet. Summer intensive dates (June 7–July 16) are listed without a year and are not…
 - [Walker School Summer Programs](https://atlantakidscamps.com/camps/walker-school-summer-programs/): 2027 dates not announced yet. (The official page is titled around Summer 2026: weeks starting June 1, 2026…
@@ -98,23 +99,23 @@
 
 ### McCleskey-East Cobb Family YMCA Day Camp
 - Type: Camp
-- Ages: Varies by camp (2025 sheet: traditional 5–12, STEAM 6–12, preschool 3–4)
+- Ages: Varies by camp (overview page: preschool 2–4; 2025 sheet listed traditional 5–12 and STEAM 6–12)
 - Price: $225–$350 (2025 rates)
 - Hours / location: Camp day 9am–4pm; before-care from 7am, after-care to 6pm. Location: East Cobb (1055 E. Piedmont Rd, Marietta)
 - 2027 dates / status: 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: The YMCA of Metro Atlanta day camp page now says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 it said “The on-sale date for 2027 Y…
-- Checked: 2026-12-22
+- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 29, 2026). The overview page says “register today, either online or in person at…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mccleskey-east-cobb-family-ymca-day-camp/
 - Official provider: https://www.ymcaatlanta.org/mccleskey-east-cobb-y-camp-overview
 
 ### Northeast Cobb Family YMCA Day Camp
 - Type: Camp
-- Ages: See YMCA
+- Ages: See YMCA (page groups campers as 5–6, 7–9, 10–13, 13–15)
 - Price: See YMCA
 - Hours / location: Camp day 9am–4pm; before-care from 7am, after-care to 6:30pm. Location: East Cobb (3010 Johnson Ferry Rd, Marietta)
 - 2027 dates / status: 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: The YMCA of Metro Atlanta day camp page now says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 it said “The on-sale date for 2027 Y…
-- Checked: 2026-12-22
+- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 29, 2026). The overview page says “register today, either online or in person at…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/northeast-cobb-family-ymca-day-camp/
 - Official provider: https://www.ymcaatlanta.org/northeast-cobb-y-camp-overview
 
@@ -124,8 +125,8 @@
 - Price: $250 per camper (Winter Break Camp 2027 and Spring Break Camp 2027)
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- Sign-up: The official School Break Camps page now says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21…
-- Checked: 2026-12-22
+- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 29, 2026). Each line links to the City of…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/camps
 
@@ -169,7 +170,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta (Mountain View Regional Library)
 - 2027 dates / status: Tue Mar 9, 2027 (announced on county events calendar)
 - Sign-up: See county event page for details
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-the-basics-storytime/
 - Official provider: https://www.cobbcounty.gov/events/2027-03-09basics-storytime-series-presented-cobb-collaborative-0
 
@@ -202,7 +203,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Sibley Library, 1539 South Cobb Drive, Marietta
 - 2027 dates / status: Wed Jan 27, 2027, 10:30–11:15 AM
 - Sign-up: See county event page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-prek-bilingual-storytime-sibley/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-27prek-bilingual-storytime
 
@@ -213,7 +214,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Mountain View Regional Library, 3320 Sandy Plains Road, Marietta
 - 2027 dates / status: Wed Jan 27, 2027, 10:30–11:00 AM
 - Sign-up: No registration required
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-baby-storytime-mountain-view/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-27baby-storytime
 
@@ -250,6 +251,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/
 - Official provider: https://acworth-ga.gov/parks-recreation-and-community-resources/programs-and-camps/camp-acworth/
 
+### Cobb Library LEGO Club (Sewell Mill)
+- Type: Class
+- Ages: Ages 5–12
+- Price: Free
+- Hours / location: Hours as listed in the dates line. Location: Sewell Mill Library, 2051 Lower Roswell Rd, Marietta (East Cobb)
+- 2027 dates / status: Tuesdays 4–5 p.m. The latest Sewell Mill LEGO Club session posted on the county events calendar is Tuesday…
+- Sign-up: Drop in; registration is not required
+- Checked: 2026-12-29
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/
+- Official provider: https://www.cobbcounty.gov/events/2026-12-15lego-club-0
+
 ### Cobb Library LEGO Club (Powder Springs)
 - Type: Class
 - Ages: Ages 5 and up
@@ -257,7 +269,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Powder Springs Library, 4181 Atlanta St, Powder Springs
 - 2027 dates / status: 1st and 3rd Tuesday of every month, Jan–Apr 2027, 4:00–5:00 p.m. (e.g., Tue Jan 5, Tue Jan 19, Tue Feb 2…
 - Sign-up: Free; see event page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-lego-club-powder-springs/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-05lego-club
 
@@ -278,8 +290,8 @@
 - Price: Cost not yet posted
 - Hours / location: Hours: not announced yet. Location: Georgia 4-H camp centers (overnight; Cobb County group)
 - 2027 dates / status: Published sessions: Jun 14–19, 2027; Jun 28 – Jul 3, 2027
-- Sign-up: Opens Feb 9–10, 2027
-- Checked: 2026-12-22
+- Sign-up: Cloverleaf Camp registration opens February 9, 2027. Specialty Camps (including Marine Resource, Senior, Wilderness Challenge, Senior Xtreme) open February 10, 2027. Camp information available beginning January 2, 2027.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-4-h-summer-camps-cloverleaf-senior-extreme-marine/
 - Official provider: https://extension.uga.edu/county-offices/cobb/4-h-youth-development/summer-camp.html
 
@@ -289,8 +301,8 @@
 - Price: See YMCA registration
 - Hours / location: Camp day 9am–4pm; before-care from 7am, after-care to 6:30pm (2027 hours). Location: Cherokee Outdoor YMCA, Canton (Lake Allatoona)
 - 2027 dates / status: 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: The YMCA of Metro Atlanta day camp page now says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 it said “The on-sale date for 2027 Y…
-- Checked: 2026-12-22
+- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 29, 2026). The overview page says “register today, either online or in person at…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/
 - Official provider: https://www.ymcaatlanta.org/cherokee-outdoor-y-camp-overview
 
@@ -319,13 +331,13 @@
 ### Alliance Theatre Drama Camps (Marietta)
 - Type: Camp
 - Ages: Rising K–8 (spring break: rising K–5)
-- Price: $435 per 5-day week; $375 per 4-day week
+- Price: $435 per 5-day week; $350 per 4-day week
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Woods-Wilkins Campus, 353 Lemon St NE, Marietta (and MCAA, 311 Aviation Rd)
-- 2027 dates / status: 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
-- Sign-up: The official Marietta (Cobb County) camps page now lists the same 2027 dates as the Alliance Theatre's main drama camps page: Returning Camper Priority Registration January 12–18, 2027 (for campers who joined Spring…
-- Checked: 2026-12-22
+- 2027 dates / status: 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
+- Sign-up: Official Cobb County camps page: Returning Camper Priority Registration January 12–18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale January 19, 2027 (Early Access Week…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/
-- Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-marietta/
+- Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-cobb/
 
 ### Brittany Leazer Productions Theatre Camps (East Cobb)
 - Type: Camp
@@ -374,11 +386,11 @@
 ### Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)
 - Type: Camp
 - Ages: Ages 5–14
-- Price: Break camps: $250/week half day (Feb, Apr 2027); $200/week half day (Dec 2026); full-day week $400 (Feb, Apr 2027), $341 (Dec 2026)
+- Price: Break camps: $249.99/week half day (Feb, Apr 2027); $199.99/week half day (New Year break); full-day week $399.99 (Feb, Apr 2027), $340.99 (New Year break)
 - Hours / location: Camp day 8:30am–3:30pm; before-care from 8am, after-care to 5pm. Location: Marietta (East Cobb)
-- 2027 dates / status: Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
-- Sign-up: “Limited Seats, Register Now!” — camps are listed with prices on the Code Ninjas East Cobb camps page (checked Mon Dec 21, 2026). No registration-open date is posted.
-- Checked: 2026-12-21
+- 2027 dates / status: Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
+- Sign-up: “Limited Seats, Register Now!” — camps are listed with prices on the Code Ninjas East Cobb camps page (checked Tue Dec 29, 2026). No registration-open date is posted.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/
 - Official provider: https://www.codeninjas.com/ga-marietta/camps
 
@@ -420,9 +432,9 @@
 - Ages: Saturday program: 6 years and up (must be 6 by September 1; parent or guardian must stay on site). Weekday sail camp: 9 years and up (must be 9 by September 1). All participants must be able to swim 25 yards; a swim test is given the first day.
 - Price: $400 AYC members / $550 non-members per weekday week; Saturday program $175 members / $400 non-members
 - Hours / location: Camp day 9:30am–4pm; before/after-care not listed. Location: Acworth, on Lake Allatoona (Atlanta Yacht Club)
-- 2027 dates / status: 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
-- Sign-up: The “Register Saturday Program” and “Register Weekday Program” buttons on the official youth programs page now link to Summer 2027 registration forms (one for the Saturday Junior Learn to Sail class, one for Youth Sail…
-- Checked: 2026-12-22
+- 2027 dates / status: 2027 registration forms show Class is Full · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
+- Sign-up: The “Register Saturday Program” and “Register Weekday Program” buttons link to Summer 2027 registration forms. Both forms currently show “Class is Full” for the listed camp weeks (checked Tue Dec 29, 2026). The youth…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/
 - Official provider: https://www.sailatl.org/youthprograms
 
@@ -454,8 +466,8 @@
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Marietta, about 2 miles from the Square (main campus 700 Cobb Parkway North; Primary School 830 Damar Road)
 - 2027 dates / status: 2027 dates not announced yet. (The official page is titled around Summer 2026: weeks starting June 1, 2026…
-- Sign-up: The official page says “Registration for Summer 2027 will open in early 2027. Check back for updates!” (checked Tue Dec 22, 2026; no specific opening date is posted). 2027 session dates and prices are not posted yet.
-- Checked: 2026-12-22
+- Sign-up: The official page says “Registration for Summer 2027 will open in early 2027. Check back for updates!” (checked Tue Dec 29, 2026; no specific opening date is posted). 2027 session dates and prices are not posted yet.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/walker-school-summer-programs/
 - Official provider: https://www.thewalkerschool.org/walker-summer-camp
 
@@ -609,7 +621,7 @@
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (published 2026 hours; 2027 hours not announced yet). Location: Adams Park, Kennesaw
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: First-come; closes the Wednesday before each week
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/kennesaw-camp-venture-summer-day-camp/
 - Official provider: https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/
 
@@ -620,7 +632,7 @@
 - Hours / location: Camp day 8am–6pm; before-care from 7:30am (published 2026 hours; 2027 hours not announced yet). Location: Hugh L. Grogan Jr. Community Center, 510 Lawrence St, Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: 2026 final application deadline May 5; full price due May 15
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-pal-summer-camp/
 - Official provider: https://mariettapal.org/pal-summer-camp-2
 
@@ -631,7 +643,7 @@
 - Hours / location: Camp day 7:30am–6:30pm; before/after-care not listed. Location: Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Call the Community Center Director (number on source page)
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/salvation-army-of-cobb-summer-day-camp/
 - Official provider: https://www.salvationarmyusa.org/ga/marietta/waterman-st-se-corps/family-services/
 
@@ -642,7 +654,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta
 - 2027 dates / status: School year, 3–6:30pm, follows Cobb/Marietta school calendar
 - Sign-up: Call the Community Center Director
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/salvation-army-of-cobb-after-school-program/
 - Official provider: https://www.salvationarmyusa.org/ga/marietta/waterman-st-se-corps/family-services/
 
@@ -653,7 +665,7 @@
 - Hours / location: Hours as listed in the dates line. Location: 461 Manget St, Marietta
 - 2027 dates / status: Sept 21–25, 2026 (fall break), 7:30am–6:30pm
 - Sign-up: Contact listed on page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/girls-inc-of-greater-atlanta-break-camp/
 - Official provider: https://www.girlsincatl.org/programs/break-camps
 
@@ -675,7 +687,7 @@
 - Hours / location: Camp day 8:30am–1pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: East Cobb
 - 2027 dates / status: Last season (2026): sold out. 2027 not announced yet · 2026 weeks May 25–July 24
 - Sign-up: 2026: every week FULL as of May 7, 2026
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/east-cobb-stables-summer-horse-camp/
 - Official provider: https://eastcobbstables.com/summer-camp/
 
@@ -697,7 +709,7 @@
 - Hours / location: Hours: not announced yet. Location: Mountain View, Central (Marietta), West Cobb (Powder Springs), South Cobb (Austell) aquatic centers
 - 2027 dates / status: Seasonal sessions (winter, spring, summer, fall)
 - Sign-up: Posted registration dates: residents Jan 8, Feb 26, May 14 and Aug 6 at 7 p.m.; non-residents the next day at 9 a.m. (2027 dates not separately announced)
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-swim-lessons/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/aquatics
 
@@ -708,7 +720,7 @@
 - Hours / location: Hours: not announced yet. Location: Metro Atlanta YMCA branches (incl. McCleskey-East Cobb, Northeast Cobb)
 - 2027 dates / status: Ongoing sessions by branch
 - Sign-up: Open by branch
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/ymca-of-metro-atlanta-swim-lessons/
 - Official provider: https://www.ymcaatlanta.org/swim/swim-lessons
 
@@ -719,20 +731,9 @@
 - Hours / location: Hours: not announced yet. Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Ongoing seasonal classes
 - Sign-up: Through Smyrna's online registration
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/smyrna-parks-and-recreation-youth-classes/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/youth-programs
-
-### Cobb Library LEGO Club (Sewell Mill)
-- Type: Class
-- Ages: Ages 5–12
-- Price: Free
-- Hours / location: Hours as listed in the dates line. Location: Sewell Mill Library, 2051 Lower Roswell Rd, Marietta (East Cobb)
-- 2027 dates / status: Tuesdays 4–5 p.m. (e.g., Nov 17, 2026)
-- Sign-up: Drop in
-- Checked: 2026-12-22
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/
-- Official provider: https://www.cobbcounty.gov/events/2026-11-17lego-club-0
 
 ### Flour Power East Cobb Cooking Camps
 - Type: Camp
@@ -861,8 +862,8 @@
 - Price: $65 per player
 - Hours / location: Hours: not announced yet. Location: Games at Stars & Strikes in Woodstock, GA; church campus 955 Johnson Ferry Road, Marietta, GA 30068
 - 2027 dates / status: Season listed as January–February (year not stated on the page).
-- Sign-up: The official youth sports page now lists registration as open (“CLICK HERE,” checked Tue Dec 22, 2026). Games are listed at Stars & Strikes in Woodstock, GA, and participants as Kindergarten–adult. The page labels this…
-- Checked: 2026-12-22
+- Sign-up: The official youth sports page lists registration as “CLICK HERE” (checked Tue Dec 29, 2026). Games are listed at Stars & Strikes in Woodstock, GA, and participants as Kindergarten–adult. The page labels this program…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-shine-bowling-youth/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -872,8 +873,8 @@
 - Price: $130 early bird / $145 after Oct. 6
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: Season listed as November–February (year not stated on the page). Practice once a week for one hour; games…
-- Sign-up: The youth sports page says registration is now open (checked Tue Dec 22, 2026). No separate 2027 opening date is posted.
-- Checked: 2026-12-22
+- Sign-up: The youth sports page says “Registration is now open!” (checked Tue Dec 29, 2026). No separate 2027 opening date is posted. Years are not stated on the page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-upward-basketball/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -883,8 +884,8 @@
 - Price: See youth sports page
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: A January–May season is listed, with registration shown as open. A fall season is listed as August–December…
-- Sign-up: The January–May season is listed as registration open now (checked Tue Dec 22, 2026). The fall season is listed as registration opens in May (no specific date or year posted).
-- Checked: 2026-12-22
+- Sign-up: The January–May season is listed as “Registration: OPEN NOW” (checked Tue Dec 29, 2026). The fall season is listed as registration opens in May (no specific date or year posted).
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-worship-through-dance/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -894,8 +895,8 @@
 - Price: See youth sports page (league fees posted there)
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: Baseball, softball and volleyball seasons are listed as February–May; special needs basketball as March–May.…
-- Sign-up: The official youth sports page now lists Upward Baseball and Upward Softball registration as “NOW OPEN!” and Upward Volleyball as “CLICK HERE” (checked Tue Dec 22, 2026). Special Needs Basketball registration is now…
-- Checked: 2026-12-22
+- Sign-up: The official youth sports page lists Upward Baseball and Upward Softball registration as “NOW OPEN!” and Upward Volleyball as “CLICK HERE” (checked Tue Dec 29, 2026). Special Needs Basketball registration is listed as…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-spring-youth-sports-leagues-baseball-softball/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -905,8 +906,8 @@
 - Price: 2027 price not announced (2026 fee was $125)
 - Hours / location: Camp day 8:30am–12pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: 2027 dates not announced yet. (2026 camp, prior season: June 15–18, 8:30 a.m.–noon.)
-- Sign-up: 2027 dates not announced yet. Watch https://www.johnsonferry.org/youthsports/ for 2027 dates and registration. (The 2026 session was listed as full.)
-- Checked: 2026-12-22
+- Sign-up: 2027 dates not announced yet. Watch https://www.johnsonferry.org/youthsports/ for 2027 dates and registration. The page still lists “2026 Camp Dates: June 15-18” and “Registration: FULL” (checked Tue Dec 29, 2026).
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-introductory-golf-camp/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -917,7 +918,7 @@
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: 2027 dates not announced yet. (2026 camps, prior season: June 1–5.)
 - Sign-up: 2027 dates not announced yet. Watch https://www.johnsonferry.org/youthsports/ for 2027 dates and registration.
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-dance-camps-preschool-and-elementary/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -928,7 +929,7 @@
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: 2027 dates not announced yet. (2026 camp, prior season: June 8–11.)
 - Sign-up: 2027 dates not announced yet. Watch https://www.johnsonferry.org/youthsports/ for 2027 dates and registration.
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-rising-stars-basketball-camp/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -939,7 +940,7 @@
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: 2027 dates not announced yet. (2026 camp, prior season: July 10–11.)
 - Sign-up: 2027 dates not announced yet. Watch https://www.johnsonferry.org/youthsports/ for 2027 dates and registration.
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-flag-football-camp/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -950,7 +951,7 @@
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: 2027 dates not announced yet. (2026 camp, prior season: July 20–24.)
 - Sign-up: 2027 dates not announced yet. Watch https://www.johnsonferry.org/youthsports/ for 2027 dates and registration.
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-soccer-camp/
 - Official provider: https://www.johnsonferry.org/youthsports/
 

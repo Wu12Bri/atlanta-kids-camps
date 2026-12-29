@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/smyrna-summer-camps/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -29,8 +29,8 @@
 - Price: $250 per camper (Winter Break Camp 2027 and Spring Break Camp 2027)
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- Sign-up: The official School Break Camps page now says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21…
-- Checked: 2026-12-22
+- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 29, 2026). Each line links to the City of…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/camps
 
@@ -118,7 +118,7 @@
 - Hours / location: Hours: not announced yet. Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Ongoing seasonal classes
 - Sign-up: Through Smyrna's online registration
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/smyrna-parks-and-recreation-youth-classes/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/youth-programs
 

@@ -15,15 +15,15 @@
 
 - [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Cobb 4-H Wilderness Challenge Camp at Wahsega (overnight)](https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/): Published sessions: Jul 12–16, 2027
-- [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
+- [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
 - [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
 - [Premier Fencing Alliance Beginner/Intermediate Summer Camp](https://atlantakidscamps.com/camps/premier-fencing-alliance-beginner-intermediate-summer-camp/): 2027 dates not announced yet. The page now lists May 24–28 (ages 9–11) and June 7–11 (ages 11–18) without a…
-- [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
+- [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms show Class is Full · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
 - [Southern Museum Model Train Summer Camp](https://atlantakidscamps.com/camps/southern-museum-model-train-summer-camp/): Published sessions: Jun 8–11, 2027
 - [Atlanta Archery Club “Way of the Bow” Summer Camp](https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/): Summer; 2027 dates not yet posted
 - [Atlanta Parkour Camps](https://atlantakidscamps.com/camps/atlanta-parkour-camps/): 9am–3pm camp days; 2027 camp dates not yet posted (page still titled 'Parkour Camps 2026')
-- [Callanwolde Intro/Intermediate Blacksmithing (Teens & Adults)](https://atlantakidscamps.com/camps/callanwolde-intro-intermediate-blacksmithing-teens-and/): Winter 2027: several weekly sections between Jan 21 and Mar 9, 2027 (e.g., Mondays Jan 25 – Mar 8, 6–9 p.m.)
+- [Callanwolde Intro/Intermediate Blacksmithing (Teens & Adults)](https://atlantakidscamps.com/camps/callanwolde-intro-intermediate-blacksmithing-teens-and/): Winter 2027: Mondays Jan 25 – Mar 8, 2027, 6:00–9:00 p.m. (ActiveKids listing for BLA 01).
 - [Camp Flix Filmmaking Camp (Emory)](https://atlantakidscamps.com/camps/camp-flix-filmmaking-camp-emory/): Published sessions: Jun 13–18, 2027; Jun 20–25, 2027; Jul 11–16, 2027
 - [Camp Flix Junior (animation filmmaking)](https://atlantakidscamps.com/camps/camp-flix-junior-animation-filmmaking/): Published sessions: Jun 21–25, 2027; Jul 12–16, 2027
 - [Camp Kingfisher Survival & Grow Specialty Camps](https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/): Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
@@ -33,7 +33,7 @@
 - [CineCamp ATL (Atlanta Film Society)](https://atlantakidscamps.com/camps/cinecamp-atl-atlanta-film-society/): Published sessions: Jul 12–23, 2027
 - [Club SciKidz Special Effects & Filmmaking Camps](https://atlantakidscamps.com/camps/club-scikidz-special-effects-and-filmmaking-camps/): Published sessions: Jun 14–25, 2027; Jul 5–23, 2027
 - [Georgia Bushcraft Adventure Summer Camp](https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
-- [NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)](https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/): Summer weeks; 2027 dates not yet posted
+- [NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)](https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/): Southeastern 2027 dates posted · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027; Jul 12–16, 2027 (+2 more)
 - [The Art Barn Art & Animal Summer Camp](https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/): 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
 - [Wylde Center Holiday Break Day Camp](https://atlantakidscamps.com/camps/wylde-center-holiday-break-day-camp/): Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5…
 
@@ -64,11 +64,11 @@
 ### Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)
 - Type: Camp
 - Ages: Ages 5–14
-- Price: Break camps: $250/week half day (Feb, Apr 2027); $200/week half day (Dec 2026); full-day week $400 (Feb, Apr 2027), $341 (Dec 2026)
+- Price: Break camps: $249.99/week half day (Feb, Apr 2027); $199.99/week half day (New Year break); full-day week $399.99 (Feb, Apr 2027), $340.99 (New Year break)
 - Hours / location: Camp day 8:30am–3:30pm; before-care from 8am, after-care to 5pm. Location: Marietta (East Cobb)
-- 2027 dates / status: Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
-- Sign-up: “Limited Seats, Register Now!” — camps are listed with prices on the Code Ninjas East Cobb camps page (checked Mon Dec 21, 2026). No registration-open date is posted.
-- Checked: 2026-12-21
+- 2027 dates / status: Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
+- Sign-up: “Limited Seats, Register Now!” — camps are listed with prices on the Code Ninjas East Cobb camps page (checked Tue Dec 29, 2026). No registration-open date is posted.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/
 - Official provider: https://www.codeninjas.com/ga-marietta/camps
 
@@ -99,9 +99,9 @@
 - Ages: Saturday program: 6 years and up (must be 6 by September 1; parent or guardian must stay on site). Weekday sail camp: 9 years and up (must be 9 by September 1). All participants must be able to swim 25 yards; a swim test is given the first day.
 - Price: $400 AYC members / $550 non-members per weekday week; Saturday program $175 members / $400 non-members
 - Hours / location: Camp day 9:30am–4pm; before/after-care not listed. Location: Acworth, on Lake Allatoona (Atlanta Yacht Club)
-- 2027 dates / status: 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
-- Sign-up: The “Register Saturday Program” and “Register Weekday Program” buttons on the official youth programs page now link to Summer 2027 registration forms (one for the Saturday Junior Learn to Sail class, one for Youth Sail…
-- Checked: 2026-12-22
+- 2027 dates / status: 2027 registration forms show Class is Full · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
+- Sign-up: The “Register Saturday Program” and “Register Weekday Program” buttons link to Summer 2027 registration forms. Both forms currently show “Class is Full” for the listed camp weeks (checked Tue Dec 29, 2026). The youth…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/
 - Official provider: https://www.sailatl.org/youthprograms
 
@@ -134,7 +134,7 @@
 - Hours / location: Camp day 11am–4pm; before/after-care not listed. Location: North Range, 4805 Tilly Mill Rd, Dunwoody
 - 2027 dates / status: Summer; 2027 dates not yet posted
 - Sign-up: See club page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/
 - Official provider: https://www.atlantaarchery.club/atlanta-archery-club-summer-camps
 
@@ -151,12 +151,12 @@
 
 ### Callanwolde Intro/Intermediate Blacksmithing (Teens & Adults)
 - Type: Camp
-- Ages: Ages 13 and up
+- Ages: Ages 13–100
 - Price: $359 for the 7-week course
 - Hours / location: Hours as listed in the dates line. Location: 980 Briarcliff Rd NE, Atlanta
-- 2027 dates / status: Winter 2027: several weekly sections between Jan 21 and Mar 9, 2027 (e.g., Mondays Jan 25 – Mar 8, 6–9 p.m.)
-- Sign-up: Winter 2027 registration is open (the ActiveKids listing shows Register Now, $359; winter registration opened Mon Nov 16, 2026 at 9 a.m.).
-- Checked: 2026-12-22
+- 2027 dates / status: Winter 2027: Mondays Jan 25 – Mar 8, 2027, 6:00–9:00 p.m. (ActiveKids listing for BLA 01).
+- Sign-up: Winter 2027 registration is open (the ActiveKids listing shows Register Now, $359; Callanwolde’s classes page says winter registration opens November 16 at 9 am, without printing a year). Checked Tue Dec 29, 2026.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/callanwolde-intro-intermediate-blacksmithing-teens-and/
 - Official provider: https://www.activekids.com/atlanta-ga/photography/classes/bla-01-introduction-intermediate-blacksmithing-teens-and-adults-2027
 
@@ -166,8 +166,8 @@
 - Price: 2027: $945/week day camp; $1,645/week overnight camp
 - Hours / location: Hours: not announced yet. Location: Emory University (Evans Hall), Atlanta
 - 2027 dates / status: Published sessions: Jun 13–18, 2027; Jun 20–25, 2027; Jul 11–16, 2027
-- Sign-up: 2027 registration linked from https://campflix.com/sessions/ (checked Tue Dec 22, 2026).
-- Checked: 2026-12-22
+- Sign-up: 2027 registration is linked from https://campflix.com/ and https://campflix.com/sessions/ (checked Tue Dec 29, 2026).
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-flix-filmmaking-camp-emory/
 - Official provider: https://campflix.com/
 
@@ -177,8 +177,8 @@
 - Price: 2027: $625/week (day camp)
 - Hours / location: Camp day 9:30am–3:30pm; before/after-care not listed (2027 hours). Location: Emory University, Atlanta
 - 2027 dates / status: Published sessions: Jun 21–25, 2027; Jul 12–16, 2027
-- Sign-up: 2027 registration linked from https://campflix.com/sessions/ (checked Tue Dec 22, 2026).
-- Checked: 2026-12-22
+- Sign-up: 2027 registration is linked from https://campflix.com/ and https://campflix.com/sessions/ (checked Tue Dec 29, 2026).
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-flix-junior-animation-filmmaking/
 - Official provider: https://campflix.com/
 
@@ -210,10 +210,10 @@
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Midtown Atlanta (1404 Spring St. NW at 18th St.)
 - 2027 dates / status: Published sessions: Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
-- Sign-up: The official page now says “Puppet Camp 2027: Registration is Now Open” (checked Tue Dec 22, 2026). Register on the official Puppet Camp page. Price is still not shown on that page.
-- Checked: 2026-12-22
+- Sign-up: The official page says “Puppet Camp 2027: Registration is Now Open” (checked Tue Dec 29, 2026). Register on the official Puppet Camp page. Price is still not shown on that page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/center-for-puppetry-arts-puppet-camp/
-- Official provider: https://puppet.org/workshops-classes/puppet-camp/
+- Official provider: https://puppet.org/puppet-camp/
 
 ### Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)
 - Type: Camp
@@ -221,8 +221,8 @@
 - Price: See YMCA registration
 - Hours / location: Camp day 9am–4pm; before-care from 7am, after-care to 6:30pm (2027 hours). Location: Cherokee Outdoor YMCA, Canton (Lake Allatoona)
 - 2027 dates / status: 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: The YMCA of Metro Atlanta day camp page now says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 it said “The on-sale date for 2027 Y…
-- Checked: 2026-12-22
+- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 29, 2026). The overview page says “register today, either online or in person at…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/
 - Official provider: https://www.ymcaatlanta.org/cherokee-outdoor-y-camp-overview
 
@@ -233,7 +233,7 @@
 - Hours / location: Camp day 9:30am–3:30pm; before/after-care not listed (2027 hours). Location: Atlanta Film Society offices at Georgia State University, downtown
 - 2027 dates / status: Published sessions: Jul 12–23, 2027
 - Sign-up: Open until June 28, 2027 or full
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cinecamp-atl-atlanta-film-society/
 - Official provider: https://www.atlantafilmsociety.org/upcoming-events/2026/cinecampatl-2027
 
@@ -261,12 +261,12 @@
 
 ### NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)
 - Type: Camp
-- Ages: Teens (Southeastern River Explorer 13–15)
-- Price: From $450/week (Chattahoochee); from $575 (Southeastern)
+- Ages: Ages 13–15
+- Price: From $450/week (Chattahoochee teen camp and Southeastern River Explorer)
 - Hours / location: Hours: not announced yet. Location: NOC Metro (Sandy Springs) outpost; day trips to nearby rivers
-- 2027 dates / status: Summer weeks; 2027 dates not yet posted
-- Sign-up: See NOC youth programs page
-- Checked: 2026-12-22
+- 2027 dates / status: Southeastern 2027 dates posted · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027; Jul 12–16, 2027 (+2 more)
+- Sign-up: Southeastern River Explorer 2027 weeks have Book Now links on the official trip page. The Chattahoochee teen camp page does not list 2027 week dates. See NOC youth programs page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/
 - Official provider: https://noc.com/chattahoochee-youth-programs/
 
@@ -299,7 +299,7 @@
 - Hours / location: Camp day 8:30am–1pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: East Cobb
 - 2027 dates / status: Last season (2026): sold out. 2027 not announced yet · 2026 weeks May 25–July 24
 - Sign-up: 2026: every week FULL as of May 7, 2026
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/east-cobb-stables-summer-horse-camp/
 - Official provider: https://eastcobbstables.com/summer-camp/
 
@@ -387,7 +387,7 @@
 - Hours / location: Hours: not announced yet. Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Registration opens Feb 1 (per DNR page)
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-overnight-camps-fishing/
 - Official provider: https://georgiawildlife.com/Camps
 

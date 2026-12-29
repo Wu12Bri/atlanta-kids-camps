@@ -2,12 +2,12 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 24 (24 camps, 0 classes)
-- 2027 registration open: 5
+- 2027 registration open: 7
 - 2027 dates or sessions published: 19
 - Numeric starting prices on file: $175 to $879 across 14 listings (10 have no numeric starting price)
 
@@ -23,13 +23,13 @@
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Cobb 4-H Summer Camps (Cloverleaf, Senior Extreme, Marine, Senior)](https://atlantakidscamps.com/camps/cobb-4-h-summer-camps-cloverleaf-senior-extreme-marine/): Published sessions: Jun 14–19, 2027; Jun 28 – Jul 3, 2027
 - [High Meadows Camp](https://atlantakidscamps.com/camps/high-meadows-camp-roswell/): Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
-- [NOC Chattahoochee River Explorer Youth Day Camp (Roswell)](https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/): Summer weeks; 2027 dates not yet posted
-- [NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)](https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/): Summer weeks; 2027 dates not yet posted
+- [NOC Chattahoochee River Explorer Youth Day Camp (Roswell)](https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/): 2027 dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027 (+3 more)
+- [NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)](https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/): Southeastern 2027 dates posted · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027; Jul 12–16, 2027 (+2 more)
 - [Nike Golf Camp at Berry College (Mount Berry, GA)](https://atlantakidscamps.com/camps/nike-golf-camp-at-berry-college-mount-berry-ga/): Published sessions: Jul 11–15, 2027
 - [Nike Golf Camp at Legacy Golf Links (Smyrna)](https://atlantakidscamps.com/camps/nike-golf-camp-at-legacy-golf-links-smyrna/): Published sessions: May 24–28, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 26–30, 2027
 - [Nike Soccer Camp with Oglethorpe University (Atlanta / Brookhaven)](https://atlantakidscamps.com/camps/nike-soccer-camp-with-oglethorpe-university-atlanta/): Published sessions: Jun 10–13, 2027; Jul 15–18, 2027
 - [Piedmont Park EnviroVentures Summer Camp](https://atlantakidscamps.com/camps/piedmont-park-enviroventures-summer-camp/): Published sessions: Feb 15–19, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
-- [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
+- [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms show Class is Full · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
 - [Trees Atlanta Junior TreeKeeper Camps](https://atlantakidscamps.com/camps/trees-atlanta-junior-treekeeper-camps/): Published sessions: Feb 15–19, 2027; Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027 (+4 more)
 - [Woodruff Scout Camp Summer Camp (Scouts BSA troops)](https://atlantakidscamps.com/camps/woodruff-scout-camp-summer-camp-scouts-bsa-troops/): Published sessions: Jun 6 – Jul 24, 2027
 
@@ -75,7 +75,7 @@
 - Hours / location: Camp day 11am–4pm; before/after-care not listed. Location: North Range, 4805 Tilly Mill Rd, Dunwoody
 - 2027 dates / status: Summer; 2027 dates not yet posted
 - Sign-up: See club page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/
 - Official provider: https://www.atlantaarchery.club/atlanta-archery-club-summer-camps
 
@@ -97,7 +97,7 @@
 - Hours / location: Hours: not announced yet. Location: Bert Adams Scout Camp, Covington (about 45 min east of Atlanta)
 - 2027 dates / status: Published sessions: Jun 6 – Jul 3, 2027
 - Sign-up: Through your troop; see council event page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/bert-adams-scout-camp-summer-camp-scouts-bsa-troops/
 - Official provider: https://scoutingatl.org/council_event/summer-camp-basc/
 
@@ -118,8 +118,8 @@
 - Price: See YMCA registration
 - Hours / location: Camp day 9am–4pm; before-care from 7am, after-care to 6:30pm (2027 hours). Location: Cherokee Outdoor YMCA, Canton (Lake Allatoona)
 - 2027 dates / status: 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: The YMCA of Metro Atlanta day camp page now says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21 it said “The on-sale date for 2027 Y…
-- Checked: 2026-12-22
+- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 29, 2026). The overview page says “register today, either online or in person at…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/
 - Official provider: https://www.ymcaatlanta.org/cherokee-outdoor-y-camp-overview
 
@@ -129,8 +129,8 @@
 - Price: Cost not yet posted
 - Hours / location: Hours: not announced yet. Location: Georgia 4-H camp centers (overnight; Cobb County group)
 - 2027 dates / status: Published sessions: Jun 14–19, 2027; Jun 28 – Jul 3, 2027
-- Sign-up: Opens Feb 9–10, 2027
-- Checked: 2026-12-22
+- Sign-up: Cloverleaf Camp registration opens February 9, 2027. Specialty Camps (including Marine Resource, Senior, Wilderness Challenge, Senior Xtreme) open February 10, 2027. Camp information available beginning January 2, 2027.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-4-h-summer-camps-cloverleaf-senior-extreme-marine/
 - Official provider: https://extension.uga.edu/county-offices/cobb/4-h-youth-development/summer-camp.html
 
@@ -140,8 +140,8 @@
 - Price: $1,680 per 3-week session ($560/week equivalent)
 - Hours / location: Camp day 9:20am–4pm; before/after-care not listed (2027 hours). Location: 1055 Willeo Road, Roswell, GA 30075 (42-acre woods & meadows campus)
 - 2027 dates / status: Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
-- Sign-up: Summer 2027 registration begins in early January 2027 (official camp page, checked Mon Dec 21, 2026).
-- Checked: 2026-12-21
+- Sign-up: The official camp page says “Registration for Summer 2027 will begin in early January” and “Online registration is closed. Registration for 2027 will begin in early January.” No specific opening date is posted (checked…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/high-meadows-camp-roswell/
 - Official provider: https://highmeadowscamp.org/
 
@@ -149,21 +149,21 @@
 - Type: Camp
 - Ages: Ages 9–12
 - Price: From $400/week
-- Hours / location: Hours: not announced yet. Location: NOC Roswell outpost on the Chattahoochee River
-- 2027 dates / status: Summer weeks; 2027 dates not yet posted
-- Sign-up: See NOC youth programs page
-- Checked: 2026-12-22
+- Hours / location: Camp day 9am–3:30pm; before/after-care not listed (2027 hours). Location: NOC Roswell outpost on the Chattahoochee River
+- 2027 dates / status: 2027 dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027 (+3 more)
+- Sign-up: 2027 weeks are listed with Book Now links on https://noc.com/trips/chattahoochee-explorer-camp/ (checked Tue Dec 29, 2026). No separate registration-open date is printed.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/
 - Official provider: https://noc.com/chattahoochee-youth-programs/
 
 ### NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)
 - Type: Camp
-- Ages: Teens (Southeastern River Explorer 13–15)
-- Price: From $450/week (Chattahoochee); from $575 (Southeastern)
+- Ages: Ages 13–15
+- Price: From $450/week (Chattahoochee teen camp and Southeastern River Explorer)
 - Hours / location: Hours: not announced yet. Location: NOC Metro (Sandy Springs) outpost; day trips to nearby rivers
-- 2027 dates / status: Summer weeks; 2027 dates not yet posted
-- Sign-up: See NOC youth programs page
-- Checked: 2026-12-22
+- 2027 dates / status: Southeastern 2027 dates posted · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027; Jul 12–16, 2027 (+2 more)
+- Sign-up: Southeastern River Explorer 2027 weeks have Book Now links on the official trip page. The Chattahoochee teen camp page does not list 2027 week dates. See NOC youth programs page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/
 - Official provider: https://noc.com/chattahoochee-youth-programs/
 
@@ -206,8 +206,8 @@
 - Price: $350/week ages 5–10 ($280 for 4-day July 6–9 week); CIT ages 11–13 $275/week ($220 for July 6–9); save $20/week Jan 4–18
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Piedmont Park Conservancy Community Center, 1071 Piedmont Avenue NE, Atlanta, GA 30309 (Midtown)
 - 2027 dates / status: Published sessions: Feb 15–19, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
-- Sign-up: Summer 2027 registration, CIT applications, and scholarship applications open Monday, January 4, 2027 (CIT/scholarships at 9:00 a.m. ET); early registration ($20/week off) runs Jan 4–Jan 18, 2027 (checked Mon Dec 21…
-- Checked: 2026-12-21
+- Sign-up: The official page says EnviroVentures Summer Camp registration opens January 4, 2027, and “Registration itself will remain closed until January 4.” CIT applications open January 4, 2027, at 9:00 AM Eastern Time. Early…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/piedmont-park-enviroventures-summer-camp/
 - Official provider: https://piedmontpark.org/2027-fun-camp/
 
@@ -216,9 +216,9 @@
 - Ages: Saturday program: 6 years and up (must be 6 by September 1; parent or guardian must stay on site). Weekday sail camp: 9 years and up (must be 9 by September 1). All participants must be able to swim 25 yards; a swim test is given the first day.
 - Price: $400 AYC members / $550 non-members per weekday week; Saturday program $175 members / $400 non-members
 - Hours / location: Camp day 9:30am–4pm; before/after-care not listed. Location: Acworth, on Lake Allatoona (Atlanta Yacht Club)
-- 2027 dates / status: 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
-- Sign-up: The “Register Saturday Program” and “Register Weekday Program” buttons on the official youth programs page now link to Summer 2027 registration forms (one for the Saturday Junior Learn to Sail class, one for Youth Sail…
-- Checked: 2026-12-22
+- 2027 dates / status: 2027 registration forms show Class is Full · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
+- Sign-up: The “Register Saturday Program” and “Register Weekday Program” buttons link to Summer 2027 registration forms. Both forms currently show “Class is Full” for the listed camp weeks (checked Tue Dec 29, 2026). The youth…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/
 - Official provider: https://www.sailatl.org/youthprograms
 
@@ -240,7 +240,7 @@
 - Hours / location: Hours: not announced yet. Location: Woodruff Scout Camp, Blairsville (north Georgia mountains)
 - 2027 dates / status: Published sessions: Jun 6 – Jul 24, 2027
 - Sign-up: Through your troop; see council event page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/woodruff-scout-camp-summer-camp-scouts-bsa-troops/
 - Official provider: https://scoutingatl.org/council_event/summer-camp-wsc/
 
@@ -262,7 +262,7 @@
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Registration opens Feb 1 (per DNR page)
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-day-camps/
 - Official provider: https://georgiawildlife.com/Camps
 
@@ -273,7 +273,7 @@
 - Hours / location: Hours: not announced yet. Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Registration opens Feb 1 (per DNR page)
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-overnight-camps-fishing/
 - Official provider: https://georgiawildlife.com/Camps
 

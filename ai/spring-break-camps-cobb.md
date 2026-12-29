@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/spring-break-camps-cobb/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -13,7 +13,7 @@
 
 ## 2027 registration open or dates announced
 
-- [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
+- [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
 - [Marietta Cobb Museum of Art Youth Art Camps](https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-youth-art-camps/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
@@ -22,7 +22,7 @@
 - [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
 - [Cobb PARKS Creative Art Camps](https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/): The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
 - [Cobb PARKS Recreation Center Day Camps](https://atlantakidscamps.com/camps/cobb-parks-recreation-center-day-camps/): The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball…
-- [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
+- [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
 - [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 
@@ -31,13 +31,13 @@
 ### Alliance Theatre Drama Camps (Marietta)
 - Type: Camp
 - Ages: Rising K–8 (spring break: rising K–5)
-- Price: $435 per 5-day week; $375 per 4-day week
+- Price: $435 per 5-day week; $350 per 4-day week
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Woods-Wilkins Campus, 353 Lemon St NE, Marietta (and MCAA, 311 Aviation Rd)
-- 2027 dates / status: 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
-- Sign-up: The official Marietta (Cobb County) camps page now lists the same 2027 dates as the Alliance Theatre's main drama camps page: Returning Camper Priority Registration January 12–18, 2027 (for campers who joined Spring…
-- Checked: 2026-12-22
+- 2027 dates / status: 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
+- Sign-up: Official Cobb County camps page: Returning Camper Priority Registration January 12–18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale January 19, 2027 (Early Access Week…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/
-- Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-marietta/
+- Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-cobb/
 
 ### Marietta Cobb Museum of Art Youth Art Camps
 - Type: Camp
@@ -67,8 +67,8 @@
 - Price: $250 per camper (Winter Break Camp 2027 and Spring Break Camp 2027)
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- Sign-up: The official School Break Camps page now says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 22, 2026, about 7:17 AM ET; on Mon Dec 21…
-- Checked: 2026-12-22
+- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 29, 2026). Each line links to the City of…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/camps
 
@@ -130,11 +130,11 @@
 ### Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)
 - Type: Camp
 - Ages: Ages 5–14
-- Price: Break camps: $250/week half day (Feb, Apr 2027); $200/week half day (Dec 2026); full-day week $400 (Feb, Apr 2027), $341 (Dec 2026)
+- Price: Break camps: $249.99/week half day (Feb, Apr 2027); $199.99/week half day (New Year break); full-day week $399.99 (Feb, Apr 2027), $340.99 (New Year break)
 - Hours / location: Camp day 8:30am–3:30pm; before-care from 8am, after-care to 5pm. Location: Marietta (East Cobb)
-- 2027 dates / status: Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
-- Sign-up: “Limited Seats, Register Now!” — camps are listed with prices on the Code Ninjas East Cobb camps page (checked Mon Dec 21, 2026). No registration-open date is posted.
-- Checked: 2026-12-21
+- 2027 dates / status: Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
+- Sign-up: “Limited Seats, Register Now!” — camps are listed with prices on the Code Ninjas East Cobb camps page (checked Tue Dec 29, 2026). No registration-open date is posted.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/
 - Official provider: https://www.codeninjas.com/ga-marietta/camps
 

@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/theater-camps-atlanta/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -13,7 +13,7 @@
 
 ## 2027 registration open or dates announced
 
-- [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
+- [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
 - [Brittany Leazer Productions Theatre Camps (East Cobb)](https://atlantakidscamps.com/camps/brittany-leazer-productions-theatre-camps-east-cobb/): 2027 registration open · Published sessions: Jun 7–12, 2027; Jun 14–19, 2027; Jul 19–23, 2027
 - [Cobb PARKS Performing Arts Camps (Jennie T. Anderson Theatre)](https://atlantakidscamps.com/camps/cobb-parks-performing-arts-camps-jennie-t-anderson-theatre/): The official Winter 2026/2027 Activity Guide lists Moana Jr. Winter Break Theatre Camp at Sewell Mill…
 - [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
@@ -28,13 +28,13 @@
 ### Alliance Theatre Drama Camps (Marietta)
 - Type: Camp
 - Ages: Rising K–8 (spring break: rising K–5)
-- Price: $435 per 5-day week; $375 per 4-day week
+- Price: $435 per 5-day week; $350 per 4-day week
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Woods-Wilkins Campus, 353 Lemon St NE, Marietta (and MCAA, 311 Aviation Rd)
-- 2027 dates / status: 2027: Spring Break Apr 5–9 (rising K–5); Summer Camp June 14–July 23 (rising grades K–8). The official…
-- Sign-up: The official Marietta (Cobb County) camps page now lists the same 2027 dates as the Alliance Theatre's main drama camps page: Returning Camper Priority Registration January 12–18, 2027 (for campers who joined Spring…
-- Checked: 2026-12-22
+- 2027 dates / status: 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
+- Sign-up: Official Cobb County camps page: Returning Camper Priority Registration January 12–18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale January 19, 2027 (Early Access Week…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/
-- Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-marietta/
+- Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-cobb/
 
 ### Brittany Leazer Productions Theatre Camps (East Cobb)
 - Type: Camp
@@ -97,8 +97,8 @@
 - Price: 2027: $945/week day camp; $1,645/week overnight camp
 - Hours / location: Hours: not announced yet. Location: Emory University (Evans Hall), Atlanta
 - 2027 dates / status: Published sessions: Jun 13–18, 2027; Jun 20–25, 2027; Jul 11–16, 2027
-- Sign-up: 2027 registration linked from https://campflix.com/sessions/ (checked Tue Dec 22, 2026).
-- Checked: 2026-12-22
+- Sign-up: 2027 registration is linked from https://campflix.com/ and https://campflix.com/sessions/ (checked Tue Dec 29, 2026).
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-flix-filmmaking-camp-emory/
 - Official provider: https://campflix.com/
 
@@ -108,10 +108,10 @@
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Midtown Atlanta (1404 Spring St. NW at 18th St.)
 - 2027 dates / status: Published sessions: Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
-- Sign-up: The official page now says “Puppet Camp 2027: Registration is Now Open” (checked Tue Dec 22, 2026). Register on the official Puppet Camp page. Price is still not shown on that page.
-- Checked: 2026-12-22
+- Sign-up: The official page says “Puppet Camp 2027: Registration is Now Open” (checked Tue Dec 29, 2026). Register on the official Puppet Camp page. Price is still not shown on that page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/center-for-puppetry-arts-puppet-camp/
-- Official provider: https://puppet.org/workshops-classes/puppet-camp/
+- Official provider: https://puppet.org/puppet-camp/
 
 ### MJCCA Day Camps (Dunwoody)
 - Type: Camp

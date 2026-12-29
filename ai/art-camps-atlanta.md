@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/art-camps-atlanta/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -100,8 +100,8 @@
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Marietta, about 2 miles from the Square (main campus 700 Cobb Parkway North; Primary School 830 Damar Road)
 - 2027 dates / status: 2027 dates not announced yet. (The official page is titled around Summer 2026: weeks starting June 1, 2026…
-- Sign-up: The official page says “Registration for Summer 2027 will open in early 2027. Check back for updates!” (checked Tue Dec 22, 2026; no specific opening date is posted). 2027 session dates and prices are not posted yet.
-- Checked: 2026-12-22
+- Sign-up: The official page says “Registration for Summer 2027 will open in early 2027. Check back for updates!” (checked Tue Dec 29, 2026; no specific opening date is posted). 2027 session dates and prices are not posted yet.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/walker-school-summer-programs/
 - Official provider: https://www.thewalkerschool.org/walker-summer-camp
 
@@ -111,10 +111,10 @@
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Midtown Atlanta (1404 Spring St. NW at 18th St.)
 - 2027 dates / status: Published sessions: Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
-- Sign-up: The official page now says “Puppet Camp 2027: Registration is Now Open” (checked Tue Dec 22, 2026). Register on the official Puppet Camp page. Price is still not shown on that page.
-- Checked: 2026-12-22
+- Sign-up: The official page says “Puppet Camp 2027: Registration is Now Open” (checked Tue Dec 29, 2026). Register on the official Puppet Camp page. Price is still not shown on that page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/center-for-puppetry-arts-puppet-camp/
-- Official provider: https://puppet.org/workshops-classes/puppet-camp/
+- Official provider: https://puppet.org/puppet-camp/
 
 ### EK's Art Barn Summer Art and Pottery Camps
 - Type: Camp

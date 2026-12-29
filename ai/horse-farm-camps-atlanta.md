@@ -7,7 +7,7 @@
 
 ## Summary
 - Listings: 10 (10 camps, 0 classes)
-- 2027 registration open: 2
+- 2027 registration open: 3
 - 2027 dates or sessions published: 6
 - Numeric starting prices on file: $150 to $900 across 7 listings (3 have no numeric starting price)
 
@@ -17,7 +17,7 @@
 - [Camp Kingfisher at the Chattahoochee Nature Center](https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/): Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - [EK's Art Barn Summer Art and Pottery Camps](https://atlantakidscamps.com/camps/eks-art-barn-summer-art-and-pottery-camps/): 2027 dates not announced yet. The official camp page lists June 8–12, June 22–26, July 6–10, and July 20–24…
 - [The Art Barn Art & Animal Summer Camp](https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/): 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
-- [Zoo Atlanta Spring Break Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-spring-break-safari-camp/): Published sessions: Apr 5–9, 2027
+- [Zoo Atlanta Spring Break Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-spring-break-safari-camp/): 2027 spring break registration linked · Published sessions: Apr 5–9, 2027
 - [Zoo Atlanta Summer Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/): Published sessions: Jun 1 – Jul 30, 2027
 
 ## All programs
@@ -71,9 +71,9 @@
 - Ages: Ages 5–11
 - Price: $400/week ($350 Zoo Atlanta members)
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 5pm (2027 hours). Location: Grant Park, Atlanta (Education Conservation Gate, 800 Cherokee Ave SE)
-- 2027 dates / status: Published sessions: Apr 5–9, 2027
-- Sign-up: See Zoo Atlanta Spring Break Safari Camp page to register (checked Mon Dec 21, 2026).
-- Checked: 2026-12-21
+- 2027 dates / status: 2027 spring break registration linked · Published sessions: Apr 5–9, 2027
+- Sign-up: The official Spring Break Safari Camp page has a “Register Now” button linking to Zoo Atlanta’s 2027 spring break camp registration (checked Tue Dec 29, 2026). No registration-open date is printed.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/zoo-atlanta-spring-break-safari-camp/
 - Official provider: https://zooatlanta.org/program/spring-break-camp/
 
@@ -95,7 +95,7 @@
 - Hours / location: Camp day 8:30am–1pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: East Cobb
 - 2027 dates / status: Last season (2026): sold out. 2027 not announced yet · 2026 weeks May 25–July 24
 - Sign-up: 2026: every week FULL as of May 7, 2026
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/east-cobb-stables-summer-horse-camp/
 - Official provider: https://eastcobbstables.com/summer-camp/
 
@@ -117,7 +117,7 @@
 - Hours / location: Hours: not announced yet. Location: 9770 Autrey Mill Rd, Johns Creek
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: 2027 not yet announced
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-autrey-mill-nature-history-and-live-animals/
 - Official provider: https://autreymill.org/programs/summer-camp/
 

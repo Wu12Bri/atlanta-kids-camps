@@ -2,13 +2,13 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/classes/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 27 (0 camps, 27 classes)
 - 2027 registration open: 1
-- 2027 dates or sessions published: 10
+- 2027 dates or sessions published: 11
 - Numeric starting prices on file: Free to $150 across 11 listings (16 have no numeric starting price)
 - Free or library listings: 7 (Cobb Library “The Basics” Storytime, Cobb Library Family Storytime (Vinings), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill), Cobb Library LEGO Club (Powder Springs) and Decatur Makers Youth Programs)
 
@@ -18,6 +18,7 @@
 - [Cobb Library Family Storytime (Vinings)](https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/): Wed Jan 20, 2027, 10:30–11:30 AM
 - [Cobb Library Prek Bilingual Storytime (Sibley)](https://atlantakidscamps.com/camps/cobb-library-prek-bilingual-storytime-sibley/): Wed Jan 27, 2027, 10:30–11:15 AM
 - [Cobb Library Baby Storytime (Mountain View)](https://atlantakidscamps.com/camps/cobb-library-baby-storytime-mountain-view/): Wed Jan 27, 2027, 10:30–11:00 AM
+- [Cobb Library LEGO Club (Sewell Mill)](https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/): Tuesdays 4–5 p.m. The latest Sewell Mill LEGO Club session posted on the county events calendar is Tuesday…
 - [Cobb Library LEGO Club (Powder Springs)](https://atlantakidscamps.com/camps/cobb-library-lego-club-powder-springs/): 1st and 3rd Tuesday of every month, Jan–Apr 2027, 4:00–5:00 p.m. (e.g., Tue Jan 5, Tue Jan 19, Tue Feb 2…
 - [Marietta Cobb Museum of Art Studio & Youth Classes](https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-studio-and-youth-classes/): Ongoing studio classes (clay, printmaking, stained glass, glass fusing, painting, drawing, digital art and…
 - [Cobb PARKS Youth Tennis Lessons & Clinics](https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/): The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
@@ -34,7 +35,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta (Mountain View Regional Library)
 - 2027 dates / status: Tue Mar 9, 2027 (announced on county events calendar)
 - Sign-up: See county event page for details
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-the-basics-storytime/
 - Official provider: https://www.cobbcounty.gov/events/2027-03-09basics-storytime-series-presented-cobb-collaborative-0
 
@@ -56,7 +57,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Sibley Library, 1539 South Cobb Drive, Marietta
 - 2027 dates / status: Wed Jan 27, 2027, 10:30–11:15 AM
 - Sign-up: See county event page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-prek-bilingual-storytime-sibley/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-27prek-bilingual-storytime
 
@@ -67,9 +68,20 @@
 - Hours / location: Hours as listed in the dates line. Location: Mountain View Regional Library, 3320 Sandy Plains Road, Marietta
 - 2027 dates / status: Wed Jan 27, 2027, 10:30–11:00 AM
 - Sign-up: No registration required
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-baby-storytime-mountain-view/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-27baby-storytime
+
+### Cobb Library LEGO Club (Sewell Mill)
+- Type: Class
+- Ages: Ages 5–12
+- Price: Free
+- Hours / location: Hours as listed in the dates line. Location: Sewell Mill Library, 2051 Lower Roswell Rd, Marietta (East Cobb)
+- 2027 dates / status: Tuesdays 4–5 p.m. The latest Sewell Mill LEGO Club session posted on the county events calendar is Tuesday…
+- Sign-up: Drop in; registration is not required
+- Checked: 2026-12-29
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/
+- Official provider: https://www.cobbcounty.gov/events/2026-12-15lego-club-0
 
 ### Cobb Library LEGO Club (Powder Springs)
 - Type: Class
@@ -78,7 +90,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Powder Springs Library, 4181 Atlanta St, Powder Springs
 - 2027 dates / status: 1st and 3rd Tuesday of every month, Jan–Apr 2027, 4:00–5:00 p.m. (e.g., Tue Jan 5, Tue Jan 19, Tue Feb 2…
 - Sign-up: Free; see event page
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-lego-club-powder-springs/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-05lego-club
 
@@ -144,7 +156,7 @@
 - Hours / location: Hours: not announced yet. Location: Mountain View, Central (Marietta), West Cobb (Powder Springs), South Cobb (Austell) aquatic centers
 - 2027 dates / status: Seasonal sessions (winter, spring, summer, fall)
 - Sign-up: Posted registration dates: residents Jan 8, Feb 26, May 14 and Aug 6 at 7 p.m.; non-residents the next day at 9 a.m. (2027 dates not separately announced)
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-swim-lessons/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/aquatics
 
@@ -155,7 +167,7 @@
 - Hours / location: Hours: not announced yet. Location: Metro Atlanta YMCA branches (incl. McCleskey-East Cobb, Northeast Cobb)
 - 2027 dates / status: Ongoing sessions by branch
 - Sign-up: Open by branch
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/ymca-of-metro-atlanta-swim-lessons/
 - Official provider: https://www.ymcaatlanta.org/swim/swim-lessons
 
@@ -166,20 +178,9 @@
 - Hours / location: Hours: not announced yet. Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Ongoing seasonal classes
 - Sign-up: Through Smyrna's online registration
-- Checked: 2026-12-22
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/smyrna-parks-and-recreation-youth-classes/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/youth-programs
-
-### Cobb Library LEGO Club (Sewell Mill)
-- Type: Class
-- Ages: Ages 5–12
-- Price: Free
-- Hours / location: Hours as listed in the dates line. Location: Sewell Mill Library, 2051 Lower Roswell Rd, Marietta (East Cobb)
-- 2027 dates / status: Tuesdays 4–5 p.m. (e.g., Nov 17, 2026)
-- Sign-up: Drop in
-- Checked: 2026-12-22
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/
-- Official provider: https://www.cobbcounty.gov/events/2026-11-17lego-club-0
 
 ### The Art Place at Mountain View Arts Classes
 - Type: Class
@@ -286,8 +287,8 @@
 - Price: $65 per player
 - Hours / location: Hours: not announced yet. Location: Games at Stars & Strikes in Woodstock, GA; church campus 955 Johnson Ferry Road, Marietta, GA 30068
 - 2027 dates / status: Season listed as January–February (year not stated on the page).
-- Sign-up: The official youth sports page now lists registration as open (“CLICK HERE,” checked Tue Dec 22, 2026). Games are listed at Stars & Strikes in Woodstock, GA, and participants as Kindergarten–adult. The page labels this…
-- Checked: 2026-12-22
+- Sign-up: The official youth sports page lists registration as “CLICK HERE” (checked Tue Dec 29, 2026). Games are listed at Stars & Strikes in Woodstock, GA, and participants as Kindergarten–adult. The page labels this program…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-shine-bowling-youth/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -297,8 +298,8 @@
 - Price: $130 early bird / $145 after Oct. 6
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: Season listed as November–February (year not stated on the page). Practice once a week for one hour; games…
-- Sign-up: The youth sports page says registration is now open (checked Tue Dec 22, 2026). No separate 2027 opening date is posted.
-- Checked: 2026-12-22
+- Sign-up: The youth sports page says “Registration is now open!” (checked Tue Dec 29, 2026). No separate 2027 opening date is posted. Years are not stated on the page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-upward-basketball/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -308,8 +309,8 @@
 - Price: See youth sports page
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: A January–May season is listed, with registration shown as open. A fall season is listed as August–December…
-- Sign-up: The January–May season is listed as registration open now (checked Tue Dec 22, 2026). The fall season is listed as registration opens in May (no specific date or year posted).
-- Checked: 2026-12-22
+- Sign-up: The January–May season is listed as “Registration: OPEN NOW” (checked Tue Dec 29, 2026). The fall season is listed as registration opens in May (no specific date or year posted).
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-worship-through-dance/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
@@ -319,8 +320,8 @@
 - Price: See youth sports page (league fees posted there)
 - Hours / location: Hours: not announced yet. Location: 955 Johnson Ferry Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: Baseball, softball and volleyball seasons are listed as February–May; special needs basketball as March–May.…
-- Sign-up: The official youth sports page now lists Upward Baseball and Upward Softball registration as “NOW OPEN!” and Upward Volleyball as “CLICK HERE” (checked Tue Dec 22, 2026). Special Needs Basketball registration is now…
-- Checked: 2026-12-22
+- Sign-up: The official youth sports page lists Upward Baseball and Upward Softball registration as “NOW OPEN!” and Upward Volleyball as “CLICK HERE” (checked Tue Dec 29, 2026). Special Needs Basketball registration is listed as…
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/johnson-ferry-spring-youth-sports-leagues-baseball-softball/
 - Official provider: https://www.johnsonferry.org/youthsports/
 
