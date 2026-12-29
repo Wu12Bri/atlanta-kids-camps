@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/unique-camps-atlanta/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -16,7 +16,7 @@
 - [Camp Sparkles Smyrna](https://atlantakidscamps.com/camps/camp-sparkles-smyrna/): Winter 2027 registration date listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Cobb 4-H Wilderness Challenge Camp at Wahsega (overnight)](https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/): Published sessions: Jul 12–16, 2027
 - [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 21–24, 2026; Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
-- [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
+- [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
 - [Premier Fencing Alliance Beginner/Intermediate Summer Camp](https://atlantakidscamps.com/camps/premier-fencing-alliance-beginner-intermediate-summer-camp/): 2027 dates not announced yet. The page now lists May 24–28 (ages 9–11) and June 7–11 (ages 11–18) without a…
 - [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms now linked · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
@@ -74,12 +74,12 @@
 
 ### Hand, Hoof and Heart Summer Farm & Horse Camps
 - Type: Camp
-- Ages: Ages 5–15 depending on week (Own A Pone 7–12; farm week 3rd grade and up)
-- Price: $150 non-refundable deposit per week (2026)
-- Hours / location: Camp day 9am–2pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Acworth
-- 2027 dates / status: Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
-- Sign-up: All 2026 camps full. Pre-registration/waitlist form open for 2027
-- Checked: 2026-12-22
+- Ages: Ages 5–16 depending on week (Camp All For One 5–16; Own A Pone 7–13; farm week 3rd grade and up)
+- Price: $150 per week (2027)
+- Hours / location: Camp day 9am–2pm; before/after-care not listed (2027 hours). Location: Acworth
+- 2027 dates / status: 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
+- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/
 - Official provider: https://www.handhoofheart.org/summercamps
 

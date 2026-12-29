@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/free-kids-programs-cobb/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -25,7 +25,7 @@
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Cobb County School District After School Program (ASP)](https://atlantakidscamps.com/camps/cobb-county-school-district-after-school-program-asp/): 2026–2027 school year (Eleyo program window Jul 20, 2026–May 19, 2027). Operates after school until 6:00…
 - [Cobb PARKS Recreation Center Day Camps](https://atlantakidscamps.com/camps/cobb-parks-recreation-center-day-camps/): The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball…
-- [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
+- [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
 - [McCleskey-East Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/mccleskey-east-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Northeast Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/northeast-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 
@@ -154,12 +154,12 @@
 
 ### Hand, Hoof and Heart Summer Farm & Horse Camps
 - Type: Camp
-- Ages: Ages 5–15 depending on week (Own A Pone 7–12; farm week 3rd grade and up)
-- Price: $150 non-refundable deposit per week (2026)
-- Hours / location: Camp day 9am–2pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Acworth
-- 2027 dates / status: Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
-- Sign-up: All 2026 camps full. Pre-registration/waitlist form open for 2027
-- Checked: 2026-12-22
+- Ages: Ages 5–16 depending on week (Camp All For One 5–16; Own A Pone 7–13; farm week 3rd grade and up)
+- Price: $150 per week (2027)
+- Hours / location: Camp day 9am–2pm; before/after-care not listed (2027 hours). Location: Acworth
+- 2027 dates / status: 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
+- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/
 - Official provider: https://www.handhoofheart.org/summercamps
 

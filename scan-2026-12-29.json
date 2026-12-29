@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-29",
+ "zone": "America/New_York",
+ "live_baseline_commit": "7875e60",
+ "listings_before": 165,
+ "listings_after": 165,
+ "new_or_changed": [
+  {
+   "name": "Hand, Hoof and Heart Summer Farm & Horse Camps",
+   "change": "Official page now says '2027 Dates are out!' and 'Registration opens January 15th 2027'. Camp All For One June 7–11, 2027 (ages 5–16); Camp Own A Pone June 21–25, 2027 (ages 7–13); Camp Future Farmers July 5–9 (listed under Summer Camps 2027; 3rd grade and up). 9 a.m.–2 p.m., $150 per week.",
+   "source_url": "https://www.handhoofheart.org/summercamps"
+  }
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: 2027 golf not announced (still Introductory Golf Camp 2026, June 15–18, Registration: FULL). Special Needs Bowling: Registration CLICK HERE, January–February. Upward Baseball and Softball NOW OPEN!; Special Needs Basketball registration opens in January.",
+  "Jitterbug /summer-camps-2027 still 404; sitemap unchanged.",
+  "No other new 2027 registration announcements on verified pages."
+ ],
+ "could_not_verify": [
+  "https://zooatlanta.org/camps/",
+  "https://zooatlanta.org/program/summer-camp/",
+  "https://zooatlanta.org/program/spring-break-camp/",
+  "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/",
+  "https://eastcobbstables.com/summer-camp/",
+  "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026",
+  "https://southernmuseum.org/event/model-train-summer-camp-8/",
+  "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+  "https://www.aischool.org/community/summer-camps-2027",
+  "https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?sched_ids%5B%5D=1363985&schedule_id=camps",
+  "https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?sched_ids%5B%5D=1363986&schedule_id=camps",
+  "https://leagues.bluesombrero.com/sandyspringstennis"
+ ]
+}

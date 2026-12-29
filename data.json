@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-28",
+  "verified_date": "2026-12-29",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -1305,16 +1305,16 @@
    "provider": "Hand, Hoof and Heart",
    "area": "Acworth",
    "category": "Farm & horse camp (horse care, goats/sheep/chickens, gardening; one inclusive week)",
-   "ages": "5–15 depending on week (Own A Pone 7–12; farm week 3rd grade and up)",
-   "price_week": "$150 non-refundable deposit per week (2026)",
+   "ages": "5–16 depending on week (Camp All For One 5–16; Own A Pone 7–13; farm week 3rd grade and up)",
+   "price_week": "$150 per week (2027)",
    "price_low": 150,
-   "price_note": "Camps are made financially accessible through a camp scholarship fundraiser. 'Camp All For One' is inclusive of campers with special needs (meet-and-greet required).",
-   "dates": "2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced",
-   "registration": "All 2026 camps full. Pre-registration/waitlist form open for 2027",
+   "price_note": "2027: Camp All For One and Camp Future Farmers list $150 as non-refundable. Camps are made financially accessible through a camp scholarship fundraiser. 'Camp All For One' is inclusive of campers with special needs (meet-and-greet required).",
+   "dates": "2027 weeks: Camp All For One June 7–11, 2027; Camp Own A Pone June 21–25, 2027; Camp Future Farmers July 5–9 (listed under Summer Camps 2027). All 9 a.m.–2 p.m.",
+   "registration": "2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page.",
    "source_url": "https://www.handhoofheart.org/summercamps",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-29",
    "free_low_cost": true,
-   "status_flag": "Last season (2026): all weeks filled. 2027 pre-registration list is open",
+   "status_flag": "2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled.",
    "county": "cobb",
    "interests": [
     "farm",
@@ -1323,16 +1323,34 @@
     "unusual"
    ],
    "age_min": 5,
-   "age_max": 15,
+   "age_max": 16,
    "hours_start": "09:00",
    "hours_end": "14:00",
    "before_care": null,
    "after_care": null,
-   "hours_year": 2026,
-   "sessions": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-07-05",
+     "end": "2027-07-09"
+    }
+   ],
    "summer": true,
    "overnight": false,
-   "reg_dates": null,
+   "reg_dates": [
+    {
+     "date": "2027-01-15",
+     "label": "Summer 2027 registration opens"
+    }
+   ],
    "type": "camp",
    "slug": "hand-hoof-and-heart-summer-farm-and-horse-camps"
   },

@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/cobb/
-> Last verified listings on this hub: 2026-12-28
+> Last verified listings on this hub: 2026-12-29
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -29,7 +29,7 @@
 - [Cobb Library Prek Bilingual Storytime (Sibley)](https://atlantakidscamps.com/camps/cobb-library-prek-bilingual-storytime-sibley/): Wed Jan 27, 2027, 10:30–11:15 AM
 - [Cobb Library Baby Storytime (Mountain View)](https://atlantakidscamps.com/camps/cobb-library-baby-storytime-mountain-view/): Wed Jan 27, 2027, 10:30–11:00 AM
 - [ALTA Junior Tennis Leagues (Spring 2027)](https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/): Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
-- [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
+- [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
 - [Camp Acworth Summer Day Camp](https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/): 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - [Cobb Library LEGO Club (Powder Springs)](https://atlantakidscamps.com/camps/cobb-library-lego-club-powder-springs/): 1st and 3rd Tuesday of every month, Jan–Apr 2027, 4:00–5:00 p.m. (e.g., Tue Jan 5, Tue Jan 19, Tue Feb 2…
 - [Cobb 4-H Wilderness Challenge Camp at Wahsega (overnight)](https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/): Published sessions: Jul 12–16, 2027
@@ -230,12 +230,12 @@
 
 ### Hand, Hoof and Heart Summer Farm & Horse Camps
 - Type: Camp
-- Ages: Ages 5–15 depending on week (Own A Pone 7–12; farm week 3rd grade and up)
-- Price: $150 non-refundable deposit per week (2026)
-- Hours / location: Camp day 9am–2pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Acworth
-- 2027 dates / status: Last season (2026): all weeks filled. 2027 pre-registration list is open · 2026 weeks: June 1–5, June 8–12, June 22–26 (9 a.m.–2 p.m.); 2027 dates not yet announced
-- Sign-up: All 2026 camps full. Pre-registration/waitlist form open for 2027
-- Checked: 2026-12-22
+- Ages: Ages 5–16 depending on week (Camp All For One 5–16; Own A Pone 7–13; farm week 3rd grade and up)
+- Price: $150 per week (2027)
+- Hours / location: Camp day 9am–2pm; before/after-care not listed (2027 hours). Location: Acworth
+- 2027 dates / status: 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
+- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page.
+- Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/
 - Official provider: https://www.handhoofheart.org/summercamps
 
