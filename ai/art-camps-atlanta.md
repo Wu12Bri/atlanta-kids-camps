@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/art-camps-atlanta/
-> Last verified listings on this hub: 2026-12-29
+> Last verified listings on this hub: 2026-12-30
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -15,7 +15,7 @@
 
 - [Camp Ruach](https://atlantakidscamps.com/camps/camp-ruach/): 2027 dates not announced yet. The page says families may enroll for one week, all nine weeks, or picked…
 - [Cobb PARKS Creative Art Camps](https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/): The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
-- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
+- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 camps posted; summer registration opens January 1 · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Marietta Cobb Museum of Art Youth Art Camps](https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-youth-art-camps/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - [Mount Paran Christian School Summer Programs](https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/): 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
@@ -52,12 +52,12 @@
 
 ### Jitterbug Performing Arts Camps (Smyrna)
 - Type: Camp
-- Ages: Ages 2½–10 (must be potty independent)
+- Ages: Summer 2027: 2.5–11; school-break camps: 2.5–7 with select extended-age camps (must be potty independent)
 - Price: See provider page
-- Hours / location: Camp day 9am–3pm; before-care from 8am, after-care to 5pm. Location: 1306 Concord Rd, Smyrna
-- 2027 dates / status: Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
-- Sign-up: Spring 2027 camp registration is open: the official camps page says “spring 2027 Camp Registration now open” (opened Wed Dec 16, 2026 at 10 a.m.). The new “Summer Camps 2027” page (linked from the site menu since this…
-- Checked: 2026-12-23
+- Hours / location: Camp day 9am–3pm; before-care from 8am, after-care to 5pm (2027 hours). Location: 1306 Concord Rd, Smyrna
+- 2027 dates / status: Summer 2027 camps posted; summer registration opens January 1 · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- Sign-up: Spring 2027 camp registration is open: the official camps page (https://www.jitterbugperformingarts.com/camps) says “SPRING 2027 REGISTRATION NOW OPEN!” (opened Wed Dec 16, 2026 at 10 a.m.). The official Summer Camps…
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/
 - Official provider: https://www.jitterbugperformingarts.com/camps
 
@@ -152,11 +152,11 @@
 ### The Art Barn Art & Animal Summer Camp
 - Type: Camp
 - Ages: Ages 5–12
-- Price: $450
+- Price: $450 until March 15; $475 starting March 16 (2027 camp)
 - Hours / location: Camp day 9:30am–3pm; before/after-care not listed (2027 hours). Location: Canton (208 Roper Road, Cherokee County), described on the official page as conveniently located to Cherokee, Cobb, DeKalb, Fulton and Forsyth
 - 2027 dates / status: 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-25
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/
 - Official provider: https://www.theartbarn.com/camp
 

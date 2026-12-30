@@ -60,7 +60,7 @@
 - Price: $345 per 5-day session
 - Hours / location: Camp day 9am–1pm; before/after-care not listed (2027 hours). Location: Sandy Springs
 - 2027 dates / status: 2027 brochure & pricing posted · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027
-- Sign-up: Register at https://leagues.bluesombrero.com/sandyspringstennis (official 2027 Junior Pickleball Summer Camp brochure posted on the camp page, checked Tue Dec 29, 2026). On Dec 29, 2026 that registration URL redirected…
+- Sign-up: Register at https://leagues.bluesombrero.com/sandyspringstennis (official 2027 Junior Pickleball Summer Camp brochure posted on the camp page, checked Tue Dec 29, 2026). On Dec 30, 2026 that URL was available again and…
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/sandy-springs-racquet-center-junior-pickleball-summer-camp/
 - Official provider: http://sandyspringstennis.com/summer-camps
@@ -71,7 +71,7 @@
 - Price: 2027: 5-day weeks $345 (9am–1pm), $280 (1pm–4pm), $475 (9am–4pm); 4-day June 1–4 week $276 / $224 / $380
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Sandy Springs
 - 2027 dates / status: 2027 brochure & pricing posted · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: Register at https://leagues.bluesombrero.com/sandyspringstennis (official 2027 Tennis & Racquet Sports brochure posted on the camp page, checked Tue Dec 29, 2026). On Dec 29, 2026 that registration URL redirected to a…
+- Sign-up: Register at https://leagues.bluesombrero.com/sandyspringstennis (official 2027 Tennis & Racquet Sports brochure posted on the camp page, checked Tue Dec 29, 2026). On Dec 30, 2026 that URL was available again and…
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/sandy-springs-racquet-center-junior-tennis-summer-camp/
 - Official provider: http://sandyspringstennis.com/summer-camps

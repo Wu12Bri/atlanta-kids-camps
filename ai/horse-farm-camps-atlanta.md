@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/horse-farm-camps-atlanta/
-> Last verified listings on this hub: 2026-12-29
+> Last verified listings on this hub: 2026-12-30
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -58,11 +58,11 @@
 ### The Art Barn Art & Animal Summer Camp
 - Type: Camp
 - Ages: Ages 5–12
-- Price: $450
+- Price: $450 until March 15; $475 starting March 16 (2027 camp)
 - Hours / location: Camp day 9:30am–3pm; before/after-care not listed (2027 hours). Location: Canton (208 Roper Road, Cherokee County), described on the official page as conveniently located to Cherokee, Cobb, DeKalb, Fulton and Forsyth
 - 2027 dates / status: 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-25
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/
 - Official provider: https://www.theartbarn.com/camp
 

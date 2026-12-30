@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/theater-camps-atlanta/
-> Last verified listings on this hub: 2026-12-29
+> Last verified listings on this hub: 2026-12-30
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -16,7 +16,7 @@
 - [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
 - [Brittany Leazer Productions Theatre Camps (East Cobb)](https://atlantakidscamps.com/camps/brittany-leazer-productions-theatre-camps-east-cobb/): 2027 registration open · Published sessions: Jun 7–12, 2027; Jun 14–19, 2027; Jul 19–23, 2027
 - [Cobb PARKS Performing Arts Camps (Jennie T. Anderson Theatre)](https://atlantakidscamps.com/camps/cobb-parks-performing-arts-camps-jennie-t-anderson-theatre/): The official Winter 2026/2027 Activity Guide lists Moana Jr. Winter Break Theatre Camp at Sewell Mill…
-- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
+- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 camps posted; summer registration opens January 1 · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Strand Academy Summer Theatre Camps (Marietta Square)](https://atlantakidscamps.com/camps/strand-academy-summer-theatre-camps-marietta-square/): Published sessions: Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027
 - [Alliance Theatre Drama Camps (Midtown)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-midtown/): 2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6. The Midtown overview prints June 1 – August 6…
 - [Camp Flix Filmmaking Camp (Emory)](https://atlantakidscamps.com/camps/camp-flix-filmmaking-camp-emory/): Published sessions: Jun 13–18, 2027; Jun 20–25, 2027; Jul 11–16, 2027
@@ -60,12 +60,12 @@
 
 ### Jitterbug Performing Arts Camps (Smyrna)
 - Type: Camp
-- Ages: Ages 2½–10 (must be potty independent)
+- Ages: Summer 2027: 2.5–11; school-break camps: 2.5–7 with select extended-age camps (must be potty independent)
 - Price: See provider page
-- Hours / location: Camp day 9am–3pm; before-care from 8am, after-care to 5pm. Location: 1306 Concord Rd, Smyrna
-- 2027 dates / status: Summer 2027 page removed (404) Dec 23 — confirm details with provider · School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027…
-- Sign-up: Spring 2027 camp registration is open: the official camps page says “spring 2027 Camp Registration now open” (opened Wed Dec 16, 2026 at 10 a.m.). The new “Summer Camps 2027” page (linked from the site menu since this…
-- Checked: 2026-12-23
+- Hours / location: Camp day 9am–3pm; before-care from 8am, after-care to 5pm (2027 hours). Location: 1306 Concord Rd, Smyrna
+- 2027 dates / status: Summer 2027 camps posted; summer registration opens January 1 · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- Sign-up: Spring 2027 camp registration is open: the official camps page (https://www.jitterbugperformingarts.com/camps) says “SPRING 2027 REGISTRATION NOW OPEN!” (opened Wed Dec 16, 2026 at 10 a.m.). The official Summer Camps…
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/
 - Official provider: https://www.jitterbugperformingarts.com/camps
 
