@@ -106,7 +106,7 @@
 - Hours / location: Hours: not announced yet. Location: East Cobb / Marietta (street address not listed on the camps page)
 - 2027 dates / status: 2027 dates not announced yet. The page says session dates for the next season are coming soon and asks…
 - Sign-up: The official camps page says session dates for the next season are coming soon and asks families to join an interest list. 2027 registration is not announced yet. Watch the official page.
-- Checked: 2026-12-24
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/shenanigans-farm-summer-horse-camps/
 - Official provider: https://shenanigansfarmga.com/camps
 

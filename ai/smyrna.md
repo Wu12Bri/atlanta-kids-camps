@@ -129,7 +129,7 @@
 - Hours / location: Hours: not announced yet. Location: Ivy Walk plaza #102, corner of Cumberland Parkway and South Atlanta Road, Smyrna
 - 2027 dates / status: Ongoing children’s group art classes; see the current class schedule on the school’s classes page (do not…
 - Sign-up: Pay and register through the school’s classes page (child registration form and ProCare link for first-time students). No 2027 term registration date is posted as a single deadline.
-- Checked: 2026-12-24
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/vinings-school-of-art-childrens-classes-smyrna/
 - Official provider: https://www.viningsschoolofart.com/classes.html
 

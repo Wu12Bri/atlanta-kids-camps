@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
-> Last verified listings on this hub: 2026-12-29
+> Last verified listings on this hub: 2026-12-30
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 24 (24 camps, 0 classes)
-- 2027 registration open: 7
-- 2027 dates or sessions published: 19
-- Numeric starting prices on file: $175 to $879 across 14 listings (10 have no numeric starting price)
+- Listings: 25 (25 camps, 0 classes)
+- 2027 registration open: 8
+- 2027 dates or sessions published: 20
+- Numeric starting prices on file: $75 to $879 across 15 listings (10 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -17,7 +17,7 @@
 - [Cobb 4-H Wilderness Challenge Camp at Wahsega (overnight)](https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/): Published sessions: Jul 12–16, 2027
 - [Georgia Bushcraft Adventure Summer Camp](https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
 - [Atlanta Archery Club “Way of the Bow” Summer Camp](https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/): Summer; 2027 dates not yet posted
-- [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 23…
+- [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 30…
 - [Bert Adams Scout Camp Summer Camp (Scouts BSA troops)](https://atlantakidscamps.com/camps/bert-adams-scout-camp-summer-camp-scouts-bsa-troops/): Published sessions: Jun 6 – Jul 3, 2027
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
@@ -28,6 +28,7 @@
 - [Nike Golf Camp at Berry College (Mount Berry, GA)](https://atlantakidscamps.com/camps/nike-golf-camp-at-berry-college-mount-berry-ga/): Published sessions: Jul 11–15, 2027
 - [Nike Golf Camp at Legacy Golf Links (Smyrna)](https://atlantakidscamps.com/camps/nike-golf-camp-at-legacy-golf-links-smyrna/): Published sessions: May 24–28, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 26–30, 2027
 - [Nike Soccer Camp with Oglethorpe University (Atlanta / Brookhaven)](https://atlantakidscamps.com/camps/nike-soccer-camp-with-oglethorpe-university-atlanta/): Published sessions: Jun 10–13, 2027; Jul 15–18, 2027
+- [Outdoors More Decatur Nature Camp](https://atlantakidscamps.com/camps/outdoors-more-decatur-nature-camp/): 2027 school-break dates posted · 2026-27 school-break dates announced: Holiday Break Dec. 21–23, 2026 and Jan. 4, 2027; Winter Break Feb.…
 - [Piedmont Park EnviroVentures Summer Camp](https://atlantakidscamps.com/camps/piedmont-park-enviroventures-summer-camp/): Published sessions: Feb 15–19, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
 - [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms show Class is Full · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
 - [Trees Atlanta Junior TreeKeeper Camps](https://atlantakidscamps.com/camps/trees-atlanta-junior-treekeeper-camps/): Published sessions: Feb 15–19, 2027; Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027 (+4 more)
@@ -84,9 +85,9 @@
 - Ages: Learn-to-Row general sessions: rising 7th–12th grade (no experience required). A high-school-only Learn-to-Row option is listed for rising 9th–12th.
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Roswell (AJRA Boathouse at Roswell River Landing, 245 Azalea Drive)
-- 2027 dates / status: 2027 dates not announced yet · The official page now says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 23…
-- Sign-up: The official page says “2027 Dates, Times, Pricing & Registration Coming Soon!” (checked Wed Dec 23, 2026).
-- Checked: 2026-12-23
+- 2027 dates / status: 2027 dates not announced yet · The official page says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 30…
+- Sign-up: The official page says “2027 Dates, Times, Pricing & Registration Coming Soon!” (checked Wed Dec 30, 2026).
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/
 - Official provider: https://www.atlantajuniors.com/summer-camps
 
@@ -200,6 +201,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/nike-soccer-camp-with-oglethorpe-university-atlanta/
 - Official provider: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-oglethorpe
 
+### Outdoors More Decatur Nature Camp
+- Type: Camp
+- Ages: Ages 5–15 (summer field trip ages 7–15 and on-site ages 5–10 were listed for the 2026 summer season)
+- Price: 2026-27 school-break: on site $75–$375/week; field trip $110–$550/week. 2027 summer price not announced
+- Hours / location: Camp day 9am–5pm; before/after-care not listed. Location: Decatur, GA (mailing address PO Box 2648, Decatur, GA 30031; street address not listed on the official site)
+- 2027 dates / status: 2027 school-break dates posted · 2026-27 school-break dates announced: Holiday Break Dec. 21–23, 2026 and Jan. 4, 2027; Winter Break Feb.…
+- Sign-up: The official school-break page says registration usually opens about 4–6 weeks before each session, and that enrollment for 2026-27 school breaks is found under “Enroll for 2026-27” on the Parent Dashboard when…
+- Checked: 2026-12-30
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/outdoors-more-decatur-nature-camp/
+- Official provider: https://www.outdoors-more.com/school-break-camp
+
 ### Piedmont Park EnviroVentures Summer Camp
 - Type: Camp
 - Ages: Ages 5–10 (Counselor in Training program for ages 11–13; campers must be 5 before session start)
@@ -251,7 +263,7 @@
 - Hours / location: Hours: not announced yet. Location: Gainesville (2125 Elachee Drive), in the 1,440-acre Chicopee Woods Preserve, north of metro Atlanta
 - 2027 dates / status: 2027 dates not announced yet.
 - Sign-up: The official page says to register online and that spots fill fast, but it does not post a 2027 registration date or a 2027 calendar. Watch the official page.
-- Checked: 2026-12-24
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-elachee/
 - Official provider: https://elachee.org/camps-programs/camp-elachee/
 
@@ -295,7 +307,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus, 4385 Lower Roswell Road)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 22–26 and July…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-24
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-fun-in-the-sun-camp/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 

@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/full-day-camps-working-parents/
-> Last verified listings on this hub: 2026-12-29
+> Last verified listings on this hub: 2026-12-30
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 31 (31 camps, 0 classes)
-- 2027 registration open: 19
-- 2027 dates or sessions published: 24
-- Numeric starting prices on file: $80 to $500 across 24 listings (7 have no numeric starting price)
+- Listings: 32 (32 camps, 0 classes)
+- 2027 registration open: 20
+- 2027 dates or sessions published: 25
+- Numeric starting prices on file: $75 to $500 across 25 listings (7 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -32,9 +32,10 @@
 - [Camp Invention at Sedalia Park Elementary (East Cobb)](https://atlantakidscamps.com/camps/camp-invention-at-sedalia-park-elementary-east-cobb/): Published sessions: Jun 7–10, 2027
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
+- [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 21–22, 2026 and Dec 28–29, 2026 have passed; Mon Jan 4, 2027 remains listed (8:00…
 - [MODA Design Camp 2027](https://atlantakidscamps.com/camps/moda-design-camp-2027/): Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027 (+1 more)
 - [Marietta Community School Summer Camp in the City](https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/): Published sessions: Jun 3 – Jul 16, 2027
+- [Outdoors More Decatur Nature Camp](https://atlantakidscamps.com/camps/outdoors-more-decatur-nature-camp/): 2027 school-break dates posted · 2026-27 school-break dates announced: Holiday Break Dec. 21–23, 2026 and Jan. 4, 2027; Winter Break Feb.…
 - [Sandy Springs Racquet Center Junior Tennis Summer Camp](https://atlantakidscamps.com/camps/sandy-springs-racquet-center-junior-tennis-summer-camp/): 2027 brochure & pricing posted · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Zoo Atlanta Summer Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/): Published sessions: Jun 1 – Jul 30, 2027
 
@@ -46,8 +47,8 @@
 - Price: $475/wk full day; $375/wk half day (registration form)
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Decatur (189 Sams St, Suite B, Decatur, GA 30030)
 - 2027 dates / status: Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break: reg form lists 04/06–04/10, 2027…
-- Sign-up: Registration is open for Spring & Summer 2027 (checked Thu Dec 24, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
-- Checked: 2026-12-24
+- Sign-up: Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-decatur-music-camps/
 - Official provider: https://www.cmcatlanta.com/index.php/cmc-decatur-camps
 
@@ -57,8 +58,8 @@
 - Price: $475/wk full day; $375/wk half day (registration form)
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Inman Park, Atlanta (1015 Edgewood Ave NE, Atlanta, GA 30307)
 - 2027 dates / status: Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break (April in Paris): event page lists…
-- Sign-up: Registration is open for Spring & Summer 2027 (checked Thu Dec 24, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
-- Checked: 2026-12-24
+- Sign-up: Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-inman-park-music-camps/
 - Official provider: https://www.cmcatlanta.com/index.php/cmc-l5p-camps
 
@@ -68,8 +69,8 @@
 - Price: $475/wk full day; $375/wk half day (registration form)
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Sandy Springs (1701 Brandon Hall Dr, Sandy Springs, GA 30350)
 - 2027 dates / status: Spring Break: April 5–9, 2027 (April in Paris). Summer 2027 (8am–6pm w/ free extended day; core hours…
-- Sign-up: Registration is open for Spring & Summer 2027 (checked Thu Dec 24, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
-- Checked: 2026-12-24
+- Sign-up: Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-sandy-springs-music-camps/
 - Official provider: https://www.cmcatlanta.com/index.php/cmc-dunwoody-camps
 
@@ -189,8 +190,8 @@
 - Price: 2027 price TBA (early bird up to 30% off in Jan 2027)
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Johns Creek (Homeschool Haven Collective, 10700 Abbotts Bridge Rd, Suite 140, Johns Creek, GA 30097; near H Mart)
 - 2027 dates / status: Summer 2027 weekly dates and themes will be announced by April 1, 2027. Full-day Mon–Fri 9:00 AM–4:00 PM…
-- Sign-up: Early Bird registration for Summer 2027 opens in January 2027 with up to 30% off (checked Thu Dec 24, 2026). Questions: alpharettaga@snapology.com or (678) 369-5633.
-- Checked: 2026-12-24
+- Sign-up: Early Bird registration for Summer 2027 opens in January 2027 with up to 30% off (checked Wed Dec 30, 2026). Questions: alpharettaga@snapology.com or (678) 369-5633.
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-alpharetta-grow-360-summer-camps/
 - Official provider: https://www.snapology.com/georgia-alpharetta/blog/summer_camps_2027/
 
@@ -254,9 +255,9 @@
 - Ages: Ages 4–13 (no experience required; ActiveKids lists 4–12 for July 5–9)
 - Price: $250/week (July 5–9 on ActiveKids; other weeks see provider)
 - Hours / location: Camp day 7:30am–5:30pm; before/after-care not listed (2027 hours). Location: Marietta Center for Advanced Academics, 311 Aviation Rd, Marietta (summer); 1440 Lucile Ave, Marietta (school breaks)
-- 2027 dates / status: Summer 2027 dates posted · School-break camps: Dec 28–29, 2026 and Mon Jan 4, 2027 (8:00 a.m.–4:00 p.m.; Dec 21–22 past). Summer 2027…
-- Sign-up: Summer 2027 dates posted on the official camps page (checked Wed Dec 23, 2026). July 5–9 'Best Week Ever' listed on ActiveKids at $250 (https://www.activekids.com/marietta-ga/performing-arts/camp/best-week-ever-2027).…
-- Checked: 2026-12-23
+- 2027 dates / status: Summer 2027 dates posted · School-break camps: Dec 21–22, 2026 and Dec 28–29, 2026 have passed; Mon Jan 4, 2027 remains listed (8:00…
+- Sign-up: Summer 2027 dates posted on the official camps page (checked Wed Dec 30, 2026). Holiday Break Camp #1 (Dec 21–22), Holiday Break Camp #2 (Dec 28–29) and the January 1 Day Camp (January 4, 2027) still have register…
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/
 - Official provider: https://www.cheeryourheartoutga.com/camps
 
@@ -281,6 +282,17 @@
 - Checked: 2026-12-28
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/
 - Official provider: https://mariettacommunityschool.arux.app/courses/category/232/summer-camp-2027
+
+### Outdoors More Decatur Nature Camp
+- Type: Camp
+- Ages: Ages 5–15 (summer field trip ages 7–15 and on-site ages 5–10 were listed for the 2026 summer season)
+- Price: 2026-27 school-break: on site $75–$375/week; field trip $110–$550/week. 2027 summer price not announced
+- Hours / location: Camp day 9am–5pm; before/after-care not listed. Location: Decatur, GA (mailing address PO Box 2648, Decatur, GA 30031; street address not listed on the official site)
+- 2027 dates / status: 2027 school-break dates posted · 2026-27 school-break dates announced: Holiday Break Dec. 21–23, 2026 and Jan. 4, 2027; Winter Break Feb.…
+- Sign-up: The official school-break page says registration usually opens about 4–6 weeks before each session, and that enrollment for 2026-27 school breaks is found under “Enroll for 2026-27” on the Parent Dashboard when…
+- Checked: 2026-12-30
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/outdoors-more-decatur-nature-camp/
+- Official provider: https://www.outdoors-more.com/school-break-camp
 
 ### Sandy Springs Racquet Center Junior Tennis Summer Camp
 - Type: Camp
@@ -310,8 +322,8 @@
 - Price: $499/week (2026 summer example)
 - Hours / location: Camp day 8:30am–4pm; before-care from 8am, after-care to 5pm (published 2026 hours; 2027 hours not announced yet). Location: 4281 Roswell Rd, Marietta (East Cobb)
 - 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: See studio schedule (checked Wed Dec 23, 2026: linked DuckDojo event is the completed July 27–31, 2026 week; main register page requires sign-in, and 2027 dates are not yet publicly posted).
-- Checked: 2026-12-23
+- Sign-up: See studio schedule (checked Wed Dec 30, 2026: linked DuckDojo event is the completed July 27–31, 2026 week; main register page requires sign-in, and 2027 dates are not yet publicly posted).
+- Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/flour-power-east-cobb-cooking-camps/
 - Official provider: https://flourpower.duckdojo.com/eastcobb/register/event/4644E6E74959406
 
