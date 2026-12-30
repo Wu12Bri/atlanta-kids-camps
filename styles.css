@@ -47,7 +47,7 @@ dl{margin:.6em 0;font-size:.9rem}dt{font-weight:700;color:var(--muted);font-size
 .filters .filter-actions .btn{margin-left:auto}
 .filters .filter-actions .btn{width:auto;flex:0 0 auto}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}.tag{font-size:.75rem;padding:2px 8px;border-radius:999px;background:#eef5f1;color:var(--teal);font-weight:600}
-.badge.odd{background:#fde7d9;color:#9a3d1f}.badge.kind{background:#e8eef8;color:#1e3a6e}
+.badge.odd{background:#fde7d9;color:#9a3d1f}.badge.kind{background:#e8eef8;color:#1e3a6e}.badge.nodates{background:#f1efea;color:#5b6b69}.notice.nodates{margin:10px 0}
 .chips{overflow-x:auto;-webkit-overflow-scrolling:touch}
 /* 2026-11-13 QA: mobile header on one scrollable row, no hero art on phones, chips scroll instead of wrapping 3 rows */
 .nav-hot{color:var(--coral)!important;font-weight:700!important}

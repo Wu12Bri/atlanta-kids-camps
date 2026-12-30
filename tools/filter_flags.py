@@ -4,7 +4,12 @@
 Used by sync_pages.py (camps.embedded.js), landing/town builders, and hub pages.
 Never invents dates, prices, aftercare, or open-status claims.
 """
-import datetime, re
+import datetime, os, re, sys
+sys.dont_write_bytecode = True
+_os_dir = os.path.dirname(os.path.abspath(__file__))
+if _os_dir not in sys.path:
+    sys.path.insert(0, _os_dir)
+import offering_state as offering
 
 FEB_START, FEB_END = "2027-02-01", "2027-02-28"
 SPRING_START, SPRING_END = "2027-04-01", "2027-04-30"
@@ -181,6 +186,7 @@ def stamp(c):
     d["seasons"] = seasons_of(c)
     d["feb_2027"] = covers_february_2027(c)
     d["spring_2027"] = covers_spring_2027(c)
+    d.update(offering.stamp_fields(c))
     return d
 
 

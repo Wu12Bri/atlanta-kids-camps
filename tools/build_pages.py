@@ -55,10 +55,12 @@ TOWNS = [
  dict(slug="roswell-summer-camps", town="Roswell", rx=ROSWELL,
       blurb="Roswell camps on and around the Chattahoochee, just across the river from East Cobb."),
 ]
-def town_items(t):
-    return sorted([c for c in C if t["rx"].search(area_txt(c)) or (t["town"] == "East Cobb" and "East Cobb" in c["name"])],
-                  key=lambda c: (c.get("type") == "class", c["name"]))
-def towns_for(c): return [t for t in TOWNS if c in t["_items"]]
+def town_items(t, visible_only=False):
+    items = [c for c in C if t["rx"].search(area_txt(c)) or (t["town"] == "East Cobb" and "East Cobb" in c["name"])]
+    if visible_only:
+        items = [c for c in items if not bl.offering.hide_from_browse(c)]
+    return sorted(items, key=lambda c: (c.get("type") == "class", c["name"]))
+def towns_for(c): return [t for t in TOWNS if c in t.get("_all", t.get("_items", []))]
 
 # ------------------------------------------------------------------ camp page helpers
 def fmt_range(a, b):
@@ -206,7 +208,7 @@ def camp_page(c, dialog):
             ("Where", e(c["area"]) + (f' · <strong>{e(cl)}</strong>' if cl else "")),
             ("Ages", e(bl.ages_label(c))),
             ("Price", e(c["price_week"]) + (f'<br><span class="small">{e(c["price_note"])}</span>' if c.get("price_note") else "")),
-            ("Dates", e(c["dates"]))]
+            ("Dates", e(bl.offering.camp_page_dates_text(c) if bl.offering.between_seasons(c) else c["dates"]))]
     if c.get("sessions"):
         rows.append(("2027 sessions", '<ul class="sessions">' + "".join(f'<li>{e(fmt_range(s["start"], s["end"]))}</li>' for s in c["sessions"]) + "</ul>"))
     elif c.get("summer"):
@@ -227,9 +229,12 @@ def camp_page(c, dialog):
     tg = ('<p class="tags">' + "".join(f'<a class="tag" href="/?interest={k}#camps">{e(LAB[k])}</a>' for k in tags) + "</p>") if tags else ""
     ck = next((k for k in bl.CAT_KEY_ORDER if k in tags), (tags or [""])[0])
     area_lbl = cl if c["county"] not in ("metro", "day-trip") else ""
+    nodates = ""
+    if bl.offering.between_seasons(c):
+        nodates = f'<p class="notice nodates">{e(bl.offering.camp_page_dates_text(c))}</p>'
     actions = (f'<div class="card-actions"><button type="button" class="btn add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button>'
                f'<button type="button" class="btn alert-open" data-camp="{e(c["name"])}" data-activity="{e(c["category"])}" data-cat="{e(ck)}" data-area="{e(area_lbl)}">🔔 Email me when sign-ups open</button>'
-               f'{bl.save_btn(c)}{bl.invite_link(c)}</div>{bl.dates_note()}')
+               f'{bl.save_btn(c)}{bl.invite_link(c)}</div>{nodates}{bl.dates_note()}')
     tw = towns_for(c)
     side = ['<aside class="camp-side"><h2>Plan around it</h2><ul>',
             '<li><a href="/planner/">Summer Planner</a>: see which 2027 weeks are still open</li>',
@@ -305,7 +310,9 @@ def town_page(t, items, dialog):
 def build():
     home = open(f"{R}/index.html").read()
     dialog = re.search(r'<dialog id="alert-dlg".*?</dialog>', home, re.S).group(0).replace('href="privacy/', 'href="/privacy/')
-    for t in TOWNS: t["_items"] = town_items(t)
+    for t in TOWNS:
+        t["_all"] = town_items(t)
+        t["_items"] = town_items(t, visible_only=True)
     # camp pages (wipe + rebuild so removed listings lose their page)
     if os.path.isdir(f"{R}/camps"): shutil.rmtree(f"{R}/camps")
     for c in C:

@@ -10,8 +10,13 @@ Facts come only from data.json. Anything a provider hasn't published shows as
 "not announced yet". Re-run after any data change:  python3 tools/sync_pages.py
 Also updates sitemap.xml, llms.txt and the homepage "Popular searches" block.
 """
-import datetime, json, html, os, re
+import datetime, json, html, os, re, sys
 from urllib.parse import quote
+sys.dont_write_bytecode = True
+_off_dir = os.path.dirname(os.path.abspath(__file__))
+if _off_dir not in sys.path:
+    sys.path.insert(0, _off_dir)
+import offering_state as offering
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://atlantakidscamps.com"
 D = json.load(open(f"{R}/data.json")); C = D["camps"]
@@ -36,12 +41,12 @@ def clip_dates(s, n=300):
     return (cut or s[: n - 1]) + "…"
 
 def dates_attr(c):
-    return e(clip_dates(c.get("dates") or ""))
+    return e(clip_dates(offering.save_dates_text(c) or ""))
 
 def save_href(c):
     slug = c.get("slug") or ""
     name = c.get("name") or ""
-    dates = clip_dates(c.get("dates") or "")
+    dates = clip_dates(offering.save_dates_text(c) or "")
     q = "save=" + quote(slug, safe="")
     if name:
         q += "&name=" + quote(name, safe="")
@@ -185,6 +190,7 @@ def card(c, extra=None):
     if c.get("type") == "class": b += '<span class="badge kind">Class</span>'
     if c["free_low_cost"]: b += '<span class="badge ok">Free/low-cost/aid</span>'
     if "unusual" in tags(c): b += '<span class="badge odd">Unusual</span>'
+    if offering.show_no_dates_badge(c): b += f'<span class="badge nodates">{e(offering.NO_DATES)}</span>'
     cn = f' · <strong>{e(COUNTY.get(c["county"], ""))}</strong>' if c["county"] in COUNTY else ""
     tgs = ('<p class="tags">' + "".join(f'<span class="tag">{e(LAB.get(k, k))}</span>' for k in tg) + '</p>') if tg else ""
     flag = flag_html(c)
@@ -196,7 +202,7 @@ def card(c, extra=None):
     area = COUNTY[c["county"]] if c["county"] in COUNTY and c["county"] not in ("metro", "day-trip") else ""
     return (f'<article class="card" data-slug="{e(c.get("slug") or "")}"><div class="badges">{b}</div><h3><a href="{e(camp_url(c))}">{e(c["name"])}</a></h3><p class="meta">{e(c["category"])} · {e(c["area"])}{cn}</p>{tgs}{flag}{nt}'
             f'<dl><dt>Price</dt><dd>{e(c["price_week"])}' + (f' <span class="small">{e(c["price_note"])}</span>' if c["price_note"] else "") +
-            f'</dd><dt>Dates</dt><dd>{e(c["dates"])}</dd><dt>Sign-up</dt><dd>{e(c["registration"])}</dd></dl>'
+            f'</dd><dt>Dates</dt><dd>{e(offering.browse_dates_text(c))}</dd><dt>Sign-up</dt><dd>{e(c["registration"])}</dd></dl>'
             f'<p class="src"><a href="{e(camp_url(c))}">Full details</a> · <a href="{e(c["source_url"])}" target="_blank" rel="noopener">Provider page ↗</a> <span class="small">checked {e(c["last_checked"])}</span></p>'
             f'<div class="card-actions"><button type="button" class="btn sm add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button><button type="button" class="btn ghost sm alert-open" data-camp="{e(c["name"])}" data-activity="{e(c["category"])}" data-cat="{e(ck)}" data-area="{e(area)}">🔔 Email me when sign-ups open</button>{save_btn(c, "sm")}{invite_link(c, "sm")}</div>{dates_note()}</article>')
 
@@ -389,8 +395,8 @@ def build():
     dialog = re.search(r'<dialog id="alert-dlg".*?</dialog>', home, re.S).group(0).replace('href="privacy/', 'href="../privacy/')
     built = []
     for p in PAGES:
-        items = sorted([c for c in C if p["filter"](c)], key=p["sort"])
-        items2 = sorted([c for c in C if p.get("second") and p["second"]["filter"](c)], key=lambda c: c["name"]) if p.get("second") else []
+        items = sorted([c for c in C if p["filter"](c) and not offering.hide_from_browse(c)], key=p["sort"])
+        items2 = sorted([c for c in C if p.get("second") and p["second"]["filter"](c) and not offering.hide_from_browse(c)], key=lambda c: c["name"]) if p.get("second") else []
         assert items, p["slug"]
         os.makedirs(f"{R}/{p['slug']}", exist_ok=True)
         open(f"{R}/{p['slug']}/index.html", "w").write(page_html(p, items, items2, dialog))

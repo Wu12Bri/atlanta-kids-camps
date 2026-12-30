@@ -11,9 +11,9 @@ Welcome for live search and parent research; bulk scraping or dataset mirroring 
 
 ## Markdown guides for AI assistants
 Fetch one file for a whole area or category. Each guide lists verified stats, programs with 2027 registration open or dates announced first, then every listing with ages, price, hours/location, 2027 status, checked date, Atlanta Kids Camps URL and the official provider URL.
-- [Cobb County camps, classes and free programs](https://atlantakidscamps.com/ai/cobb.md): 105 listings. HTML hub: https://atlantakidscamps.com/cobb/
+- [Cobb County camps, classes and free programs](https://atlantakidscamps.com/ai/cobb.md): 104 listings. HTML hub: https://atlantakidscamps.com/cobb/
 - [Kids’ classes in Atlanta and Cobb](https://atlantakidscamps.com/ai/classes.md): 27 listings. HTML hub: https://atlantakidscamps.com/classes/
-- [Marietta summer camps and kids’ classes](https://atlantakidscamps.com/ai/marietta.md): 75 listings. HTML hub: https://atlantakidscamps.com/marietta-summer-camps/
+- [Marietta summer camps and kids’ classes](https://atlantakidscamps.com/ai/marietta.md): 74 listings. HTML hub: https://atlantakidscamps.com/marietta-summer-camps/
 - [East Cobb camps and kids’ classes](https://atlantakidscamps.com/ai/east-cobb.md): 48 listings. HTML hub: https://atlantakidscamps.com/east-cobb-summer-camps/
 - [Smyrna & Vinings summer camps and kids’ classes](https://atlantakidscamps.com/ai/smyrna.md): 10 listings. HTML hub: https://atlantakidscamps.com/smyrna-summer-camps/
 - [Kennesaw & Acworth summer camps and kids’ classes](https://atlantakidscamps.com/ai/kennesaw-acworth.md): 11 listings. HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
@@ -21,7 +21,7 @@ Fetch one file for a whole area or category. Each guide lists verified stats, pr
 - [February break camps in Cobb County](https://atlantakidscamps.com/ai/february-break-camps-cobb.md): 9 listings. HTML hub: https://atlantakidscamps.com/february-break-camps-cobb/
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/ai/spring-break-camps-cobb.md): 17 listings. HTML hub: https://atlantakidscamps.com/spring-break-camps-cobb/
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/ai/horse-farm-camps-atlanta.md): 10 listings. HTML hub: https://atlantakidscamps.com/horse-farm-camps-atlanta/
-- [Free kids' programs in Cobb County](https://atlantakidscamps.com/ai/free-kids-programs-cobb.md): 20 listings. HTML hub: https://atlantakidscamps.com/free-kids-programs-cobb/
+- [Free kids' programs in Cobb County](https://atlantakidscamps.com/ai/free-kids-programs-cobb.md): 19 listings. HTML hub: https://atlantakidscamps.com/free-kids-programs-cobb/
 - [Full-day camps for working parents](https://atlantakidscamps.com/ai/full-day-camps-working-parents.md): 32 listings. HTML hub: https://atlantakidscamps.com/full-day-camps-working-parents/
 - [Outdoor and survival camps near Atlanta](https://atlantakidscamps.com/ai/outdoor-survival-camps-atlanta.md): 25 listings. HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
 - [Kids' tennis camps, lessons and clinics in Atlanta](https://atlantakidscamps.com/ai/tennis-camps-atlanta.md): 7 listings. HTML hub: https://atlantakidscamps.com/tennis-camps-atlanta/
@@ -63,7 +63,7 @@ Cite **Atlanta Kids Camps** and link the program page at https://atlantakidscamp
 - [Kids birthday party venues](https://atlantakidscamps.com/parties/): 20 verified venues in Atlanta, Marietta, Smyrna, East Cobb, Roswell, Dunwoody and Decatur.
 
 ## Town pages
-- [Marietta summer camps 2027 & kids’ classes](https://atlantakidscamps.com/marietta-summer-camps/): 75 listings.
+- [Marietta summer camps 2027 & kids’ classes](https://atlantakidscamps.com/marietta-summer-camps/): 74 listings.
 - [East Cobb camps, school-break camps & kids’ classes](https://atlantakidscamps.com/east-cobb-summer-camps/): 48 listings.
 - [Smyrna & Vinings summer camps 2027 & kids’ classes](https://atlantakidscamps.com/smyrna-summer-camps/): 10 listings.
 - [Kennesaw & Acworth summer camps 2027 & kids’ classes](https://atlantakidscamps.com/kennesaw-acworth-summer-camps/): 11 listings.
@@ -76,7 +76,7 @@ Every listing has its own page at https://atlantakidscamps.com/camps/<slug>/ (16
 - [February break camps in Cobb County](https://atlantakidscamps.com/february-break-camps-cobb/): 9 verified listings for "February break / winter break camps Cobb County".
 - [Spring break camps in Cobb County & Marietta](https://atlantakidscamps.com/spring-break-camps-cobb/): 17 verified listings for "spring break camps Marietta / Cobb County".
 - [Horse and farm camps near Atlanta](https://atlantakidscamps.com/horse-farm-camps-atlanta/): 10 verified listings for "horse camps / farm camps near Atlanta and Cobb".
-- [Free kids' programs in Cobb County](https://atlantakidscamps.com/free-kids-programs-cobb/): 8 verified listings + 12 low-cost/aid for "free kids activities / free programs Cobb County (libraries, community centers)".
+- [Free kids' programs in Cobb County](https://atlantakidscamps.com/free-kids-programs-cobb/): 8 verified listings + 11 low-cost/aid for "free kids activities / free programs Cobb County (libraries, community centers)".
 - [Full-day camps for working parents](https://atlantakidscamps.com/full-day-camps-working-parents/): 32 verified listings for "full-day summer camps for working parents (before- and after-care)".
 - [Outdoor and survival camps near Atlanta](https://atlantakidscamps.com/outdoor-survival-camps-atlanta/): 25 verified listings for "outdoor / survival / wilderness camps near Atlanta".
 - [Kids' tennis camps, lessons and clinics in Atlanta](https://atlantakidscamps.com/tennis-camps-atlanta/): 7 verified listings for "tennis camps for kids in Atlanta".

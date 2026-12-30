@@ -6,10 +6,10 @@
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 75 (59 camps, 16 classes)
+- Listings: 74 (58 camps, 16 classes)
 - 2027 registration open: 9
 - 2027 dates or sessions published: 24
-- Numeric starting prices on file: Free to $525 across 28 listings (47 have no numeric starting price)
+- Numeric starting prices on file: Free to $525 across 27 listings (47 have no numeric starting price)
 - Free or library listings: 5 (Salvation Army of Cobb After School Program, Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill), Cobb Library Prek Bilingual Storytime (Sibley) and Cobb Library “The Basics” Storytime)
 
 ## 2027 registration open or dates announced
@@ -382,17 +382,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/flour-power-east-cobb-cooking-camps/
 - Official provider: https://flourpower.duckdojo.com/eastcobb/register/event/4644E6E74959406
-
-### Girls Inc. of Greater Atlanta Break Camp
-- Type: Camp
-- Ages: K–8th grade
-- Price: $80
-- Hours / location: Hours as listed in the dates line. Location: 461 Manget St, Marietta
-- 2027 dates / status: Sept 21–25, 2026 (fall break), 7:30am–6:30pm
-- Sign-up: Contact listed on page
-- Checked: 2026-12-29
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/girls-inc-of-greater-atlanta-break-camp/
-- Official provider: https://www.girlsincatl.org/programs/break-camps
 
 ### Johnson Ferry Dance Camps (Preschool & Elementary)
 - Type: Camp

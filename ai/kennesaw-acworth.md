@@ -129,7 +129,7 @@
 - Ages: Ages 6–12
 - Price: See CivicRec
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (published 2026 hours; 2027 hours not announced yet). Location: Adams Park, Kennesaw
-- 2027 dates / status: Summer 2027 dates: not announced yet
+- 2027 dates / status: No dates available at this time — check back
 - Sign-up: First-come; closes the Wednesday before each week
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/kennesaw-camp-venture-summer-day-camp/

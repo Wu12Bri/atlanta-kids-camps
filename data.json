@@ -37,7 +37,8 @@
    "day-trip": "Day trip / overnight (outside metro)"
   },
   "age_fields": "age_min/age_max are numeric years taken from the provider's published ages or grades (grade + 5); null when the provider publishes no range.",
-  "planner_fields": "hours_start/hours_end/before_care/after_care are 24h 'HH:MM' strings copied from the provider page only when unambiguous, else null; hours_year says which season those hours were published for (null = general). sessions is a list of {start,end} ISO dates for announced 2027 summer sessions only (null when not announced). summer=true for summer camps; overnight=true for sleepaway camps. reg_dates is a list of {date,label} for announced sign-up dates copied from the registration text (null when none is announced); used by My camp calendar and its .ics feed, and check_weekdays.py verifies each date appears in the registration text."
+  "planner_fields": "hours_start/hours_end/before_care/after_care are 24h 'HH:MM' strings copied from the provider page only when unambiguous, else null; hours_year says which season those hours were published for (null = general). sessions is a list of {start,end} ISO dates for announced 2027 summer sessions only (null when not announced). summer=true for summer camps; overnight=true for sleepaway camps. reg_dates is a list of {date,label} for announced sign-up dates copied from the registration text (null when none is announced); used by My camp calendar and its .ics feed, and check_weekdays.py verifies each date appears in the registration text.",
+  "offering_fields": "Optional next_check is a YYYY-MM-DD date for the nightly refresh queue. Optional last_season_note is a short fact already present in the listing (never an invented date), used when a listing is between seasons."
  },
  "camps": [
   {
@@ -471,7 +472,9 @@
    "overnight": false,
    "reg_dates": null,
    "type": "camp",
-   "slug": "kennesaw-camp-venture-summer-day-camp"
+   "slug": "kennesaw-camp-venture-summer-day-camp",
+   "last_season_note": "Summer 2026 ran June 1–July 30",
+   "next_check": "2027-01-13"
   },
   {
    "name": "Marietta PAL Summer Camp",
@@ -640,7 +643,9 @@
    "overnight": false,
    "reg_dates": null,
    "type": "camp",
-   "slug": "girls-inc-of-greater-atlanta-break-camp"
+   "slug": "girls-inc-of-greater-atlanta-break-camp",
+   "last_season_note": "Fall break 2026 ran Sept 21–25",
+   "next_check": "2027-01-13"
   },
   {
    "name": "Bricks 4 Kidz Marietta–Smyrna LEGO Robotics STEAM Camps",

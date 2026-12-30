@@ -6,10 +6,10 @@
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 105 (81 camps, 24 classes)
+- Listings: 104 (80 camps, 24 classes)
 - 2027 registration open: 21
 - 2027 dates or sessions published: 46
-- Numeric starting prices on file: Free to $525 across 45 listings (60 have no numeric starting price)
+- Numeric starting prices on file: Free to $525 across 44 listings (60 have no numeric starting price)
 - Free or library listings: 7 (Salvation Army of Cobb After School Program, Cobb Library “The Basics” Storytime, Cobb Library Family Storytime (Vinings), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill) and Cobb Library LEGO Club (Powder Springs))
 
 ## 2027 registration open or dates announced
@@ -619,7 +619,7 @@
 - Ages: Ages 6–12
 - Price: See CivicRec
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (published 2026 hours; 2027 hours not announced yet). Location: Adams Park, Kennesaw
-- 2027 dates / status: Summer 2027 dates: not announced yet
+- 2027 dates / status: No dates available at this time — check back
 - Sign-up: First-come; closes the Wednesday before each week
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/kennesaw-camp-venture-summer-day-camp/
@@ -657,17 +657,6 @@
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/salvation-army-of-cobb-after-school-program/
 - Official provider: https://www.salvationarmyusa.org/ga/marietta/waterman-st-se-corps/family-services/
-
-### Girls Inc. of Greater Atlanta Break Camp
-- Type: Camp
-- Ages: K–8th grade
-- Price: $80
-- Hours / location: Hours as listed in the dates line. Location: 461 Manget St, Marietta
-- 2027 dates / status: Sept 21–25, 2026 (fall break), 7:30am–6:30pm
-- Sign-up: Contact listed on page
-- Checked: 2026-12-29
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/girls-inc-of-greater-atlanta-break-camp/
-- Official provider: https://www.girlsincatl.org/programs/break-camps
 
 ### Bricks 4 Kidz Marietta–Smyrna LEGO Robotics STEAM Camps
 - Type: Camp

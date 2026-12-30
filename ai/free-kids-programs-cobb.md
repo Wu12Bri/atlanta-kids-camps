@@ -6,10 +6,10 @@
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 20 (13 camps, 7 classes)
+- Listings: 19 (12 camps, 7 classes)
 - 2027 registration open: 7
 - 2027 dates or sessions published: 15
-- Numeric starting prices on file: Free to $250 across 16 listings (4 have no numeric starting price)
+- Numeric starting prices on file: Free to $250 across 15 listings (4 have no numeric starting price)
 - Free or library listings: 8 (Cobb Library Baby Storytime (Mountain View), Cobb Library Family Storytime (Vinings), Cobb Library LEGO Club (Powder Springs), Cobb Library LEGO Club (Sewell Mill), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library “The Basics” Storytime, Decatur Makers Youth Programs and Salvation Army of Cobb After School Program)
 
 ## 2027 registration open or dates announced
@@ -218,17 +218,6 @@
 - Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
 - Official provider: https://www.aytef.org/summercamp
-
-### Girls Inc. of Greater Atlanta Break Camp
-- Type: Camp
-- Ages: K–8th grade
-- Price: $80
-- Hours / location: Hours as listed in the dates line. Location: 461 Manget St, Marietta
-- 2027 dates / status: Sept 21–25, 2026 (fall break), 7:30am–6:30pm
-- Sign-up: Contact listed on page
-- Checked: 2026-12-29
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/girls-inc-of-greater-atlanta-break-camp/
-- Official provider: https://www.girlsincatl.org/programs/break-camps
 
 ### Marietta PAL Summer Camp
 - Type: Camp

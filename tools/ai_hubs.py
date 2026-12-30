@@ -23,6 +23,8 @@ _bp = importlib.util.spec_from_file_location("build_pages", f"{R}/tools/build_pa
 bp = importlib.util.module_from_spec(_bp); _bp.loader.exec_module(bp)
 _ff = importlib.util.spec_from_file_location("filter_flags", f"{R}/tools/filter_flags.py")
 ff = importlib.util.module_from_spec(_ff); _ff.loader.exec_module(ff)
+_off = importlib.util.spec_from_file_location("offering_state", f"{R}/tools/offering_state.py")
+offering = importlib.util.module_from_spec(_off); _off.loader.exec_module(offering)
 
 D = json.load(open(f"{R}/data.json")); C = D["camps"]
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
@@ -121,6 +123,8 @@ def announced_2027(c):
 
 
 def status_cell(c):
+    if offering.between_seasons(c):
+        return offering.NO_DATES
     flag = (c.get("status_flag") or "").strip()
     dates = clip(c.get("dates") or NA, 110)
     st = sessions_text(c)
@@ -184,14 +188,14 @@ def money(n):
 
 def hub_defs():
     hubs = []
-    cobb_items = [c for c in C if c["county"] in ("cobb", "metro")]
+    cobb_items = [c for c in C if c["county"] in ("cobb", "metro") and not offering.hide_from_browse(c)]
     hubs.append(dict(
         slug="cobb", md="cobb", path="cobb/index.html", url=f"{BASE}/cobb/",
         title="Cobb County camps, classes and free programs",
         place="Cobb County", items=cobb_items, kind="directory",
         md_href="/ai/cobb.md",
     ))
-    class_items = [c for c in C if c.get("type") == "class"]
+    class_items = [c for c in C if c.get("type") == "class" and not offering.hide_from_browse(c)]
     hubs.append(dict(
         slug="classes", md="classes", path="classes/index.html", url=f"{BASE}/classes/",
         title="Kids’ classes in Atlanta and Cobb",
@@ -199,7 +203,7 @@ def hub_defs():
         md_href="/ai/classes.md",
     ))
     for t in bp.TOWNS:
-        items = bp.town_items(t)
+        items = bp.town_items(t, visible_only=True)
         if not items:
             continue
         md = TOWN_MD.get(t["slug"], t["slug"])
@@ -210,8 +214,8 @@ def hub_defs():
             md_href=f"/ai/{md}.md",
         ))
     for p in bl.PAGES:
-        items = sorted([c for c in C if p["filter"](c)], key=p["sort"])
-        items2 = sorted([c for c in C if p.get("second") and p["second"]["filter"](c)], key=lambda c: c["name"]) if p.get("second") else []
+        items = sorted([c for c in C if p["filter"](c) and not offering.hide_from_browse(c)], key=p["sort"])
+        items2 = sorted([c for c in C if p.get("second") and p["second"]["filter"](c) and not offering.hide_from_browse(c)], key=lambda c: c["name"]) if p.get("second") else []
         all_items = items + [c for c in items2 if c not in items]
         if not all_items:
             continue

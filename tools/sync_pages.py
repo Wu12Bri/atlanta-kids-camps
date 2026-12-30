@@ -33,6 +33,14 @@ for c in C:
         c["slug"] = sl; _used.add(sl); _chg = True
 assert len({c["slug"] for c in C}) == len(C), "duplicate camp slugs in data.json"
 if _chg: open(f"{R}/data.json", "w").write(json.dumps(D, ensure_ascii=False, indent=1))
+sys.path.insert(0, f"{R}/tools")
+import offering_state as _offering
+_off_chg = False
+for c in C:
+    if _offering.apply_data_fields(c):
+        _off_chg = True
+if _off_chg:
+    open(f"{R}/data.json", "w").write(json.dumps(D, ensure_ascii=False, indent=1))
 ages_label, flag_html, camp_url = _bl0.ages_label, _bl0.flag_html, _bl0.camp_url
 if subprocess.run([sys.executable, f"{R}/tools/check_weekdays.py"]).returncode:
     sys.exit("weekday labels in data.json are wrong; fix them before syncing")
@@ -80,10 +88,10 @@ def add_classes_nav(s, prefix):
                     rf'\1<a href="{prefix}classes/">Classes</a>', s, count=1)
     return s2 if n else s
 
-home_items = C; cobb_items = [c for c in C if c["county"] in ("cobb", "metro")]
+home_items = _offering.visible_items(C); cobb_items = [c for c in C if c["county"] in ("cobb", "metro") and not _offering.hide_from_browse(c)]
 DEADLINE_SKIP = {"Cobb Library “The Basics” Storytime","Cobb Library Family Storytime (Vinings)","Cobb Library Prek Bilingual Storytime (Sibley)","Cobb Library Baby Storytime (Mountain View)","Salvation Army of Cobb Summer Day Camp","Salvation Army of Cobb After School Program","Cobb County School District After School Program (ASP)","Girls Inc. of Greater Atlanta Break Camp","Bricks 4 Kidz Marietta–Smyrna LEGO Robotics STEAM Camps","Snapology of Kennesaw STEM & Robotics Camps","Cobb PARKS Creative Art Camps","Cobb PARKS Performing Arts Camps (Jennie T. Anderson Theatre)","Cobb PARKS Tennis Camps","Cobb PARKS Unlimited Gymnastics Camp","Cobb PARKS Nature Camps (Green Meadows)","YMCA of Metro Atlanta Swim Lessons","Smyrna Parks & Recreation Youth Classes","Cobb Library LEGO Club (Sewell Mill)","Cobb Library LEGO Club (Powder Springs)","Sandy Springs Racquet Center Junior Tennis Summer Camp","AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)","Camp Autrey Mill (nature, history & live animals)","Chastain Horse Park Horseback Basics Summer Camp","Camp Kingfisher Survival & Grow Specialty Camps","Camp Flix Filmmaking Camp (Emory)","Camp Flix Junior (animation filmmaking)","Atlanta Archery Club “Way of the Bow” Summer Camp","NOC Chattahoochee River Explorer Youth Day Camp (Roswell)","NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)","Flour Power East Cobb Cooking Camps","Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)","Club SciKidz Special Effects & Filmmaking Camps","Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)","The Art Place at Mountain View Arts Classes","Mable House Arts Center Youth Classes","The Art Station – Big Shanty Youth & Teen Art Classes","Marietta Cobb Museum of Art Studio & Youth Classes","Vinings School of Art Children’s Classes (Smyrna)","Cobb PARKS Youth Tennis Lessons & Clinics","Cobb PARKS Recreation Center Youth & Homeschool Classes","School of Rock East Cobb Music Programs","Code Ninjas East Cobb Year-Round Coding Programs","Marietta Custer Park Youth Sports Classes & Leagues","Johnson Ferry Introductory Golf Camp","Johnson Ferry Dance Camps (Preschool & Elementary)","Johnson Ferry Rising Stars Basketball Camp","Johnson Ferry Flag Football Camp","Johnson Ferry Soccer Camp"}
-deadlines = '<ul class="deadlines">' + "".join(f'<li><strong>{e(c["name"])}</strong><span>{e(c["registration"])}</span></li>' for c in C if c["name"] not in DEADLINE_SKIP) + '</ul>'
-free = '<ul class="freelist">' + "".join(f'<li><a href="{e(c["source_url"])}" rel="noopener" target="_blank">{e(c["name"])}</a> <span class="small">{e(c["price_week"])}</span></li>' for c in C if c["free_low_cost"] or c["price_low"] == 0) + '</ul>'
+deadlines = '<ul class="deadlines">' + "".join(f'<li><strong>{e(c["name"])}</strong><span>{e(c["registration"])}</span></li>' for c in C if c["name"] not in DEADLINE_SKIP and not _offering.hide_from_browse(c)) + '</ul>'
+free = '<ul class="freelist">' + "".join(f'<li><a href="{e(c["source_url"])}" rel="noopener" target="_blank">{e(c["name"])}</a> <span class="small">{e(c["price_week"])}</span></li>' for c in C if (c["free_low_cost"] or c["price_low"] == 0) and not _offering.hide_from_browse(c)) + '</ul>'
 
 LAB = dict(INTERESTS); LAB["free"] = "Free programs"
 def card(c, show_county=True):
@@ -93,12 +101,14 @@ def card(c, show_county=True):
     if c.get("type") == "class": b += '<span class="badge kind">Class</span>'
     if c["free_low_cost"]: b += '<span class="badge ok">Free/low-cost/aid</span>'
     if "unusual" in c.get("interests", []): b += '<span class="badge odd">Unusual</span>'
+    if _offering.show_no_dates_badge(c): b += f'<span class="badge nodates">{e(_offering.NO_DATES)}</span>'
     cn = f' · <strong>{e(COUNTY.get(c["county"], ""))}</strong>' if show_county and c["county"] in COUNTY else ""
     tags = ('<p class="tags">' + "".join(f'<span class="tag">{e(LAB.get(k, k))}</span>' for k in tg) + '</p>') if tg else ""
     flag = flag_html(c)
+    dates = _offering.browse_dates_text(c)
     return (f'<article class="card" data-slug="{e(c.get("slug") or "")}"><div class="badges">{b}</div><h3><a href="{e(camp_url(c))}">{e(c["name"])}</a></h3><p class="meta">{e(c["category"])} · {e(c["area"])}{cn}</p>{tags}{flag}'
             f'<dl><dt>Price</dt><dd>{e(c["price_week"])}' + (f' <span class="small">{e(c["price_note"])}</span>' if c["price_note"] else "") +
-            f'</dd><dt>Dates</dt><dd>{e(c["dates"])}</dd><dt>Sign-up</dt><dd>{e(c["registration"])}</dd></dl>'
+            f'</dd><dt>Dates</dt><dd>{e(dates)}</dd><dt>Sign-up</dt><dd>{e(c["registration"])}</dd></dl>'
             f'<p class="src"><a href="{e(camp_url(c))}">Full details</a> · <a href="{e(c["source_url"])}" target="_blank" rel="noopener">Provider page ↗</a> <span class="small">checked {e(c["last_checked"])}</span></p>'
             f'<div class="card-actions"><button type="button" class="btn sm add-cal" data-slug="{e(c.get("slug") or "")}" data-camp="{e(c["name"])}">Add to your calendar</button>{_bl0.save_btn(c, "sm")}{_bl0.invite_link(c, "sm")}</div>{_bl0.dates_note()}</article>')
 def static_grid(items, show_county=True):
@@ -226,7 +236,7 @@ open(p, "w").write(s)
 dialog = re.search(r'<dialog id="alert-dlg".*?</dialog>', s, re.S).group(0)
 
 # ---- classes
-class_items = [c for c in C if c.get("type") == "class"]
+class_items = [c for c in C if c.get("type") == "class" and not _offering.hide_from_browse(c)]
 p = f"{R}/classes/index.html"
 if os.path.exists(p):
     s = open(p).read()
