@@ -2,12 +2,12 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/unique-camps-atlanta/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 35 (35 camps, 0 classes)
-- 2027 registration open: 9
+- 2027 registration open: 8
 - 2027 dates or sessions published: 23
 - Numeric starting prices on file: $85 to $945 across 21 listings (14 have no numeric starting price)
 
@@ -35,7 +35,7 @@
 - [Georgia Bushcraft Adventure Summer Camp](https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
 - [NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)](https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/): Southeastern 2027 dates posted · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027; Jul 12–16, 2027 (+2 more)
 - [The Art Barn Art & Animal Summer Camp](https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/): 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
-- [Wylde Center Holiday Break Day Camp](https://atlantakidscamps.com/camps/wylde-center-holiday-break-day-camp/): Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5…
+- [Wylde Center Holiday Break Day Camp](https://atlantakidscamps.com/camps/wylde-center-holiday-break-day-camp/): Holiday Break Day Camp sold out; waitlist only (January 4, 2027) · Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5…
 
 ## All programs
 
@@ -286,9 +286,9 @@
 - Ages: Ages 4–10
 - Price: $100/day full day (Dec 21 & Jan 4; aftercare +$35/day); $85/day half day (Dec 22 & Dec 30)
 - Hours / location: Hours as listed in the dates line. Location: Oakhurst Garden, 435 Oakview Rd, Decatur
-- 2027 dates / status: Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5…
-- Sign-up: Registration is open via the “Register your child here” form linked from the official camps page. As of Mon Dec 28, 2026 the form still lists all four holiday dates as choices: December 21, 2026; December 22, 2026…
-- Checked: 2026-12-30
+- 2027 dates / status: Holiday Break Day Camp sold out; waitlist only (January 4, 2027) · Holiday Break Day Camp at Oakhurst Garden: December 21, 2026, 8:30 a.m.–3 p.m. (optional aftercare 3–5…
+- Sign-up: The “Register your child here” form linked from the official camps page is now sold out, with a waitlist only (checked Thu Dec 31, 2026). Earlier this form was open for registration. As of Mon Dec 28, 2026 the form…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/wylde-center-holiday-break-day-camp/
 - Official provider: https://www.wyldecenter.org/camps/
 

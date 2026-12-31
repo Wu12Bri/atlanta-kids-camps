@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/cobb/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -21,7 +21,7 @@
 - [Northeast Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/northeast-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Cobb County School District After School Program (ASP)](https://atlantakidscamps.com/camps/cobb-county-school-district-after-school-program-asp/): 2026–2027 school year (Eleyo program window Jul 20, 2026–May 19, 2027). Operates after school until 6:00…
-- [Snapology of Kennesaw STEM & Robotics Camps](https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/): Summer weeks (half and full day) plus school-break workshops. Christmas Break Camps (ages 5–12): December…
+- [Snapology of Kennesaw STEM & Robotics Camps](https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/): Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
 - [Marietta Cobb Museum of Art Youth Art Camps](https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-youth-art-camps/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - [Cobb Library “The Basics” Storytime](https://atlantakidscamps.com/camps/cobb-library-the-basics-storytime/): Tue Mar 9, 2027 (announced on county events calendar)
 - [Josh Powell Camp Summer Day Camp](https://atlantakidscamps.com/camps/josh-powell-camp-summer-day-camp/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+4 more)
@@ -143,12 +143,12 @@
 
 ### Snapology of Kennesaw STEM & Robotics Camps
 - Type: Camp
-- Ages: Ages 5–12
+- Ages: Ages 5–12; February Break Camp also has a Pre-K Junior Camp for ages 4–5
 - Price: From $170
 - Hours / location: Hours: not announced yet. Location: Kennesaw / Woodstock area
-- 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. Christmas Break Camps (ages 5–12): December…
-- Sign-up: The official camps page links “Sign up for Christmas Break Camps” to Snapology of Kennesaw's winter break camps page, which lists camp dates December 21–23, 2026, December 28–30, 2026 and January 4, 2027, with…
-- Checked: 2026-12-30
+- 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
+- Sign-up: February Break Camp, February 15–19, 2027: the official camps page links “Sign up for February Break Camp HERE” to https://www.snapology.com/georgia-kennesaw/blog/february-break-camp/, which has Register links for…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/
 - Official provider: https://www.snapology.com/georgia-kennesaw/camps/
 
@@ -795,9 +795,9 @@
 - Ages: Toddlers, youth, teens and adults (see current catalog)
 - Price: See current Cobb PARKS gymnastics catalog
 - Hours / location: Hours: not announced yet. Location: 542 Fairground Street SE, Marietta, GA 30060 (Larry Bell Fitness Complex, behind the Cobb Civic Center)
-- 2027 dates / status: Winter session listed as Nov. 30–Feb. 26 (year not stated on the page). See the Rec1 catalog for the…
-- Sign-up: The gymnastics programs page says winter registration opens Nov. 17 at 6 p.m. (session Nov. 30–Feb. 26; year not stated). Register through the Cobb PARKS Rec1 gymnastics catalog.
-- Checked: 2026-12-30
+- 2027 dates / status: The official gymnastics page no longer lists session dates (checked Thu Dec 31, 2026). It previously listed…
+- Sign-up: The official gymnastics programs page links to “Register for Gymnastics Classes” in the Cobb PARKS Rec1 catalog. As of Thu Dec 31, 2026, the page no longer shows the previously listed fall and winter registration dates…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-gymnastics-center-classes-tumble-tots-girls-and-boys/
 - Official provider: https://www.cobbcounty.gov/parks/programs/gymnastics
 

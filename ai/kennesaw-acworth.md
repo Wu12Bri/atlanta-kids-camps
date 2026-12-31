@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -19,7 +19,7 @@
 - [Josh Powell Camp Summer Day Camp](https://atlantakidscamps.com/camps/josh-powell-camp-summer-day-camp/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+4 more)
 - [Mount Paran Christian School Summer Programs](https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/): 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
 - [SailATL Weekday Youth Sail Camp and Saturday Youth Sailing](https://atlantakidscamps.com/camps/sailatl-weekday-youth-sail-camp-and-saturday-youth-sailing/): 2027 registration forms show Class is Full · Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027; Jul 26–30, 2027 (+2 more)
-- [Snapology of Kennesaw STEM & Robotics Camps](https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/): Summer weeks (half and full day) plus school-break workshops. Christmas Break Camps (ages 5–12): December…
+- [Snapology of Kennesaw STEM & Robotics Camps](https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/): Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
 - [Southern Museum Model Train Summer Camp](https://atlantakidscamps.com/camps/southern-museum-model-train-summer-camp/): Published sessions: Jun 8–11, 2027
 - [Cobb PARKS Youth Tennis Lessons & Clinics](https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/): The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
 
@@ -93,12 +93,12 @@
 
 ### Snapology of Kennesaw STEM & Robotics Camps
 - Type: Camp
-- Ages: Ages 5–12
+- Ages: Ages 5–12; February Break Camp also has a Pre-K Junior Camp for ages 4–5
 - Price: From $170
 - Hours / location: Hours: not announced yet. Location: Kennesaw / Woodstock area
-- 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. Christmas Break Camps (ages 5–12): December…
-- Sign-up: The official camps page links “Sign up for Christmas Break Camps” to Snapology of Kennesaw's winter break camps page, which lists camp dates December 21–23, 2026, December 28–30, 2026 and January 4, 2027, with…
-- Checked: 2026-12-30
+- 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
+- Sign-up: February Break Camp, February 15–19, 2027: the official camps page links “Sign up for February Break Camp HERE” to https://www.snapology.com/georgia-kennesaw/blog/february-break-camp/, which has Register links for…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/
 - Official provider: https://www.snapology.com/georgia-kennesaw/camps/
 

@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/marietta-summer-camps/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -751,9 +751,9 @@
 - Ages: Toddlers, youth, teens and adults (see current catalog)
 - Price: See current Cobb PARKS gymnastics catalog
 - Hours / location: Hours: not announced yet. Location: 542 Fairground Street SE, Marietta, GA 30060 (Larry Bell Fitness Complex, behind the Cobb Civic Center)
-- 2027 dates / status: Winter session listed as Nov. 30–Feb. 26 (year not stated on the page). See the Rec1 catalog for the…
-- Sign-up: The gymnastics programs page says winter registration opens Nov. 17 at 6 p.m. (session Nov. 30–Feb. 26; year not stated). Register through the Cobb PARKS Rec1 gymnastics catalog.
-- Checked: 2026-12-30
+- 2027 dates / status: The official gymnastics page no longer lists session dates (checked Thu Dec 31, 2026). It previously listed…
+- Sign-up: The official gymnastics programs page links to “Register for Gymnastics Classes” in the Cobb PARKS Rec1 catalog. As of Thu Dec 31, 2026, the page no longer shows the previously listed fall and winter registration dates…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-gymnastics-center-classes-tumble-tots-girls-and-boys/
 - Official provider: https://www.cobbcounty.gov/parks/programs/gymnastics
 

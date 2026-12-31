@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-31",
+ "zone": "America/New_York",
+ "live_baseline_commit": "7b62131",
+ "listings_before": 166,
+ "listings_after": 166,
+ "coverage": {
+  "distinct_urls": 196,
+  "verified": 179
+ },
+ "new_or_changed": [
+  {
+   "name": "Snapology of Kennesaw STEM & Robotics Camps",
+   "change": "February Break Camp, February 15–19, 2027, ages 4–12, Kennesaw and Woodstock; official page provides registration links. No separate registration-open date printed.",
+   "source_url": "https://www.snapology.com/georgia-kennesaw/blog/february-break-camp/"
+  },
+  {
+   "name": "Wylde Center Holiday Break Day Camp",
+   "change": "Holiday break form marked sold out; January 4, 2027 with and without aftercare is waitlist only.",
+   "source_url": "https://docs.google.com/forms/d/e/1FAIpQLSchvRPNuNUo5qZzLNsBoBHFnFNxNf7sva7osU-K9d3X2IuYUw/viewform"
+  },
+  {
+   "name": "Cobb Gymnastics Center Classes (Tumble Tots, Girls & Boys)",
+   "change": "Official page removed previously listed session and registration dates; no new dates announced.",
+   "source_url": "https://www.cobbcounty.gov/parks/programs/gymnastics"
+  }
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: 2027 golf not announced (still Introductory Golf Camp 2026, June 15–18, Registration: FULL). Special Needs Bowling: Registration CLICK HERE, January–February. Upward Baseball and Softball NOW OPEN!; Special Needs Basketball registration opens in January.",
+  "No other new or changed registration announcements on verified pages."
+ ],
+ "could_not_verify": [
+  "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/",
+  "https://eastcobbstables.com/summer-camp/",
+  "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026",
+  "https://southernmuseum.org/event/model-train-summer-camp-8/",
+  "https://www.aischool.org/community/summer-camps-2027",
+  "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+  "https://zooatlanta.org/camps/",
+  "https://zooatlanta.org/program/spring-break-camp/",
+  "https://zooatlanta.org/program/summer-camp/",
+  "https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?sched_ids%5B%5D=1363985&schedule_id=camps",
+  "https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?sched_ids%5B%5D=1363986&schedule_id=camps"
+ ],
+ "legacy_404": [
+  "https://fernbankmuseum.org/learn/camps/",
+  "https://fernbankmuseum.org/learn/summer-camp/",
+  "https://fernbankmuseum.org/summer-camp",
+  "https://www.gwinnettcounty.com/departments/communityservices/parksandrecreation",
+  "https://www.idtech.com/locations/georgia",
+  "https://www.ymcaatlanta.org/camps"
+ ]
+}

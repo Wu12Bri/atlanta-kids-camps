@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/february-break-camps-cobb/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 9 (9 camps, 0 classes)
+- Listings: 10 (10 camps, 0 classes)
 - 2027 registration open: 3
-- 2027 dates or sessions published: 9
-- Numeric starting prices on file: $185 to $299 across 5 listings (4 have no numeric starting price)
+- 2027 dates or sessions published: 10
+- Numeric starting prices on file: $170 to $299 across 6 listings (4 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -22,6 +22,7 @@
 - [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 camps posted; summer registration opens January 1 · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Marietta Cobb Museum of Art Youth Art Camps](https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-youth-art-camps/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
+- [Snapology of Kennesaw STEM & Robotics Camps](https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/): Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
 
 ## All programs
 
@@ -123,6 +124,17 @@
 - Checked: 2026-12-25
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/
 - Official provider: https://eastcobb-sor.pike13.com/pages/camps
+
+### Snapology of Kennesaw STEM & Robotics Camps
+- Type: Camp
+- Ages: Ages 5–12; February Break Camp also has a Pre-K Junior Camp for ages 4–5
+- Price: From $170
+- Hours / location: Hours: not announced yet. Location: Kennesaw / Woodstock area
+- 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
+- Sign-up: February Break Camp, February 15–19, 2027: the official camps page links “Sign up for February Break Camp HERE” to https://www.snapology.com/georgia-kennesaw/blog/february-break-camp/, which has Register links for…
+- Checked: 2026-12-31
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/
+- Official provider: https://www.snapology.com/georgia-kennesaw/camps/
 
 ## Source
 - Hub page: https://atlantakidscamps.com/february-break-camps-cobb/

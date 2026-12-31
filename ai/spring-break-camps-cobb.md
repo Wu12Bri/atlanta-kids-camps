@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/spring-break-camps-cobb/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 17 (17 camps, 0 classes)
+- Listings: 18 (18 camps, 0 classes)
 - 2027 registration open: 4
-- 2027 dates or sessions published: 12
-- Numeric starting prices on file: $150 to $500 across 12 listings (5 have no numeric starting price)
+- 2027 dates or sessions published: 13
+- Numeric starting prices on file: $150 to $500 across 13 listings (5 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -24,6 +24,7 @@
 - [Cobb PARKS Recreation Center Day Camps](https://atlantakidscamps.com/camps/cobb-parks-recreation-center-day-camps/): The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball…
 - [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
 - [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 camps posted; summer registration opens January 1 · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- [Snapology of Kennesaw STEM & Robotics Camps](https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/): Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 
 ## All programs
@@ -148,6 +149,17 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/
 - Official provider: https://www.jitterbugperformingarts.com/camps
+
+### Snapology of Kennesaw STEM & Robotics Camps
+- Type: Camp
+- Ages: Ages 5–12; February Break Camp also has a Pre-K Junior Camp for ages 4–5
+- Price: From $170
+- Hours / location: Hours: not announced yet. Location: Kennesaw / Woodstock area
+- 2027 dates / status: Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
+- Sign-up: February Break Camp, February 15–19, 2027: the official camps page links “Sign up for February Break Camp HERE” to https://www.snapology.com/georgia-kennesaw/blog/february-break-camp/, which has Register links for…
+- Checked: 2026-12-31
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/
+- Official provider: https://www.snapology.com/georgia-kennesaw/camps/
 
 ### Vinings School of Art Camps (Smyrna)
 - Type: Camp
