@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/theater-camps-atlanta/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -54,7 +54,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists Moana Jr. Winter Break Theatre Camp at Sewell Mill…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The theatre camp cards in the guide do not print a registration-open date. Guide…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-performing-arts-camps-jennie-t-anderson-theatre/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -87,7 +87,7 @@
 - Hours / location: Camp day 8:30am–3:30pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Woodruff Arts Center, 1280 Peachtree St NE, Midtown Atlanta
 - 2027 dates / status: 2027: Spring Break Apr 5–9 (rising K–8); Summer June 1–Aug 6. The Midtown overview prints June 1 – August 6…
 - Sign-up: Official drama camps pages: Returning Camper Priority Registration is January 12–18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale January 19, 2027 (Early Access Week…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-midtown/
 - Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-midtown/
 

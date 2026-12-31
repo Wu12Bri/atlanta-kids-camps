@@ -32,7 +32,7 @@
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Acworth Community Center (Overlook Adventure Camp) and Cauble Park (Lake Acworth Adventure Camp)
 - 2027 dates / status: 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - Sign-up: The official Camp Acworth page (updated Thu Dec 17, 2026) now lists the 2027 session dates and says “Registration opens the first Monday of February for Cobb County residents and the second Monday of February for…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/
 - Official provider: https://acworth-ga.gov/parks-recreation-and-community-resources/programs-and-camps/camp-acworth/
 
@@ -42,8 +42,8 @@
 - Price: $500/climber (Kennesaw 2027)
 - Hours / location: Camp day 9am–5pm; before/after-care not listed (2027 hours). Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
 - 2027 dates / status: Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: Team CRG school-break camps page: “Registration Open for Thanksgiving, Holiday, Spring & Summer 2027 Day Camps” at Atlanta and Kennesaw (checked Fri Dec 25, 2026). Kennesaw 2027 Summer Camp sign-up is on…
-- Checked: 2026-12-25
+- Sign-up: Team CRG school-break camps page: “Registration Open for Thanksgiving, Holiday, Spring & Summer 2027 Day Camps” at Atlanta and Kennesaw (checked Thu Dec 31, 2026). Kennesaw 2027 Summer Camp sign-up is on…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
 
@@ -65,7 +65,7 @@
 - Hours / location: Hours: not announced yet. Location: Acworth (5242 Wade Green Rd NW); free bus from Buckhead/Vinings, Roswell/East Cobb, Sandy Springs
 - 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+4 more)
 - Sign-up: The announcement bar says: “Summer 2027 registration, including JPC Outpost for ages 9 to 12, opens January 21 at noon.” The year 2027 is printed in that sentence. Session cards list 2027 dates. A product note on the…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/josh-powell-camp-summer-day-camp/
 - Official provider: https://www.joshpowellcamp.com/summer-camp-atlanta
 
@@ -120,7 +120,7 @@
 - Hours / location: Hours: not announced yet. Location: Six tennis centers: Fair Oaks (1460 West Booth Road Ext. SW, Marietta 30008); Harrison (2653 Shallowford Road NE, Marietta 30066); Kennworth (3900 South Main Street NW, Acworth 30101); Lost Mountain (4845 Dallas Highway, Powder Springs 30127); Sweetwater (2447 Clay Road, Austell 30168); Terrell Mill (480 Terrell Mill Road, Marietta 30067)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog. The official Winter 2026/2027 Activity Guide lists winter tennis class session dates; a single registration-open date was not clearly printed on the extracted tennis pages…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/tennis
 

@@ -44,7 +44,7 @@
 - Hours / location: Camp day 9am–5pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: Smyrna (official Smyrna Camp Sparkles page)
 - 2027 dates / status: Winter 2027 registration date listed as Dec 16, 2026 · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - Sign-up: The official Registration FAQ lists “Winter 2027: Opens 12/16/26”, which is December 16, 2026. Spring 2027 and Summer 2027 are still TBA. The “Register Your Camper - Fall, Winter, Spring” button leads to Sparkles…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-sparkles-smyrna/
 - Official provider: https://sparklesatlanta.com/smyrna/s-camp-sparkles/
 
@@ -55,7 +55,7 @@
 - Hours / location: Hours: not announced yet. Location: Mountain View, Mable House, Sewell Mill (East Cobb), Art Station – Big Shanty
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The songwriting camp card in the guide does not print a registration-open date. Guide…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -66,7 +66,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists Moana Jr. Winter Break Theatre Camp at Sewell Mill…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The theatre camp cards in the guide do not print a registration-open date. Guide…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-performing-arts-camps-jennie-t-anderson-theatre/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -77,7 +77,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta, Powder Springs, Austell (Fair Oaks, Fullers, Milford, Ron Anderson, Boots Ward, South Cobb rec centers)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The camp cards in the guide do not print a registration-open date. Guide…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-recreation-center-day-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -110,7 +110,7 @@
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: 30 Atlanta St SE, Marietta Square
 - 2027 dates / status: Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - Sign-up: Enrollment open now for 2027; closes the Wednesday before each session
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-youth-art-camps/
 - Official provider: https://mariettacobbartmuseum.org/learn/camps
 
@@ -120,8 +120,8 @@
 - Price: $550/week Rock 101 (2027)
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: 2469 East Piedmont Rd, Marietta (East Cobb)
 - 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
-- Sign-up: Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Fri Dec 25, 2026); the camps overview at the source URL currently lists upcoming camps…
-- Checked: 2026-12-25
+- Sign-up: Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Thu Dec 31, 2026); the camps overview at the source URL currently lists upcoming camps…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/
 - Official provider: https://eastcobb-sor.pike13.com/pages/camps
 

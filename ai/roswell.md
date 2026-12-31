@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/roswell-summer-camps/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -39,7 +39,7 @@
 - Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
 - 2027 dates / status: Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - Sign-up: Members: Jan 5, 2027 at 10 a.m.; general: Jan 19, 2027 at 10 a.m.
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/
 - Official provider: https://chattnaturecenter.org/wp-content/uploads/2026/11/CampK_Summer_2027_Dates-and_Rates.pdf
 
@@ -50,7 +50,7 @@
 - Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
 - 2027 dates / status: Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - Sign-up: Members: opens Tue Jan 5, 2027 at 10 a.m. General: opens Tue Jan 19, 2027 at 10 a.m.
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/
 - Official provider: https://chattnaturecenter.org/education/camp/summer-camp/
 

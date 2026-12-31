@@ -2,13 +2,13 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/east-cobb-summer-camps/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 48 (38 camps, 10 classes)
 - 2027 registration open: 5
-- 2027 dates or sessions published: 9
+- 2027 dates or sessions published: 10
 - Numeric starting prices on file: Free to $499 across 14 listings (34 have no numeric starting price)
 - Free or library listings: 1 (Cobb Library LEGO Club (Sewell Mill))
 
@@ -19,6 +19,7 @@
 - [Cobb PARKS Creative Art Camps](https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/): The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
 - [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
 - [McCleskey-East Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/mccleskey-east-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- [Ninja Quest Fitness Ninja & Parkour Camps](https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/): 2027 dates not announced yet · The official camp page currently lists Quest for the Golden Turkey Camp November 22–24 (year not printed…
 - [Northeast Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/northeast-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
 - [Cobb Library LEGO Club (Sewell Mill)](https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/): Tuesdays 4–5 p.m. The latest Sewell Mill LEGO Club session posted on the county events calendar is Tuesday…
@@ -44,7 +45,7 @@
 - Hours / location: Camp day 8am–4pm; before/after-care not listed (2027 hours). Location: Sedalia Park Elementary, 2230 Lower Roswell Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: Published sessions: Jun 7–10, 2027
 - Sign-up: Registration is open on the official program page (Register for Camp).
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-invention-at-sedalia-park-elementary-east-cobb/
 - Official provider: https://www.invent.org/program-search/camp-invention/ga22/17526
 
@@ -55,7 +56,7 @@
 - Hours / location: Hours: not announced yet. Location: Mountain View, Mable House, Sewell Mill (East Cobb), Art Station – Big Shanty
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists Songwriting Camp: The Masterpiece in Me at Mable House…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The songwriting camp card in the guide does not print a registration-open date. Guide…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-creative-art-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -81,6 +82,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mccleskey-east-cobb-family-ymca-day-camp/
 - Official provider: https://www.ymcaatlanta.org/mccleskey-east-cobb-y-camp-overview
 
+### Ninja Quest Fitness Ninja & Parkour Camps
+- Type: Camp
+- Ages: Ages 4–12
+- Price: $300/week full day; $200/week half day
+- Hours / location: Camp day 9am–4pm; before/after-care not listed. Location: 3910 Canton Rd, Marietta (East Cobb)
+- 2027 dates / status: 2027 dates not announced yet · The official camp page currently lists Quest for the Golden Turkey Camp November 22–24 (year not printed…
+- Sign-up: Register on the Ninja Quest camp page. The page still shows half-day and full-day registration buttons; 2027 camp weeks are not listed (checked Thu Dec 31, 2026).
+- Checked: 2026-12-31
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/
+- Official provider: https://www.ninjaquestfitness.com/camp/
+
 ### Northeast Cobb Family YMCA Day Camp
 - Type: Camp
 - Ages: See YMCA (page groups campers as 5–6, 7–9, 10–13, 13–15)
@@ -98,8 +110,8 @@
 - Price: $550/week Rock 101 (2027)
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: 2469 East Piedmont Rd, Marietta (East Cobb)
 - 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
-- Sign-up: Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Fri Dec 25, 2026); the camps overview at the source URL currently lists upcoming camps…
-- Checked: 2026-12-25
+- Sign-up: Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Thu Dec 31, 2026); the camps overview at the source URL currently lists upcoming camps…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/
 - Official provider: https://eastcobb-sor.pike13.com/pages/camps
 
@@ -121,7 +133,7 @@
 - Hours / location: Hours: not announced yet. Location: Six tennis centers: Fair Oaks (1460 West Booth Road Ext. SW, Marietta 30008); Harrison (2653 Shallowford Road NE, Marietta 30066); Kennworth (3900 South Main Street NW, Acworth 30101); Lost Mountain (4845 Dallas Highway, Powder Springs 30127); Sweetwater (2447 Clay Road, Austell 30168); Terrell Mill (480 Terrell Mill Road, Marietta 30067)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog. The official Winter 2026/2027 Activity Guide lists winter tennis class session dates; a single registration-open date was not clearly printed on the extracted tennis pages…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/tennis
 
@@ -374,7 +386,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus 4385 Lower Roswell Road and/or Upper School 2509 Post Oak Tritt Road, depending on the week)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 1–5 at the Upper…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-the-great-summer-spectacular/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -432,17 +444,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-youtube-and-animation-studio-roblox-code-world/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
-
-### Ninja Quest Fitness Ninja & Parkour Camps
-- Type: Camp
-- Ages: Ages 4–12
-- Price: $300/week full day; $200/week half day
-- Hours / location: Camp day 9am–4pm; before/after-care not listed. Location: 3910 Canton Rd, Marietta (East Cobb)
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: Register on the Ninja Quest camp page
-- Checked: 2026-12-25
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/
-- Official provider: https://www.ninjaquestfitness.com/camp/
 
 ### Shenanigan's Farm Summer Horse Camps
 - Type: Camp

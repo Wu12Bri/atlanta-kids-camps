@@ -8,7 +8,7 @@
 ## Summary
 - Listings: 74 (58 camps, 16 classes)
 - 2027 registration open: 9
-- 2027 dates or sessions published: 24
+- 2027 dates or sessions published: 25
 - Numeric starting prices on file: Free to $525 across 27 listings (47 have no numeric starting price)
 - Free or library listings: 5 (Salvation Army of Cobb After School Program, Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill), Cobb Library Prek Bilingual Storytime (Sibley) and Cobb Library “The Basics” Storytime)
 
@@ -28,6 +28,7 @@
 - [Marietta Community School Summer Camp in the City](https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/): Published sessions: Jun 3 – Jul 16, 2027
 - [McCleskey-East Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/mccleskey-east-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Mercy Hill Camp Discover (Marietta)](https://atlantakidscamps.com/camps/mercy-hill-camp-discover-marietta/): Published sessions: Jun 7–11, 2027
+- [Ninja Quest Fitness Ninja & Parkour Camps](https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/): 2027 dates not announced yet · The official camp page currently lists Quest for the Golden Turkey Camp November 22–24 (year not printed…
 - [Northeast Cobb Family YMCA Day Camp](https://atlantakidscamps.com/camps/northeast-cobb-family-ymca-day-camp/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Premier Fencing Alliance Beginner/Intermediate Summer Camp](https://atlantakidscamps.com/camps/premier-fencing-alliance-beginner-intermediate-summer-camp/): 2027 dates not announced yet. The page now lists May 24–28 (ages 9–11) and June 7–11 (ages 11–18) without a…
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
@@ -82,7 +83,7 @@
 - Hours / location: Camp day 8am–4pm; before/after-care not listed (2027 hours). Location: Sedalia Park Elementary, 2230 Lower Roswell Road, Marietta, GA 30068 (East Cobb)
 - 2027 dates / status: Published sessions: Jun 7–10, 2027
 - Sign-up: Registration is open on the official program page (Register for Camp).
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-invention-at-sedalia-park-elementary-east-cobb/
 - Official provider: https://www.invent.org/program-search/camp-invention/ga22/17526
 
@@ -115,7 +116,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists Moana Jr. Winter Break Theatre Camp at Sewell Mill…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The theatre camp cards in the guide do not print a registration-open date. Guide…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-performing-arts-camps-jennie-t-anderson-theatre/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -126,7 +127,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta, Powder Springs, Austell (Fair Oaks, Fullers, Milford, Ron Anderson, Boots Ward, South Cobb rec centers)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter break camps at recreation centers: Basketball…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog using the activity codes in the official Winter 2026/2027 Activity Guide. The camp cards in the guide do not print a registration-open date. Guide…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-recreation-center-day-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -159,7 +160,7 @@
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: 30 Atlanta St SE, Marietta Square
 - 2027 dates / status: Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - Sign-up: Enrollment open now for 2027; closes the Wednesday before each session
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-youth-art-camps/
 - Official provider: https://mariettacobbartmuseum.org/learn/camps
 
@@ -196,6 +197,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mercy-hill-camp-discover-marietta/
 - Official provider: https://mercyhill.com/campdiscover/
 
+### Ninja Quest Fitness Ninja & Parkour Camps
+- Type: Camp
+- Ages: Ages 4–12
+- Price: $300/week full day; $200/week half day
+- Hours / location: Camp day 9am–4pm; before/after-care not listed. Location: 3910 Canton Rd, Marietta (East Cobb)
+- 2027 dates / status: 2027 dates not announced yet · The official camp page currently lists Quest for the Golden Turkey Camp November 22–24 (year not printed…
+- Sign-up: Register on the Ninja Quest camp page. The page still shows half-day and full-day registration buttons; 2027 camp weeks are not listed (checked Thu Dec 31, 2026).
+- Checked: 2026-12-31
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/
+- Official provider: https://www.ninjaquestfitness.com/camp/
+
 ### Northeast Cobb Family YMCA Day Camp
 - Type: Camp
 - Ages: See YMCA (page groups campers as 5–6, 7–9, 10–13, 13–15)
@@ -224,8 +236,8 @@
 - Price: $550/week Rock 101 (2027)
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: 2469 East Piedmont Rd, Marietta (East Cobb)
 - 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
-- Sign-up: Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Fri Dec 25, 2026); the camps overview at the source URL currently lists upcoming camps…
-- Checked: 2026-12-25
+- Sign-up: Open now via School of Rock East Cobb's Pike13 booking. Summer 2027 weeks and prices are on the individual course pages (checked Thu Dec 31, 2026); the camps overview at the source URL currently lists upcoming camps…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/
 - Official provider: https://eastcobb-sor.pike13.com/pages/camps
 
@@ -302,7 +314,7 @@
 - Hours / location: Hours: not announced yet. Location: Six tennis centers: Fair Oaks (1460 West Booth Road Ext. SW, Marietta 30008); Harrison (2653 Shallowford Road NE, Marietta 30066); Kennworth (3900 South Main Street NW, Acworth 30101); Lost Mountain (4845 Dallas Highway, Powder Springs 30127); Sweetwater (2447 Clay Road, Austell 30168); Terrell Mill (480 Terrell Mill Road, Marietta 30067)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog. The official Winter 2026/2027 Activity Guide lists winter tennis class session dates; a single registration-open date was not clearly printed on the extracted tennis pages…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/tennis
 
@@ -324,7 +336,7 @@
 - Hours / location: Camp day 9am–12pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: 2027 not yet announced (2026 registration was through AYTEF's site)
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
 - Official provider: https://www.aytef.org/summercamp
 
@@ -335,7 +347,7 @@
 - Hours / location: Camp day 8:30am–5pm; before/after-care not listed. Location: Smyrna (Bethany UMC), Marietta (St Joseph, St Andrew UMC); Build & Bounce at trampoline parks
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Balance due 2 weeks before camp
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/bricks-4-kidz-marietta-smyrna-lego-robotics-steam-camps/
 - Official provider: https://bricks4kidz.us/georgia-marietta-smyrna/our-programs/camps/
 
@@ -346,7 +358,7 @@
 - Hours / location: Hours: not announced yet. Location: West Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Through Cobb PARKS online registration
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-nature-camps-green-meadows/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -357,7 +369,7 @@
 - Hours / location: Hours: not announced yet. Location: Terrell Mill (Marietta), Kennworth, Sweetwater, Lost Mountain
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Through Cobb PARKS online registration
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-tennis-camps/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -368,7 +380,7 @@
 - Hours / location: Hours: not announced yet. Location: Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Through Cobb PARKS online registration
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-unlimited-gymnastics-camp/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 
@@ -621,7 +633,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Marietta / East Cobb (LS/MS campus 4385 Lower Roswell Road and/or Upper School 2509 Post Oak Tritt Road, depending on the week)
 - 2027 dates / status: 2027 dates not announced yet. (Most recently posted schedule, year not labeled 2027: June 1–5 at the Upper…
 - Sign-up: 2027 dates not announced yet. Watch the official page for 2027 dates and registration.
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-the-great-summer-spectacular/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
 
@@ -679,17 +691,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mount-bethel-youtube-and-animation-studio-roblox-code-world/
 - Official provider: https://www.mtbethelchristian.org/campus-life/summer-camps
-
-### Ninja Quest Fitness Ninja & Parkour Camps
-- Type: Camp
-- Ages: Ages 4–12
-- Price: $300/week full day; $200/week half day
-- Hours / location: Camp day 9am–4pm; before/after-care not listed. Location: 3910 Canton Rd, Marietta (East Cobb)
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: Register on the Ninja Quest camp page
-- Checked: 2026-12-25
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/
-- Official provider: https://www.ninjaquestfitness.com/camp/
 
 ### Salvation Army of Cobb After School Program
 - Type: Camp

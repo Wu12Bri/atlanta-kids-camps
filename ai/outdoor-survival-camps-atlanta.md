@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 25 (25 camps, 0 classes)
-- 2027 registration open: 8
-- 2027 dates or sessions published: 20
-- Numeric starting prices on file: $75 to $879 across 15 listings (10 have no numeric starting price)
+- Listings: 26 (26 camps, 0 classes)
+- 2027 registration open: 9
+- 2027 dates or sessions published: 21
+- Numeric starting prices on file: $75 to $879 across 16 listings (10 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -21,6 +21,7 @@
 - [Bert Adams Scout Camp Summer Camp (Scouts BSA troops)](https://atlantakidscamps.com/camps/bert-adams-scout-camp-summer-camp-scouts-bsa-troops/): Published sessions: Jun 6 – Jul 3, 2027
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- [City of Decatur Summer Camps 2027](https://atlantakidscamps.com/camps/city-of-decatur-summer-camps-2027/): 2027 playbook posted; registration opens Jan 2 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 22–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027; Jul 12–16, 2027 (+2 more)
 - [Cobb 4-H Summer Camps (Cloverleaf, Senior Extreme, Marine, Senior)](https://atlantakidscamps.com/camps/cobb-4-h-summer-camps-cloverleaf-senior-extreme-marine/): Published sessions: Jun 14–19, 2027; Jun 28 – Jul 3, 2027
 - [High Meadows Camp](https://atlantakidscamps.com/camps/high-meadows-camp-roswell/): Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
 - [NOC Chattahoochee River Explorer Youth Day Camp (Roswell)](https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/): 2027 dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027 (+3 more)
@@ -43,7 +44,7 @@
 - Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
 - 2027 dates / status: Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - Sign-up: Members: Jan 5, 2027 at 10 a.m.; general: Jan 19, 2027 at 10 a.m.
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/
 - Official provider: https://chattnaturecenter.org/wp-content/uploads/2026/11/CampK_Summer_2027_Dates-and_Rates.pdf
 
@@ -54,7 +55,7 @@
 - Hours / location: Hours: not announced yet. Location: Wahsega 4-H Center, Dahlonega (north Georgia mountains)
 - 2027 dates / status: Published sessions: Jul 12–16, 2027
 - Sign-up: Opens Feb 10, 2027
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/
 - Official provider: https://extension.uga.edu/county-offices/cobb/4-h-youth-development/summer-camp.html
 
@@ -64,8 +65,8 @@
 - Price: $425/week founding-family price if registered by Dec 31, 2026; $475/week from Jan 1, 2027
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 5pm (2027 hours). Location: Watkinsville (Oconee County), about 1–1.5 hrs east of Atlanta
 - 2027 dates / status: Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
-- Sign-up: Registration is open (official page, checked Mon Dec 28, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027…
-- Checked: 2026-12-28
+- Sign-up: Registration is open (official page, checked Thu Dec 31, 2026). The early price of $425 a week ends January 1, 2027; regular price is $475 a week starting January 1, 2027. Families who sign up before January 1, 2027…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/
 - Official provider: https://www.georgiabushcraft.com/pages/summer-camp
 
@@ -108,8 +109,8 @@
 - Price: $500/climber (Kennesaw 2027)
 - Hours / location: Camp day 9am–5pm; before/after-care not listed (2027 hours). Location: CRG Kennesaw, 2801 George Busbee Pkwy; CRG Atlanta, 3701 Presidential Pkwy
 - 2027 dates / status: Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: Team CRG school-break camps page: “Registration Open for Thanksgiving, Holiday, Spring & Summer 2027 Day Camps” at Atlanta and Kennesaw (checked Fri Dec 25, 2026). Kennesaw 2027 Summer Camp sign-up is on…
-- Checked: 2026-12-25
+- Sign-up: Team CRG school-break camps page: “Registration Open for Thanksgiving, Holiday, Spring & Summer 2027 Day Camps” at Atlanta and Kennesaw (checked Thu Dec 31, 2026). Kennesaw 2027 Summer Camp sign-up is on…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
 
@@ -123,6 +124,17 @@
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/
 - Official provider: https://www.ymcaatlanta.org/cherokee-outdoor-y-camp-overview
+
+### City of Decatur Summer Camps 2027
+- Type: Camp
+- Ages: Varies by camp; Legacy Park Adventure Day Camp and iDiscover serve children entering grades K–5 in Fall 2027 (must be 5 before the first day of camp). Other playbook camps list rising grades by session.
+- Price: $300 residents / $325 non-residents per week (day camps)
+- Hours / location: Camp day 8am–4pm; after-care to 6pm (2027 hours). Location: Decatur: Legacy Park, 500 S. Columbia Dr.; Oakhurst Recreation Center, 450 East Lake Dr.; Decatur Recreation Center, 231 Sycamore St.
+- 2027 dates / status: 2027 playbook posted; registration opens Jan 2 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 22–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027; Jul 12–16, 2027 (+2 more)
+- Sign-up: Camp registration opens Sat Jan 2, 2027 at 9 a.m. on register.communitypass.net/CityofDecatur. Family account and required forms must be completed before registering. Camp fees due April 1; refund deadline May 1. Phone…
+- Checked: 2026-12-31
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/city-of-decatur-summer-camps-2027/
+- Official provider: https://www.decaturga.com/media/46291
 
 ### Cobb 4-H Summer Camps (Cloverleaf, Senior Extreme, Marine, Senior)
 - Type: Camp
@@ -175,7 +187,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Berry College, 2277 Martha Berry Hwy NW, Mount Berry, GA 30149
 - 2027 dates / status: Published sessions: Jul 11–15, 2027
 - Sign-up: Register on the official Nike Golf Camp page. Session marked “Limited” for full day; overnight also listed. Deposit secures a spot; balance due by the 1st day of the month prior. Registration fees charged once per…
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/nike-golf-camp-at-berry-college-mount-berry-ga/
 - Official provider: https://www.ussportscamps.com/golf/nike/nike-golf-camp-berry-college
 
@@ -186,7 +198,7 @@
 - Hours / location: Camp day 9am–3pm; before/after-care not listed (2027 hours). Location: Legacy Golf Links, 1501 Windy Hill Rd SE, Smyrna, GA 30080
 - 2027 dates / status: Published sessions: May 24–28, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 26–30, 2027
 - Sign-up: Register on the official Nike Golf Camp page. A deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Registration fees are charged once per camper, per season. All…
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/nike-golf-camp-at-legacy-golf-links-smyrna/
 - Official provider: https://www.ussportscamps.com/golf/nike/nike-golf-camp-legacy-golf-links
 
@@ -196,8 +208,8 @@
 - Price: $499 day / $599 extended day / $699 overnight (2027)
 - Hours / location: Hours as listed in the dates line. Location: Oglethorpe University, 4484 Peachtree Rd NE, Atlanta, GA 30319
 - 2027 dates / status: Published sessions: Jun 10–13, 2027; Jul 15–18, 2027
-- Sign-up: Register on the official Nike Soccer Camp page. Deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Both 2027 sessions marked “Limited” (checked Fri Dec 25, 2026).
-- Checked: 2026-12-25
+- Sign-up: Register on the official Nike Soccer Camp page. Deposit secures a spot; FAQ says the balance is due by the 1st day of the month prior to camp starting. Both 2027 sessions marked “Limited” (checked Thu Dec 31, 2026).
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/nike-soccer-camp-with-oglethorpe-university-atlanta/
 - Official provider: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-oglethorpe
 
@@ -296,7 +308,7 @@
 - Hours / location: Hours: not announced yet. Location: West Marietta
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: Through Cobb PARKS online registration
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-nature-camps-green-meadows/
 - Official provider: https://www.cobbcounty.gov/parks/programs/school-break-camps
 

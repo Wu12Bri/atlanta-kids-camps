@@ -46,7 +46,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Vinings Library, 4290 Paces Ferry Road, Atlanta
 - 2027 dates / status: Wed Jan 20, 2027, 10:30–11:30 AM
 - Sign-up: No registration required
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-20family-storytime
 
@@ -112,7 +112,7 @@
 - Hours / location: Hours: not announced yet. Location: Six tennis centers: Fair Oaks (1460 West Booth Road Ext. SW, Marietta 30008); Harrison (2653 Shallowford Road NE, Marietta 30066); Kennworth (3900 South Main Street NW, Acworth 30101); Lost Mountain (4845 Dallas Highway, Powder Springs 30127); Sweetwater (2447 Clay Road, Austell 30168); Terrell Mill (480 Terrell Mill Road, Marietta 30067)
 - 2027 dates / status: The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
 - Sign-up: Register through the Cobb PARKS Rec1 catalog. The official Winter 2026/2027 Activity Guide lists winter tennis class session dates; a single registration-open date was not clearly printed on the extracted tennis pages…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/tennis
 
@@ -144,8 +144,8 @@
 - Price: $150 for most 8-week 1-hour classes; Intermediate Pottery $215 (8-week 1.5-hour class). Supplies included.
 - Hours / location: Hours: not announced yet. Location: Dallas, GA (420 Ponderosa Trail, Paulding County), west of Cobb / near Powder Springs, on a family farm (per the studio home page)
 - 2027 dates / status: Winter 2027 classes begin the week of January 11, 2027 and end the week of March 1, 2027, with makeup week…
-- Sign-up: Pre-registration for Winter and Spring 2027 is open now on the official classes page (checked Mon Dec 28, 2026). Pre-registration is required for all classes. After registering, the studio asks parents to text…
-- Checked: 2026-12-28
+- Sign-up: Pre-registration for Winter and Spring 2027 is open now on the official classes page (checked Thu Dec 31, 2026). Pre-registration is required for all classes. After registering, the studio asks parents to text…
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/eks-art-barn-kids-pottery-and-mixed-media-classes/
 - Official provider: https://eksartbarn.com/kids-art-classes
 
@@ -244,7 +244,7 @@
 - Hours / location: Hours: not announced yet. Location: Fair Oaks, Fullers, Ron Anderson, South Cobb, Boots Ward, Milford rec centers, and Windy Hill Community Center (Smyrna)
 - 2027 dates / status: Ongoing seasonal classes; see the current Rec1 catalog (no term dates posted on the centers page).
 - Sign-up: The official Winter 2026/2027 Activity Guide lists winter recreation-center class registration starting Dec. 7, 2026 for many programs (end dates vary by class). Register through the Cobb PARKS Rec1 catalog; activity…
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-recreation-center-youth-and-homeschool-classes/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/recreation
 

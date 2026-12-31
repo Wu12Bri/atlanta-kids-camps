@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/horse-farm-camps-atlanta/
-> Last verified listings on this hub: 2026-12-30
+> Last verified listings on this hub: 2026-12-31
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -40,7 +40,7 @@
 - Hours / location: Hours: not announced yet. Location: Roswell (9135 Willeo Rd)
 - 2027 dates / status: Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - Sign-up: Members: opens Tue Jan 5, 2027 at 10 a.m. General: opens Tue Jan 19, 2027 at 10 a.m.
-- Checked: 2026-12-28
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/
 - Official provider: https://chattnaturecenter.org/education/camp/summer-camp/
 
@@ -51,7 +51,7 @@
 - Hours / location: Hours: not announced yet. Location: Dallas, GA (420 Ponderosa Trail, Paulding County), west of Cobb / near Powder Springs, on a family farm (per the studio home page)
 - 2027 dates / status: 2027 dates not announced yet. The official camp page lists June 8–12, June 22–26, July 6–10, and July 20–24…
 - Sign-up: The official camp page says registration is open, but the listed session dates are not labeled as 2027. Watch the official page.
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/eks-art-barn-summer-art-and-pottery-camps/
 - Official provider: https://eksartbarn.com/ekab-summer-camp
 
@@ -128,7 +128,7 @@
 - Hours / location: Camp day 10am–3pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: 4371 Powers Ferry Rd NW, Atlanta (Chastain Park)
 - 2027 dates / status: Summer 2027 dates: not announced yet
 - Sign-up: 2027 not yet announced (2026 registration was by form, emailed or delivered to the barn)
-- Checked: 2026-12-25
+- Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/chastain-horse-park-horseback-basics-summer-camp/
 - Official provider: https://www.chastainhorsepark.org/services-5
 
