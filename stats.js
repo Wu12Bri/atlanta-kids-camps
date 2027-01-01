@@ -72,7 +72,15 @@
       if (!href || href.charAt(0) === "#" || href.indexOf("mailto:") === 0 || href.indexOf("tel:") === 0) return;
       var url;
       try { url = new URL(href, location.href); } catch (err) { return; }
-      if (url.origin === location.origin) return;
+      if (url.origin === location.origin) {
+        // Same-origin Save / Invite friends links (ignored before this change).
+        if (url.pathname === "/calendar" && url.searchParams.has("save")) {
+          send("save_click", { target: url.href });
+        } else if (url.pathname === "/invite/new") {
+          send("invite_click", { target: url.href });
+        }
+        return;
+      }
       send("outbound", { target: url.href });
     },
     true
