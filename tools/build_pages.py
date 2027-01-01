@@ -100,7 +100,7 @@ def week_section(c):
     static = '<ul class="week-static">' + "".join(
         f'<li>{e(cw.day_span_label(w["days"]))} \u00b7 <a href="{e(cw.google_url(c, w))}" target="_blank" rel="noopener">Google Calendar</a></li>'
         for w in weeks) + "</ul>"
-    opts = "".join(f'<option value="{e(w["start"])}">{e(cw.day_span_label(w["days"]))}</option>' for w in weeks)
+    opts = '<option value="" selected>Any week (decide later)</option>' + "".join(f'<option value="{e(w["start"])}">{e(cw.day_span_label(w["days"]))}</option>' for w in weeks)
     payload = {
         "slug": c["slug"], "name": c["name"], "area": c.get("area") or "",
         "price_week": c.get("price_week") or "", "price_note": c.get("price_note") or "",

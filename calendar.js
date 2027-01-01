@@ -292,6 +292,65 @@ function dl(filename, text) {
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
 }
+// ☆ Save on a camp page: carry the week chosen in #week-pick along in the save link
+// (/calendar?save=<slug>&name=...&dates=...&week=YYYY-MM-DD) so it survives sign-in.
+function pickedWeek() {
+  const sel = document.getElementById("week-pick");
+  const tools = sel && sel.closest(".week-tools");
+  if (!sel || (tools && tools.hidden)) return "";
+  return /^\d{4}-\d{2}-\d{2}$/.test(sel.value || "") ? sel.value : "";
+}
+function withWeek(href, week) {
+  try {
+    const u = new URL(href, location.origin);
+    if (u.pathname.replace(/\/$/, "") !== "/calendar" || !u.searchParams.has("save")) return href;
+    if (week) u.searchParams.set("week", week);
+    else u.searchParams.delete("week");
+    return u.pathname + u.search;
+  } catch (e) { return href; }
+}
+function syncSaveWeek() {
+  const week = pickedWeek();
+  document.querySelectorAll("a.save-camp").forEach((a) => {
+    if (!a.hasAttribute("data-href0")) a.setAttribute("data-href0", a.getAttribute("href") || "");
+    a.setAttribute("href", withWeek(a.getAttribute("data-href0"), week));
+  });
+}
+function bootSaveWeek() {
+  if (!document.querySelector("a.save-camp")) return;
+  const sel = document.getElementById("week-pick");
+  if (sel) sel.addEventListener("change", syncSaveWeek);
+  syncSaveWeek();
+  // Capture phase runs before app.js's own Save handler. With a week chosen, handle the save here so the
+  // week is kept: signed in -> POST /api/saved with the week, then open My Calendar; signed out -> the save link (with &week=).
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest("a.save-camp");
+    if (!b) return;
+    syncSaveWeek();
+    const week = pickedWeek();
+    if (!week) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    const href = b.getAttribute("href") || "";
+    const slug = b.getAttribute("data-slug") || "";
+    const name = b.getAttribute("data-camp") || "";
+    const dates = b.getAttribute("data-dates") || "";
+    b.setAttribute("aria-busy", "true");
+    fetch("/api/saved", { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ camp: slug, name, dates, week }) })
+      .then((r) => {
+        b.removeAttribute("aria-busy");
+        if (r.status === 401 || r.status === 403) { location.href = href; return; }
+        if (r.ok) {
+          try { if (window.mogulStats && !b.classList.contains("saved")) window.mogulStats.track("save_camp"); } catch (_e) {}
+          location.href = "/calendar";
+          return;
+        }
+        location.href = href;
+      })
+      .catch(() => { b.removeAttribute("aria-busy"); location.href = href; });
+  }, true);
+}
+
 function bootCampPage() {
   const dataEl = document.getElementById("week-data");
   const section = document.getElementById("week-cal");
@@ -313,26 +372,36 @@ function bootCampPage() {
   if (tools) tools.hidden = false;
   if (sel) {
     sel.innerHTML = "";
+    const any = document.createElement("option");
+    any.value = "";
+    any.textContent = "Any week (decide later)";
+    any.selected = true;
+    sel.appendChild(any);
     camp.weeks.forEach((w) => {
       const o = document.createElement("option");
       o.value = w.start;
       o.textContent = daySpanLabel(w.days);
       sel.appendChild(o);
     });
+    sel.value = "";
   }
   const gcal = document.getElementById("week-gcal");
   const invite = document.getElementById("week-invite");
   function current() { return camp.weeks.find((w) => w.start === (sel && sel.value)) || null; }
+  // Calendar download / invite still need a real week; keep the previous first-week fallback
+  // when the picker is on "Any week (decide later)". Save uses pickedWeek() and stays week-less.
+  function toolWeek() { return current() || camp.weeks[0] || null; }
   function sync() {
-    const w = current();
+    const w = toolWeek();
     if (gcal && w) gcal.href = googleUrl(camp, w);
     if (invite) invite.href = inviteUrl(camp.slug, w ? w.start : "");
+    syncSaveWeek();
   }
   if (sel) sel.addEventListener("change", sync);
   sync();
   const icsBtn = document.getElementById("week-ics");
   if (icsBtn) icsBtn.addEventListener("click", () => {
-    const w = current();
+    const w = toolWeek();
     if (!w) return;
     const ev = eventForWeek(camp, w);
     dl((camp.slug || "camp") + "-" + w.start + ".ics", renderIcs([ev], { calname: camp.name }));
@@ -346,7 +415,8 @@ const api = {
 };
 if (typeof window !== "undefined") {
   window.AKCCal = api;
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bootCampPage);
-  else bootCampPage();
+  const bootAll = () => { bootCampPage(); bootSaveWeek(); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bootAll);
+  else bootAll();
 }
 export { HOURS_MISSING, NO_SPOTS, VTIMEZONE };

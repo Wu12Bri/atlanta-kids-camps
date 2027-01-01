@@ -243,3 +243,5 @@ details.maybe-group{margin-top:.5em}details.maybe-group summary{cursor:pointer;f
   .cmp td:first-child,.cmp th:first-child{min-width:10.5rem}
   .cmp .col-checked{display:none}
 }
+/* Planner: Camp website + Add to My Calendar side by side */
+.matches .match-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.matches .match-actions .btn{margin:0}
