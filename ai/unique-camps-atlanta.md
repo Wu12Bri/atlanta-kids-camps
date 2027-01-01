@@ -2,12 +2,12 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/unique-camps-atlanta/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 35 (35 camps, 0 classes)
-- 2027 registration open: 8
+- 2027 registration open: 9
 - 2027 dates or sessions published: 25
 - Numeric starting prices on file: $85 to $945 across 22 listings (13 have no numeric starting price)
 
@@ -32,7 +32,7 @@
 - [Center for Puppetry Arts Puppet Camp](https://atlantakidscamps.com/camps/center-for-puppetry-arts-puppet-camp/): Published sessions: Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [CineCamp ATL (Atlanta Film Society)](https://atlantakidscamps.com/camps/cinecamp-atl-atlanta-film-society/): Published sessions: Jul 12–23, 2027
-- [Circus Camp (Decatur)](https://atlantakidscamps.com/camps/circus-camp-decatur/): Holiday Camp 2026: December 21–23 and December 28–31 (the official homepage still lists both sessions on Dec…
+- [Circus Camp (Decatur)](https://atlantakidscamps.com/camps/circus-camp-decatur/): 2027 summer pre-registration open · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027; Jul 12–16, 2027; Jul 19–23, 2027 (+1 more)
 - [Club SciKidz Special Effects & Filmmaking Camps](https://atlantakidscamps.com/camps/club-scikidz-special-effects-and-filmmaking-camps/): Published sessions: Jun 14–25, 2027; Jul 5–23, 2027
 - [Georgia Bushcraft Adventure Summer Camp](https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
 - [NOC Teen River Camps (Chattahoochee & Southeastern River Explorer)](https://atlantakidscamps.com/camps/noc-teen-river-camps-chattahoochee-and-southeastern-river/): Southeastern 2027 dates posted · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027; Jul 12–16, 2027 (+2 more)
@@ -252,12 +252,12 @@
 
 ### Circus Camp (Decatur)
 - Type: Camp
-- Ages: Ages 5+ including teens (2026 summer page: ages 5–15)
-- Price: $350/week (2026 Decatur summer rate)
-- Hours / location: Camp day 10am–3:30pm; before-care from 8am, after-care to 6pm (published 2026 hours; 2027 hours not announced yet). Location: 421 DeKalb Industrial Way, Decatur
-- 2027 dates / status: Holiday Camp 2026: December 21–23 and December 28–31 (the official homepage still lists both sessions on Dec…
-- Sign-up: Register on the Circus Camp site
-- Checked: 2026-12-31
+- Ages: Ages 5–15 (2027 Decatur summer camp); homepage says ages 5 and older including teens
+- Price: $350/week (2027 Decatur summer camp)
+- Hours / location: Camp day 10am–3:30pm; before-care from 8am, after-care to 6pm (2027 hours). Location: 421 DeKalb Industrial Way, Decatur
+- 2027 dates / status: 2027 summer pre-registration open · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027; Jul 12–16, 2027; Jul 19–23, 2027 (+1 more)
+- Sign-up: Pre-registration for 2027 Summer Camp is now open (checked Fri Jan 1, 2027). Families email Circus Camp with parent name, child name(s), preferred week and location; Circus Camp says it will contact them when…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/circus-camp-decatur/
 - Official provider: https://www.circuscamp.org/
 

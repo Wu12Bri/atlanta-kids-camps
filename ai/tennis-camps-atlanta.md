@@ -2,19 +2,20 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/tennis-camps-atlanta/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 7 (6 camps, 1 classes)
-- 2027 registration open: 1
-- 2027 dates or sessions published: 5
+- 2027 registration open: 2
+- 2027 dates or sessions published: 6
 - Numeric starting prices on file: $125 to $345 across 3 listings (4 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
 - [Cobb PARKS Youth Tennis Lessons & Clinics](https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/): The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
-- [ALTA Junior Tennis Leagues (Spring 2027)](https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/): Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
+- [ALTA Junior Tennis Leagues (Spring 2027)](https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/): Spring roster registration began Jan 1, 2027 · Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
+- [AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)](https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/): 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
 - [Mount Paran Christian School Summer Programs](https://atlantakidscamps.com/camps/mount-paran-christian-school-summer-programs/): 2027 dates not announced yet. Week dates shown on the official page are labeled as the previous year's…
 - [Sandy Springs Racquet Center Junior Pickleball Summer Camp](https://atlantakidscamps.com/camps/sandy-springs-racquet-center-junior-pickleball-summer-camp/): 2027 brochure & pricing posted · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027
 - [Sandy Springs Racquet Center Junior Tennis Summer Camp](https://atlantakidscamps.com/camps/sandy-springs-racquet-center-junior-tennis-summer-camp/): 2027 brochure & pricing posted · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
@@ -37,11 +38,22 @@
 - Ages: Ages 7–18
 - Price: ALTA membership dues required (amount on ALTA site)
 - Hours / location: Hours as listed in the dates line. Location: Metro Atlanta (teams play at member facilities)
-- 2027 dates / status: Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
-- Sign-up: Spring 2027 roster registration Jan 1 – Jan 26, 2027; late roster deadline Jan 29
-- Checked: 2026-12-31
+- 2027 dates / status: Spring roster registration began Jan 1, 2027 · Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
+- Sign-up: Spring 2027 roster registration Jan 1 – Jan 26, 2027; late roster deadline Jan 29 (ALTA official league calendar, which lists January 1, 2027 as the start; checked Fri Jan 1, 2027). Roster Entry is through ALTA's…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/
 - Official provider: https://www.altatennis.org/PlayersAndLeagues/League.aspx?league=Junior+Girls
+
+### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
+- Type: Camp
+- Ages: Ages 6–12 (beginners)
+- Price: $125 for each week (2027)
+- Hours / location: Hours as listed in the dates line. Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
+- 2027 dates / status: 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
+- Sign-up: Registration will open in March 2027 (official AYTEF page: https://www.aytef.org/summercamp); no specific day in March is announced (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
+- Official provider: https://www.aytef.org/summercamp
 
 ### Mount Paran Christian School Summer Programs
 - Type: Camp
@@ -75,17 +87,6 @@
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/sandy-springs-racquet-center-junior-tennis-summer-camp/
 - Official provider: http://sandyspringstennis.com/summer-camps
-
-### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
-- Type: Camp
-- Ages: Ages 6–12 (beginners)
-- Price: $125 for the week (2026)
-- Hours / location: Camp day 9am–12pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: 2027 not yet announced (2026 registration was through AYTEF's site)
-- Checked: 2026-12-31
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
-- Official provider: https://www.aytef.org/summercamp
 
 ### Cobb PARKS Tennis Camps
 - Type: Camp

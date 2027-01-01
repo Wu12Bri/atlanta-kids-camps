@@ -2,7 +2,7 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/full-day-camps-working-parents/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
@@ -47,33 +47,33 @@
 ### CMC Atlanta Music Camps (Decatur)
 - Type: Camp
 - Ages: Grades K–5 (ages 5+)
-- Price: $475/wk full day; $375/wk half day (registration form)
+- Price: $500/wk full day; $400/wk half day (1–2 weeks)
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Decatur (189 Sams St, Suite B, Decatur, GA 30030)
 - 2027 dates / status: Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break: reg form lists 04/06–04/10, 2027…
 - Sign-up: Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
-- Checked: 2026-12-30
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-decatur-music-camps/
 - Official provider: https://www.cmcatlanta.com/index.php/cmc-decatur-camps
 
 ### CMC Atlanta Music Camps (Inman Park)
 - Type: Camp
 - Ages: Grades K–5 (ages 5+)
-- Price: $475/wk full day; $375/wk half day (registration form)
+- Price: $500/wk full day; $400/wk half day (1–2 weeks)
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Inman Park, Atlanta (1015 Edgewood Ave NE, Atlanta, GA 30307)
 - 2027 dates / status: Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break (April in Paris): event page lists…
 - Sign-up: Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
-- Checked: 2026-12-30
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-inman-park-music-camps/
 - Official provider: https://www.cmcatlanta.com/index.php/cmc-l5p-camps
 
 ### CMC Atlanta Music Camps (Sandy Springs)
 - Type: Camp
 - Ages: Grades K–5 (ages 5+)
-- Price: $475/wk full day; $375/wk half day (registration form)
+- Price: $500/wk full day; $400/wk half day (1–2 weeks)
 - Hours / location: Camp day 9am–4pm; before-care from 8am, after-care to 6pm (2027 hours). Location: Sandy Springs (1701 Brandon Hall Dr, Sandy Springs, GA 30350)
 - 2027 dates / status: Spring Break: April 5–9, 2027 (April in Paris). Summer 2027 (8am–6pm w/ free extended day; core hours…
 - Sign-up: Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.
-- Checked: 2026-12-30
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cmc-atlanta-sandy-springs-music-camps/
 - Official provider: https://www.cmcatlanta.com/index.php/cmc-dunwoody-camps
 
@@ -288,12 +288,12 @@
 
 ### MODA Design Camp 2027
 - Type: Camp
-- Ages: Young creators aged 6–18; camps are grouped as grades 1–4, 5–8, and 9–12.
+- Ages: Grades 1–12; camps are grouped as grades 1–4, 5–8, and 9–12.
 - Price: 2027 price not announced (see provider page for member discounts)
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: In-person at Georgia Tech (museum address listed as 1315 Peachtree Street NE, Atlanta)
 - 2027 dates / status: Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027 (+1 more)
 - Sign-up: Priority registration for MODA members at the Family & Friends level and above opens December 1, 2026. Registration for future members opens January 4, 2027.
-- Checked: 2026-12-28
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/moda-design-camp-2027/
 - Official provider: https://www.museumofdesign.org/design-camp-27
 

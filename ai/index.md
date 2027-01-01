@@ -2,9 +2,9 @@
 
 Citation-ready Markdown summaries of each area and category hub. Facts come from data.json.
 
-- [Cobb County camps, classes and free programs](https://atlantakidscamps.com/ai/cobb.md): 104 listings. HTML: https://atlantakidscamps.com/cobb/
-- [Kids’ classes in Atlanta and Cobb](https://atlantakidscamps.com/ai/classes.md): 27 listings. HTML: https://atlantakidscamps.com/classes/
-- [Marietta summer camps and kids’ classes](https://atlantakidscamps.com/ai/marietta.md): 74 listings. HTML: https://atlantakidscamps.com/marietta-summer-camps/
+- [Cobb County camps, classes and free programs](https://atlantakidscamps.com/ai/cobb.md): 103 listings. HTML: https://atlantakidscamps.com/cobb/
+- [Kids’ classes in Atlanta and Cobb](https://atlantakidscamps.com/ai/classes.md): 26 listings. HTML: https://atlantakidscamps.com/classes/
+- [Marietta summer camps and kids’ classes](https://atlantakidscamps.com/ai/marietta.md): 73 listings. HTML: https://atlantakidscamps.com/marietta-summer-camps/
 - [East Cobb camps and kids’ classes](https://atlantakidscamps.com/ai/east-cobb.md): 48 listings. HTML: https://atlantakidscamps.com/east-cobb-summer-camps/
 - [Smyrna & Vinings summer camps and kids’ classes](https://atlantakidscamps.com/ai/smyrna.md): 10 listings. HTML: https://atlantakidscamps.com/smyrna-summer-camps/
 - [Kennesaw & Acworth summer camps and kids’ classes](https://atlantakidscamps.com/ai/kennesaw-acworth.md): 11 listings. HTML: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/

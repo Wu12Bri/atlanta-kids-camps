@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/cobb/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 104 (80 camps, 24 classes)
-- 2027 registration open: 21
-- 2027 dates or sessions published: 47
-- Numeric starting prices on file: Free to $525 across 44 listings (60 have no numeric starting price)
+- Listings: 103 (80 camps, 23 classes)
+- 2027 registration open: 22
+- 2027 dates or sessions published: 48
+- Numeric starting prices on file: Free to $525 across 45 listings (58 have no numeric starting price)
 - Free or library listings: 7 (Salvation Army of Cobb After School Program, Cobb Library “The Basics” Storytime, Cobb Library Family Storytime (Vinings), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill) and Cobb Library LEGO Club (Powder Springs))
 
 ## 2027 registration open or dates announced
@@ -28,7 +28,8 @@
 - [Cobb Library Family Storytime (Vinings)](https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/): Wed Jan 20, 2027, 10:30–11:30 AM
 - [Cobb Library Prek Bilingual Storytime (Sibley)](https://atlantakidscamps.com/camps/cobb-library-prek-bilingual-storytime-sibley/): Wed Jan 27, 2027, 10:30–11:15 AM
 - [Cobb Library Baby Storytime (Mountain View)](https://atlantakidscamps.com/camps/cobb-library-baby-storytime-mountain-view/): Wed Jan 27, 2027, 10:30–11:00 AM
-- [ALTA Junior Tennis Leagues (Spring 2027)](https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/): Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
+- [AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)](https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/): 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
+- [ALTA Junior Tennis Leagues (Spring 2027)](https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/): Spring roster registration began Jan 1, 2027 · Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
 - [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
 - [Camp Acworth Summer Day Camp](https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/): 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - [Cobb Library LEGO Club (Sewell Mill)](https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/): Tuesdays 4–5 p.m. The latest Sewell Mill LEGO Club session posted on the county events calendar is Tuesday…
@@ -41,7 +42,7 @@
 - [Ninja Quest Fitness Ninja & Parkour Camps](https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/): 2027 dates not announced yet · The official camp page currently lists Quest for the Golden Turkey Camp November 22–24 (year not printed…
 - [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
 - [Brittany Leazer Productions Theatre Camps (East Cobb)](https://atlantakidscamps.com/camps/brittany-leazer-productions-theatre-camps-east-cobb/): 2027 registration open · Published sessions: Jun 7–12, 2027; Jun 14–19, 2027; Jul 19–23, 2027
-- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 camps posted; summer registration opens January 1 · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- [Jitterbug Performing Arts Camps (Smyrna)](https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/): Summer 2027 registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 - [School of Rock East Cobb Music Camps](https://atlantakidscamps.com/camps/school-of-rock-east-cobb-music-camps/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027; Jul 26–30, 2027
 - [Code Ninjas East Cobb Camps (Minecraft, Roblox, YouTube, Robotics)](https://atlantakidscamps.com/camps/code-ninjas-east-cobb-camps-minecraft-roblox-youtube/): Break camp dates Dec 2026–Apr 2027 listed · Published sessions: Dec 28–31, 2026; Jan 18, 2027; Feb 15–19, 2027; Mar 1, 2027; Apr 5–9, 2027
@@ -219,14 +220,25 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-baby-storytime-mountain-view/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-27baby-storytime
 
+### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
+- Type: Camp
+- Ages: Ages 6–12 (beginners)
+- Price: $125 for each week (2027)
+- Hours / location: Hours as listed in the dates line. Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
+- 2027 dates / status: 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
+- Sign-up: Registration will open in March 2027 (official AYTEF page: https://www.aytef.org/summercamp); no specific day in March is announced (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
+- Official provider: https://www.aytef.org/summercamp
+
 ### ALTA Junior Tennis Leagues (Spring 2027)
 - Type: Camp
 - Ages: Ages 7–18
 - Price: ALTA membership dues required (amount on ALTA site)
 - Hours / location: Hours as listed in the dates line. Location: Metro Atlanta (teams play at member facilities)
-- 2027 dates / status: Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
-- Sign-up: Spring 2027 roster registration Jan 1 – Jan 26, 2027; late roster deadline Jan 29
-- Checked: 2026-12-31
+- 2027 dates / status: Spring roster registration began Jan 1, 2027 · Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May…
+- Sign-up: Spring 2027 roster registration Jan 1 – Jan 26, 2027; late roster deadline Jan 29 (ALTA official league calendar, which lists January 1, 2027 as the start; checked Fri Jan 1, 2027). Roster Entry is through ALTA's…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alta-junior-tennis-leagues-spring-2027/
 - Official provider: https://www.altatennis.org/PlayersAndLeagues/League.aspx?league=Junior+Girls
 
@@ -365,11 +377,11 @@
 ### Jitterbug Performing Arts Camps (Smyrna)
 - Type: Camp
 - Ages: Summer 2027: 2.5–11; school-break camps: 2.5–7 with select extended-age camps (must be potty independent)
-- Price: See provider page
+- Price: Summer 2027: $275/wk Minis; $335/wk Primary and Juniors (five-day weeks)
 - Hours / location: Camp day 9am–3pm; before-care from 8am, after-care to 5pm (2027 hours). Location: 1306 Concord Rd, Smyrna
-- 2027 dates / status: Summer 2027 camps posted; summer registration opens January 1 · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: Spring 2027 camp registration is open: the official camps page (https://www.jitterbugperformingarts.com/camps) says “SPRING 2027 REGISTRATION NOW OPEN!” (opened Wed Dec 16, 2026 at 10 a.m.). The official Summer Camps…
-- Checked: 2026-12-30
+- 2027 dates / status: Summer 2027 registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- Sign-up: Summer 2027 registration is open: on Fri Jan 1, 2027, Jitterbug's Sawyer registration site lists Summer Camp weeks starting May 24, 2027, and the Week 1 Minis page offers a Register button…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/jitterbug-performing-arts-camps-smyrna/
 - Official provider: https://www.jitterbugperformingarts.com/camps
 
@@ -692,17 +704,6 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/east-cobb-stables-summer-horse-camp/
 - Official provider: https://eastcobbstables.com/summer-camp/
 
-### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
-- Type: Camp
-- Ages: Ages 6–12 (beginners)
-- Price: $125 for the week (2026)
-- Hours / location: Camp day 9am–12pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: 2027 not yet announced (2026 registration was through AYTEF's site)
-- Checked: 2026-12-31
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
-- Official provider: https://www.aytef.org/summercamp
-
 ### Cobb PARKS Swim Lessons
 - Type: Class
 - Ages: Ages 6 months–15 (Parent Tot 6 mo–3; preschool 3–5; learn-to-swim 5–15)
@@ -790,17 +791,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/vinings-school-of-art-childrens-classes-smyrna/
 - Official provider: https://www.viningsschoolofart.com/classes.html
-
-### Cobb Gymnastics Center Classes (Tumble Tots, Girls & Boys)
-- Type: Class
-- Ages: Toddlers, youth, teens and adults (see current catalog)
-- Price: See current Cobb PARKS gymnastics catalog
-- Hours / location: Hours: not announced yet. Location: 542 Fairground Street SE, Marietta, GA 30060 (Larry Bell Fitness Complex, behind the Cobb Civic Center)
-- 2027 dates / status: The official gymnastics page no longer lists session dates (checked Thu Dec 31, 2026). It previously listed…
-- Sign-up: The official gymnastics programs page links to “Register for Gymnastics Classes” in the Cobb PARKS Rec1 catalog. As of Thu Dec 31, 2026, the page no longer shows the previously listed fall and winter registration dates…
-- Checked: 2026-12-31
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-gymnastics-center-classes-tumble-tots-girls-and-boys/
-- Official provider: https://www.cobbcounty.gov/parks/programs/gymnastics
 
 ### Cobb PARKS Recreation Center Youth & Homeschool Classes
 - Type: Class

@@ -6,10 +6,10 @@
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 27 (0 camps, 27 classes)
+- Listings: 26 (0 camps, 26 classes)
 - 2027 registration open: 1
 - 2027 dates or sessions published: 11
-- Numeric starting prices on file: Free to $150 across 11 listings (16 have no numeric starting price)
+- Numeric starting prices on file: Free to $150 across 11 listings (15 have no numeric starting price)
 - Free or library listings: 7 (Cobb Library “The Basics” Storytime, Cobb Library Family Storytime (Vinings), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill), Cobb Library LEGO Club (Powder Springs) and Decatur Makers Youth Programs)
 
 ## 2027 registration open or dates announced
@@ -225,17 +225,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/vinings-school-of-art-childrens-classes-smyrna/
 - Official provider: https://www.viningsschoolofart.com/classes.html
-
-### Cobb Gymnastics Center Classes (Tumble Tots, Girls & Boys)
-- Type: Class
-- Ages: Toddlers, youth, teens and adults (see current catalog)
-- Price: See current Cobb PARKS gymnastics catalog
-- Hours / location: Hours: not announced yet. Location: 542 Fairground Street SE, Marietta, GA 30060 (Larry Bell Fitness Complex, behind the Cobb Civic Center)
-- 2027 dates / status: The official gymnastics page no longer lists session dates (checked Thu Dec 31, 2026). It previously listed…
-- Sign-up: The official gymnastics programs page links to “Register for Gymnastics Classes” in the Cobb PARKS Rec1 catalog. As of Thu Dec 31, 2026, the page no longer shows the previously listed fall and winter registration dates…
-- Checked: 2026-12-31
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-gymnastics-center-classes-tumble-tots-girls-and-boys/
-- Official provider: https://www.cobbcounty.gov/parks/programs/gymnastics
 
 ### Cobb PARKS Recreation Center Youth & Homeschool Classes
 - Type: Class

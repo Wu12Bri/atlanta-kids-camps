@@ -2,13 +2,13 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/free-kids-programs-cobb/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 19 (12 camps, 7 classes)
-- 2027 registration open: 7
-- 2027 dates or sessions published: 15
+- 2027 registration open: 8
+- 2027 dates or sessions published: 16
 - Numeric starting prices on file: Free to $250 across 15 listings (4 have no numeric starting price)
 - Free or library listings: 8 (Cobb Library Baby Storytime (Mountain View), Cobb Library Family Storytime (Vinings), Cobb Library LEGO Club (Powder Springs), Cobb Library LEGO Club (Sewell Mill), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library “The Basics” Storytime, Decatur Makers Youth Programs and Salvation Army of Cobb After School Program)
 
@@ -21,6 +21,7 @@
 - [Cobb Library Prek Bilingual Storytime (Sibley)](https://atlantakidscamps.com/camps/cobb-library-prek-bilingual-storytime-sibley/): Wed Jan 27, 2027, 10:30–11:15 AM
 - [Cobb Library “The Basics” Storytime](https://atlantakidscamps.com/camps/cobb-library-the-basics-storytime/): Tue Mar 9, 2027 (announced on county events calendar)
 - [Decatur Makers Youth Programs](https://atlantakidscamps.com/camps/decatur-makers-youth-programs/): Ongoing youth clubs; 2027 summer camp dates are not announced on this official page.
+- [AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)](https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/): 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
 - [Camp Acworth Summer Day Camp](https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/): 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
@@ -108,6 +109,17 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/decatur-makers-youth-programs/
 - Official provider: https://www.decaturmakers.org/youth-programs
+
+### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
+- Type: Camp
+- Ages: Ages 6–12 (beginners)
+- Price: $125 for each week (2027)
+- Hours / location: Hours as listed in the dates line. Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
+- 2027 dates / status: 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
+- Sign-up: Registration will open in March 2027 (official AYTEF page: https://www.aytef.org/summercamp); no specific day in March is announced (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
+- Official provider: https://www.aytef.org/summercamp
 
 ### Camp Acworth Summer Day Camp
 - Type: Camp
@@ -207,17 +219,6 @@
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/salvation-army-of-cobb-after-school-program/
 - Official provider: https://www.salvationarmyusa.org/ga/marietta/waterman-st-se-corps/family-services/
-
-### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
-- Type: Camp
-- Ages: Ages 6–12 (beginners)
-- Price: $125 for the week (2026)
-- Hours / location: Camp day 9am–12pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: 2027 not yet announced (2026 registration was through AYTEF's site)
-- Checked: 2026-12-31
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
-- Official provider: https://www.aytef.org/summercamp
 
 ### Marietta PAL Summer Camp
 - Type: Camp

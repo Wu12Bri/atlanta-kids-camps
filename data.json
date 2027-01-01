@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Atlanta-Area Kids' Camps, Classes & Free Programs",
-  "verified_date": "2026-12-31",
+  "verified_date": "2027-01-01",
   "disclaimer": "Facts come from each provider's own public page on the last-checked date. Prices, dates and availability change, and some entries show the prior season's published rate. Always confirm with the provider. Listing here is not an endorsement, and we have not inspected, licensed, or safety-vetted any program.",
   "geography_focus": "Metro Atlanta, Cobb County first (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Powder Springs), plus North Fulton and Atlanta/DeKalb",
   "interest_tags": {
@@ -1160,15 +1160,15 @@
    "area": "Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta",
    "category": "Tennis camp (beginner, with academic enrichment)",
    "ages": "6–12 (beginners)",
-   "price_week": "$125 for the week (2026)",
+   "price_week": "$125 for each week (2027)",
    "price_low": 125,
-   "price_note": "2026 fee; racquets provided. Families commit to the whole week.",
-   "dates": "2026: June 22–26, 9 a.m.–noon. 2027 dates not yet announced.",
-   "registration": "2027 not yet announced (2026 registration was through AYTEF's site)",
+   "price_note": "2027 fee is $125 for each week; racquets provided. Families commit to the entire week. Payment is due before the start of each week.",
+   "dates": "Summer 2027 at Fair Oaks Tennis Center: Week 1 June 7–11; Week 2 June 14–18; Week 3 June 21–25; Week 4 June 28–July 2. The official page lists hours as 8 a.m.–1 p.m. in one place and 8 a.m.–2 p.m. in another; confirm with AYTEF (checked Fri Jan 1, 2027).",
+   "registration": "Registration will open in March 2027 (official AYTEF page: https://www.aytef.org/summercamp); no specific day in March is announced (checked Fri Jan 1, 2027).",
    "source_url": "https://www.aytef.org/summercamp",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "free_low_cost": true,
-   "status_flag": null,
+   "status_flag": "2027 summer dates posted; registration opens March 2027",
    "county": "cobb",
    "interests": [
     "tennis",
@@ -1176,12 +1176,29 @@
    ],
    "age_min": 6,
    "age_max": 12,
-   "hours_start": "09:00",
-   "hours_end": "12:00",
+   "hours_start": "08:00",
+   "hours_end": null,
    "before_care": null,
    "after_care": null,
-   "hours_year": 2026,
-   "sessions": null,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-18"
+    },
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-25"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    }
+   ],
    "summer": true,
    "overnight": false,
    "reg_dates": null,
@@ -1198,11 +1215,11 @@
    "price_low": null,
    "price_note": "Teams need at least 6 players and a team manager (often a parent or pro); every player must have paid ALTA dues.",
    "dates": "Spring 2027: play begins Sat Mar 6, 2027 (1:30 p.m. Saturdays); regular season ends Apr 17; City Finals May 1 and 8",
-   "registration": "Spring 2027 roster registration Jan 1 – Jan 26, 2027; late roster deadline Jan 29",
+   "registration": "Spring 2027 roster registration Jan 1 – Jan 26, 2027; late roster deadline Jan 29 (ALTA official league calendar, which lists January 1, 2027 as the start; checked Fri Jan 1, 2027). Roster Entry is through ALTA's member login: https://www.altatennis.org/PlayersAndLeagues/League.aspx?league=Junior+Girls",
    "source_url": "https://www.altatennis.org/PlayersAndLeagues/League.aspx?league=Junior+Girls",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "free_low_cost": false,
-   "status_flag": null,
+   "status_flag": "Spring roster registration began Jan 1, 2027",
    "county": "metro",
    "interests": [
     "tennis",
@@ -1504,15 +1521,16 @@
    "price_week": "$400 full day / $280 half day per 5-day week at Dunwoody Park; $320 / $224 for 4-day weeks (June 1–4 & July 6–9). Island Ford (ages 9–13): $440 per week.",
    "price_low": 224,
    "price_note": "Members get 10% off. Dunwoody Park full-day (rising K–5th) runs 9:30 a.m.–3:30 p.m.; half-day (age 4) runs 9:30 a.m.–1:00 p.m. Early drop-off $65 ($52 for 4-day) and late pickup $115 ($92 for 4-day) for full-day campers. Island Ford camps run 9:00 a.m.–4:00 p.m. with no before or after care; the Island Ford page lists $440 per week. Rates currently posted on the official summer camp and Island Ford pages.",
-   "dates": "Summer 2027 themes and dates are posted. Dunwoody Park: June 1–4 Up in the Air (4-day); June 7–11 Creek Week I; June 14–18 Insect Investigation; June 21–25 Ooey Gooey Science; June 28–July 2 Creek Week II; July 6–9 Nocturnal Nature (4-day); July 12–16 Claws, Paws & Jaws; July 19–23 Reptile Roundup; July 26–30 Creek Week III; August 2–6 Frogs and Bogs (2 full day / 3 half day classes); August 9–13 Where the Wild Things Are (half day only); August 16–20 Bugs and Butterflies (half day only). Island Ford (ages 9–13): June 7–11 Junior Ranger; June 14–18 Wind & Water; June 21–25 Predator, Prey and Decay; June 28–July 2 Outdoor Adventures; July 6–9 Up the Creak (4-day); July 12–16 Let’s Hear it for Herps! and Hunters & Gatherers. Official PDFs: https://dunwoodynature.org/wp-content/uploads/DNC_SummerCamp2027.pdf and https://dunwoodynature.org/wp-content/uploads/DNC_IslandFord2027.pdf (checked Thu Dec 31, 2026).",
-   "registration": "2027 summer registration opens February 1, 2027 (official summer camp page and Island Ford 2027 page). The year is printed on those pages.",
+   "dates": "Summer 2027 themes and dates are posted. Dunwoody Park: June 1–4 Up in the Air (4-day); June 7–11 Creek Week I; June 14–18 Insect Investigation; June 21–25 Ooey Gooey Science; June 28–July 2 Creek Week II; July 6–9 Nocturnal Nature (4-day); July 12–16 Claws, Paws & Jaws; July 19–23 Reptile Roundup; July 26–30 Creek Week III; August 2–6 Frogs and Bogs (2 full day / 3 half day classes); August 9–13 Where the Wild Things Are (half day only); August 16–20 Bugs and Butterflies (half day only). Island Ford (ages 9–13): June 7–11 Junior Ranger; June 14–18 Wind & Water; June 21–25 Predator, Prey and Decay; June 28–July 2 Outdoor Adventures; July 6–9 Up the Creak (4-day); July 12–16 Let’s Hear it for Herps! and Hunters & Gatherers. Official PDFs: https://dunwoodynature.org/wp-content/uploads/DNC_SummerCamp2027.pdf and https://dunwoodynature.org/wp-content/uploads/DNC_IslandFord2027.pdf (checked Thu Dec 31, 2026). February Break Camp: February 15–19, 2027, at Dunwoody Nature Center (5343 Roberts Dr), listed on the Sawyer schedule embedded in the official page (checked Fri Jan 1, 2027): half day for ages 4–5, 9:30 a.m.–1:00 p.m., $280; full day for ages 5–10, 9:30 a.m.–3:30 p.m., $400.",
+   "registration": "2027 summer registration opens February 1, 2027 (official summer camp page and Island Ford 2027 page). The year is printed on those pages. For February Break Camp (February 15–19, 2027), the embedded Sawyer schedule lists both sessions with no separate registration-open date (checked Fri Jan 1, 2027).",
    "source_url": "https://dunwoodynature.org/education/summer-camp/",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "free_low_cost": false,
    "status_flag": "2027 summer themes and dates posted",
    "county": "atlanta",
    "interests": [
-    "nature"
+    "nature",
+    "break"
    ],
    "age_min": 4,
    "age_max": 13,
@@ -3057,15 +3075,15 @@
    "area": "1306 Concord Rd, Smyrna",
    "category": "Performing arts camp (art, music, movement, mini-showcase)",
    "ages": "Summer 2027: 2.5–11; school-break camps: 2.5–7 with select extended-age camps (must be potty independent)",
-   "price_week": "See provider page",
-   "price_low": null,
-   "price_note": "Before care from 8am ($10/day); extended care to 5pm ($20/day); Summer 2027 Minis after care until 3pm ($20/day). Small groups; most school-break camps end with a child-led mini-performance.",
+   "price_week": "Summer 2027: $275/wk Minis; $335/wk Primary and Juniors (five-day weeks)",
+   "price_low": 225,
+   "price_note": "Summer 2027 prices on Jitterbug's Sawyer site (checked Fri Jan 1, 2027): five-day weeks $275 for Minis and $335 for Primary and Juniors; four-day week June 1–4 $225 for Minis and $295 for Primary. Week 1 Minis page lists early bird tuition of $275/week through March 31 and regular tuition of $315/week. Before care from 8am ($10/day); extended care to 5pm ($20/day); Summer 2027 Minis after care until 3pm ($20/day). Small groups; most school-break camps end with a child-led mini-performance.",
    "dates": "School-break camps: Dec 21–23 and Dec 28–31, 2026; Mon Jan 4, 2027; February Break Camp Feb 15–19, 2027; Spring Break Camp April 5–9, 2027. Official Summer Camps 2027 page (https://www.jitterbugperformingarts.com/summer-camps-2027): ten weeks, May 24 – July 30: Week 1 May 24–28; Week 2 June 1–4 (four-day camp, no camp on Memorial Day); Week 3 June 7–11; Week 4 June 14–18; Week 5 June 21–25; Week 6 June 28–July 2; Week 7 July 5–9; Week 8 July 12–16; Week 9 July 19–23; Week 10 July 26–30. Minis ages 2.5–4, 9:00 AM–1:00 PM (all weeks except June 7–11, June 28–July 2 and July 19–23); Primary ages 5–7, 9:00 AM–3:00 PM (all ten weeks); Juniors ages 8–11, 9:00 AM–3:00 PM (June 7–11, June 28–July 2 and July 19–23 only) (checked Wed Dec 30, 2026).",
-   "registration": "Spring 2027 camp registration is open: the official camps page (https://www.jitterbugperformingarts.com/camps) says “SPRING 2027 REGISTRATION NOW OPEN!” (opened Wed Dec 16, 2026 at 10 a.m.). The official Summer Camps 2027 page (https://www.jitterbugperformingarts.com/summer-camps-2027), which returned 404 on Dec 23–29, 2026, is available again and says “Early bird pricing through March 31! Summer registration opens January 1.” No year is printed next to January 1. The FAQ says early bird pricing is available through March 31, 2027 and regular tuition begins April 1. Summer prices are not listed on that page (checked Wed Dec 30, 2026). Register: https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?schedule_id=camps&slug=jitterbug-performing-arts-smyrna",
+   "registration": "Summer 2027 registration is open: on Fri Jan 1, 2027, Jitterbug's Sawyer registration site lists Summer Camp weeks starting May 24, 2027, and the Week 1 Minis page offers a Register button (https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules/activity-set/2160866). The official Summer Camps 2027 page (https://www.jitterbugperformingarts.com/summer-camps-2027) announced “Summer registration opens January 1.” Spring 2027 camp registration is also open (opened Wed Dec 16, 2026 at 10 a.m.). Register: https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?schedule_id=camps&slug=jitterbug-performing-arts-smyrna",
    "source_url": "https://www.jitterbugperformingarts.com/camps",
-   "last_checked": "2026-12-30",
+   "last_checked": "2027-01-01",
    "free_low_cost": false,
-   "status_flag": "Summer 2027 camps posted; summer registration opens January 1",
+   "status_flag": "Summer 2027 registration open",
    "county": "cobb",
    "interests": [
     "theatre",
@@ -3129,6 +3147,10 @@
     {
      "date": "2026-12-16",
      "label": "Spring 2027 camp registration opens (announced for 10 a.m.)"
+    },
+    {
+     "date": "2027-01-01",
+     "label": "Summer 2027 camp registration opens"
     }
    ],
    "type": "camp",
@@ -3366,16 +3388,16 @@
    "provider": "Circus Camp",
    "area": "421 DeKalb Industrial Way, Decatur",
    "category": "Circus arts camp (trapeze, tightrope, juggling, magic, acrobatics)",
-   "ages": "5+ including teens (2026 summer page: ages 5–15)",
-   "price_week": "$350/week (2026 Decatur summer rate)",
+   "ages": "5–15 (2027 Decatur summer camp); homepage says ages 5 and older including teens",
+   "price_week": "$350/week (2027 Decatur summer camp)",
    "price_low": 350,
-   "price_note": "Official 2026 summer page for the Decatur Oodazu location: limited enrollment, $350/week; ages 5–15; camp times 10am–3:30pm; before care from 8am and aftercare to 6pm ($20/care time). Aerial camp ages 8+ listed as an additional offering some weeks ($400). 2027 summer price is not announced. Holiday camp page does not list a price.",
-   "dates": "Holiday Camp 2026: December 21–23 and December 28–31 (the official homepage still lists both sessions on Dec 31, 2026). Summer 2027 dates are not announced; the summer page is still titled Circus Summer Camp – 2026 and lists 2026 weeks at the Decatur location (checked Thu Dec 31, 2026).",
-   "registration": "Register on the Circus Camp site",
+   "price_note": "Official Summer Camp 2027 homepage, Decatur Oodazu location: limited enrollment, $350/week; ages 5–15; camp times 10am–3:30pm; before care from 8am and aftercare to 6pm ($20/care time). Aerial camp for ages 8+ is an additional offering June 14–18 and July 19–23 ($400). Bonus after-camp aerial class $40/class.",
+   "dates": "Summer 2027, seven Decatur weeks: June 7–11; June 14–18; June 28–July 2; July 5–9; July 12–16; July 19–23; July 26–30. Aerial camp is offered June 14–18 and July 19–23 (https://www.circuscamp.org/advancedaerial/). (checked Fri Jan 1, 2027)",
+   "registration": "Pre-registration for 2027 Summer Camp is now open (checked Fri Jan 1, 2027). Families email Circus Camp with parent name, child name(s), preferred week and location; Circus Camp says it will contact them when registration goes live to complete the order. The homepage also links to the Oodazu Decatur summer camp booking page: https://ecom.roller.app/oodazudecatur/summercamp/en-us/products. Official source: https://www.circuscamp.org/",
    "source_url": "https://www.circuscamp.org/",
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "free_low_cost": false,
-   "status_flag": null,
+   "status_flag": "2027 summer pre-registration open",
    "county": "atlanta",
    "interests": [
     "unusual",
@@ -3384,14 +3406,43 @@
     "day"
    ],
    "age_min": 5,
-   "age_max": 17,
+   "age_max": 15,
    "hours_start": "10:00",
    "hours_end": "15:30",
    "before_care": "08:00",
    "after_care": "18:00",
-   "hours_year": 2026,
-   "sessions": null,
-   "summer": false,
+   "hours_year": 2027,
+   "sessions": [
+    {
+     "start": "2027-06-07",
+     "end": "2027-06-11"
+    },
+    {
+     "start": "2027-06-14",
+     "end": "2027-06-18"
+    },
+    {
+     "start": "2027-06-28",
+     "end": "2027-07-02"
+    },
+    {
+     "start": "2027-07-05",
+     "end": "2027-07-09"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-16"
+    },
+    {
+     "start": "2027-07-19",
+     "end": "2027-07-23"
+    },
+    {
+     "start": "2027-07-26",
+     "end": "2027-07-30"
+    }
+   ],
+   "summer": true,
    "overnight": false,
    "reg_dates": null,
    "type": "camp",
@@ -3646,7 +3697,9 @@
     "gym",
     "sports"
    ],
-   "slug": "cobb-gymnastics-center-classes-tumble-tots-girls-and-boys"
+   "slug": "cobb-gymnastics-center-classes-tumble-tots-girls-and-boys",
+   "last_season_note": "The official gymnastics page no longer lists session dates (checked Thu Dec…",
+   "next_check": "2027-01-15"
   },
   {
    "price_low": null,
@@ -4502,14 +4555,14 @@
    "provider": "Museum of Design Atlanta (MODA)",
    "area": "In-person at Georgia Tech (museum address listed as 1315 Peachtree Street NE, Atlanta)",
    "category": "Design & LEGO / architecture camp",
-   "ages": "Young creators aged 6–18; camps are grouped as grades 1–4, 5–8, and 9–12.",
+   "ages": "Grades 1–12; camps are grouped as grades 1–4, 5–8, and 9–12.",
    "price_week": "2027 price not announced (see provider page for member discounts)",
    "price_low": null,
    "price_note": "A weekly dollar amount is not shown on the Design Camp 2027 page. Family & Friends members and above receive a $100 discount and priority registration from December 1, 2026 through January 4, 2027; qualifying members should email education@museumofdesign.org for the discount code. The page also mentions installment options and sibling discounts.",
    "dates": "Summer 2027, Monday–Friday 9:00am–4:00pm (drop-off 8:45–9:00am; pickup 4:00–4:20pm). Weeks listed include June 7–11, June 14–18, June 21–25, June 28–July 2, July 12–16, July 19–23, and July 26–30, 2027 (themes vary by grade band; high-school architecture weeks include June 28–July 2, 2027).",
    "registration": "Priority registration for MODA members at the Family & Friends level and above opens December 1, 2026. Registration for future members opens January 4, 2027.",
    "source_url": "https://www.museumofdesign.org/design-camp-27",
-   "last_checked": "2026-12-28",
+   "last_checked": "2027-01-01",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -6806,13 +6859,13 @@
    "area": "Sandy Springs (1701 Brandon Hall Dr, Sandy Springs, GA 30350)",
    "category": "Music day camps (piano, rock, guitar, ukulele, strings)",
    "ages": "Grades K–5 (ages 5+)",
-   "price_week": "$475/wk full day; $375/wk half day (registration form)",
-   "price_low": 375,
-   "price_note": "Registration form lists $475/wk full day and $375/wk half day, with discounts for multi-week, sibling, and Buddies & Besties enrollment. The How much page lists $500/wk full day and $400/wk half day for 1–2 weeks (multi-week rates from $475/$380). Free extended day (drop-off 8am, pickup 6pm). Day passes: registration form $95/day full day and $75/day half day; How much page $100/day full day and $80/day half day.",
+   "price_week": "$500/wk full day; $400/wk half day (1–2 weeks)",
+   "price_low": 400,
+   "price_note": "Registration form (checked Fri Jan 1, 2027): $500/wk full day and $400/wk half day, matching the How much page for 1–2 weeks. Camp tuition is discounted by total weeks: 1–2 weeks full price, 3–8 weeks 5% off, 9–12 weeks 10% off, 13 or more weeks 15% off; siblings and buddies can pool weeks. Free extended day (drop-off 8am, pickup 6pm). Day passes: $100/day full day and $80/day half day. Weekly camps include one private lesson per week.",
    "dates": "Spring Break: April 5–9, 2027 (April in Paris). Summer 2027 (8am–6pm w/ free extended day; core hours 9am–4pm): Piano June 1–4; Rock June 7–11; Guitar & Ukulele June 14–18; Piano June 21–25; Schoolhouse Rock July 12–16; Piano July 19–23; String July 19–23; Piano July 26–30; Guitar & Ukulele July 26–30. Registration form also lists Guitar & Ukulele June 1–4.",
    "registration": "Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.",
    "source_url": "https://www.cmcatlanta.com/index.php/cmc-dunwoody-camps",
-   "last_checked": "2026-12-30",
+   "last_checked": "2027-01-01",
    "free_low_cost": false,
    "status_flag": null,
    "county": "north-fulton",
@@ -6841,13 +6894,13 @@
    "area": "Inman Park, Atlanta (1015 Edgewood Ave NE, Atlanta, GA 30307)",
    "category": "Music day camps (piano, rock, guitar, ukulele, strings, blues, folk)",
    "ages": "Grades K–5 (ages 5+)",
-   "price_week": "$475/wk full day; $375/wk half day (registration form)",
-   "price_low": 375,
-   "price_note": "Registration form lists $475/wk full day and $375/wk half day, with discounts for multi-week, sibling, and Buddies & Besties enrollment. The How much page lists $500/wk full day and $400/wk half day for 1–2 weeks (multi-week rates from $475/$380). Free extended day (drop-off 8am, pickup 6pm). Day passes: registration form $95/day full day and $75/day half day; How much page $100/day full day and $80/day half day.",
+   "price_week": "$500/wk full day; $400/wk half day (1–2 weeks)",
+   "price_low": 400,
+   "price_note": "Registration form (checked Fri Jan 1, 2027): $500/wk full day and $400/wk half day, matching the How much page for 1–2 weeks. Camp tuition is discounted by total weeks: 1–2 weeks full price, 3–8 weeks 5% off, 9–12 weeks 10% off, 13 or more weeks 15% off; siblings and buddies can pool weeks. Free extended day (drop-off 8am, pickup 6pm). Day passes: $100/day full day and $80/day half day. Weekly camps include one private lesson per week.",
    "dates": "Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break (April in Paris): event page lists April 5–9, 2027; reg form lists 04/06–04/10 (confirm exact start day). Summer 2027 (core 9am–4pm, free extended day 8am–6pm): Piano June 1–4; Rock June 7–11; Guitar & Ukulele June 14–18; String June 21–25; Piano June 21–25; Blues & Rock June 28–July 2; Folk Music July 5–9; Schoolhouse Rock July 12–16; Piano July 19–23; Piano & Guitar/Ukulele July 26–30. Registration form also lists Guitar & Ukulele June 1–4. The form still lists Camp Polar Express 12/20–23 (year not printed on that line); those dates have passed as of this check. The Inman Park event page no longer lists a December holiday camp.",
    "registration": "Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.",
    "source_url": "https://www.cmcatlanta.com/index.php/cmc-l5p-camps",
-   "last_checked": "2026-12-30",
+   "last_checked": "2027-01-01",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",
@@ -6876,13 +6929,13 @@
    "area": "Decatur (189 Sams St, Suite B, Decatur, GA 30030)",
    "category": "Music day camps (piano, rock, glee club, guitar, drums, strings, video game music)",
    "ages": "Grades K–5 (ages 5+)",
-   "price_week": "$475/wk full day; $375/wk half day (registration form)",
-   "price_low": 375,
-   "price_note": "Registration form lists $475/wk full day and $375/wk half day, with discounts for multi-week, sibling, and Buddies & Besties enrollment. The How much page lists $500/wk full day and $400/wk half day for 1–2 weeks (multi-week rates from $475/$380). Free extended day (drop-off 8am, pickup 6pm). Day passes: registration form $95/day full day and $75/day half day; How much page $100/day full day and $80/day half day.",
+   "price_week": "$500/wk full day; $400/wk half day (1–2 weeks)",
+   "price_low": 400,
+   "price_note": "Registration form (checked Fri Jan 1, 2027): $500/wk full day and $400/wk half day, matching the How much page for 1–2 weeks. Camp tuition is discounted by total weeks: 1–2 weeks full price, 3–8 weeks 5% off, 9–12 weeks 10% off, 13 or more weeks 15% off; siblings and buddies can pool weeks. Free extended day (drop-off 8am, pickup 6pm). Day passes: $100/day full day and $80/day half day. Weekly camps include one private lesson per week.",
    "dates": "Winter Break Rock Camp: Feb 15–19, 2027 (per reg form). Spring Break: reg form lists 04/06–04/10, 2027 (confirm exact dates). Summer 2027 (core 9am–4pm, free extended day 8am–6pm): Piano June 1–4; Rock June 7–11; gleeClub (grades 3–5)/miniGlee (grades K–2) June 14–18; Piano June 14–18; Piano June 21–25; Guitar & Ukulele June 28–July 2; Drum June 28–July 2; Piano July 5–9; Schoolhouse Rock July 12–16; String July 12–16; Video Game Music July 19–23; Piano July 26–30. Registration form also lists Folk Music Sep 21–25, 2027.",
    "registration": "Registration is open for Spring & Summer 2027 (checked Wed Dec 30, 2026) via the online registration form: https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids. Phone: (404) 614-0466.",
    "source_url": "https://www.cmcatlanta.com/index.php/cmc-decatur-camps",
-   "last_checked": "2026-12-30",
+   "last_checked": "2027-01-01",
    "free_low_cost": false,
    "status_flag": null,
    "county": "atlanta",

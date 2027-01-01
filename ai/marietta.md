@@ -2,18 +2,19 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/marietta-summer-camps/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 74 (58 camps, 16 classes)
-- 2027 registration open: 9
-- 2027 dates or sessions published: 25
-- Numeric starting prices on file: Free to $525 across 27 listings (47 have no numeric starting price)
+- Listings: 73 (58 camps, 15 classes)
+- 2027 registration open: 10
+- 2027 dates or sessions published: 26
+- Numeric starting prices on file: Free to $525 across 27 listings (46 have no numeric starting price)
 - Free or library listings: 5 (Salvation Army of Cobb After School Program, Cobb Library Baby Storytime (Mountain View), Cobb Library LEGO Club (Sewell Mill), Cobb Library Prek Bilingual Storytime (Sibley) and Cobb Library “The Basics” Storytime)
 
 ## 2027 registration open or dates announced
 
+- [AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)](https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/): 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
 - [Alliance Theatre Drama Camps (Marietta)](https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/): 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
 - [Atlanta Falcons Flag Football Summer Camps](https://atlantakidscamps.com/camps/atlanta-falcons-flag-football-summer-camps/): 2027 registration open · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027
 - [Brittany Leazer Productions Theatre Camps (East Cobb)](https://atlantakidscamps.com/camps/brittany-leazer-productions-theatre-camps-east-cobb/): 2027 registration open · Published sessions: Jun 7–12, 2027; Jun 14–19, 2027; Jul 19–23, 2027
@@ -42,6 +43,17 @@
 - [Marietta Cobb Museum of Art Studio & Youth Classes](https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-studio-and-youth-classes/): Ongoing studio classes (clay, printmaking, stained glass, glass fusing, painting, drawing, digital art and…
 
 ## All programs
+
+### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
+- Type: Camp
+- Ages: Ages 6–12 (beginners)
+- Price: $125 for each week (2027)
+- Hours / location: Hours as listed in the dates line. Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
+- 2027 dates / status: 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
+- Sign-up: Registration will open in March 2027 (official AYTEF page: https://www.aytef.org/summercamp); no specific day in March is announced (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
+- Official provider: https://www.aytef.org/summercamp
 
 ### Alliance Theatre Drama Camps (Marietta)
 - Type: Camp
@@ -328,17 +340,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-cobb-museum-of-art-studio-and-youth-classes/
 - Official provider: https://mariettacobbartmuseum.org/learn/classes
-
-### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
-- Type: Camp
-- Ages: Ages 6–12 (beginners)
-- Price: $125 for the week (2026)
-- Hours / location: Camp day 9am–12pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Fair Oaks Tennis Center, 1460 West Booth Road Ext. SW, Marietta
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: 2027 not yet announced (2026 registration was through AYTEF's site)
-- Checked: 2026-12-31
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/
-- Official provider: https://www.aytef.org/summercamp
 
 ### Bricks 4 Kidz Marietta–Smyrna LEGO Robotics STEAM Camps
 - Type: Camp
@@ -746,17 +747,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/william-root-house-junior-historian-camps/
 - Official provider: https://www.roothousemuseum.com/jrhistorian.html
-
-### Cobb Gymnastics Center Classes (Tumble Tots, Girls & Boys)
-- Type: Class
-- Ages: Toddlers, youth, teens and adults (see current catalog)
-- Price: See current Cobb PARKS gymnastics catalog
-- Hours / location: Hours: not announced yet. Location: 542 Fairground Street SE, Marietta, GA 30060 (Larry Bell Fitness Complex, behind the Cobb Civic Center)
-- 2027 dates / status: The official gymnastics page no longer lists session dates (checked Thu Dec 31, 2026). It previously listed…
-- Sign-up: The official gymnastics programs page links to “Register for Gymnastics Classes” in the Cobb PARKS Rec1 catalog. As of Thu Dec 31, 2026, the page no longer shows the previously listed fall and winter registration dates…
-- Checked: 2026-12-31
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-gymnastics-center-classes-tumble-tots-girls-and-boys/
-- Official provider: https://www.cobbcounty.gov/parks/programs/gymnastics
 
 ### Cobb PARKS Swim Lessons
 - Type: Class

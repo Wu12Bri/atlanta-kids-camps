@@ -1,0 +1,74 @@
+{
+ "date": "2027-01-01",
+ "zone": "America/New_York",
+ "live_baseline_commit": "5384e4f",
+ "listings_before": 169,
+ "listings_after": 169,
+ "coverage": {
+  "distinct_urls": 205,
+  "verified": 187
+ },
+ "new_or_changed": [
+  {
+   "name": "Jitterbug Performing Arts Camps (Smyrna)",
+   "change": "Summer 2027 registration opened January 1, 2027; official registration site lists summer weeks and the Week 1 Minis page has a Register button.",
+   "source_url": "https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?schedule_id=camps&slug=jitterbug-performing-arts-smyrna"
+  },
+  {
+   "name": "ALTA Junior Tennis Leagues (Spring 2027)",
+   "change": "Official calendar lists January 1, 2027 as the start of spring roster registration, through January 26, 2027. Roster entry requires member login.",
+   "source_url": "https://www.altatennis.org/PlayersAndLeagues/League.aspx?league=Junior+Girls"
+  },
+  {
+   "name": "AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)",
+   "change": "Four 2027 weeks announced: June 7–11, June 14–18, June 21–25 and June 28–July 2. Registration will open in March 2027.",
+   "source_url": "https://www.aytef.org/summercamp"
+  },
+  {
+   "name": "Circus Camp (Decatur)",
+   "change": "Pre-registration for 2027 Summer Camp is now open by email. Seven Decatur weeks announced between June 7 and July 30, 2027.",
+   "source_url": "https://www.circuscamp.org/"
+  },
+  {
+   "name": "Dunwoody Nature Center Summer Camp",
+   "change": "Embedded official Sawyer schedule lists February Break Camp, February 15–19, 2027, half day ($280) and full day ($400). Summer registration remains February 1, 2027.",
+   "source_url": "https://dunwoodynature.org/education/summer-camp/"
+  },
+  {
+   "name": "CMC Atlanta Music Camps (Sandy Springs, Inman Park, Decatur)",
+   "change": "Registration form prices increased to $500/week full day and $400/week half day. Registration was already open.",
+   "source_url": "https://www.cmcatlanta.com/index.php/information/register/music-camps-for-kids"
+  },
+  {
+   "name": "MODA Design Camp 2027",
+   "change": "Official page now describes the audience as grades 1–12 instead of ages 6–18; registration dates unchanged.",
+   "source_url": "https://www.museumofdesign.org/design-camp-27"
+  }
+ ],
+ "watch_list": [
+  "Johnson Ferry youth sports: 2027 golf not announced (still Introductory Golf Camp 2026, June 15–18, Registration: FULL). No separate December Shine Bowling registration found. Special Needs Bowling: Registration CLICK HERE, January–February. Upward Baseball and Softball NOW OPEN!; Special Needs Basketball registration opens in January.",
+  "No other new or changed registration announcements on verified pages."
+ ],
+ "could_not_verify": [
+  "https://atlanta.clubscikidz.com/camp-categories/film-making-effects/",
+  "https://eastcobbstables.com/summer-camp/",
+  "https://ocaatlanta.com/archives/classes/kickstart-summer-camp-2026",
+  "https://southernmuseum.org/event/model-train-summer-camp-8/",
+  "https://www.aischool.org/community/summer-camps-2027",
+  "https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/",
+  "https://zooatlanta.org/camps/",
+  "https://zooatlanta.org/program/spring-break-camp/",
+  "https://zooatlanta.org/program/summer-camp/",
+  "https://www.decaturga.com/media/46291",
+  "https://www.decaturga.com/parksrec",
+  "https://www.hisawyer.com/jitterbug-performing-arts-smyrna/schedules?sched_ids%5B%5D=1363986&schedule_id=camps"
+ ],
+ "legacy_404": [
+  "https://fernbankmuseum.org/learn/camps/",
+  "https://fernbankmuseum.org/learn/summer-camp/",
+  "https://fernbankmuseum.org/summer-camp",
+  "https://www.gwinnettcounty.com/departments/communityservices/parksandrecreation",
+  "https://www.idtech.com/locations/georgia",
+  "https://www.ymcaatlanta.org/camps"
+ ]
+}
