@@ -211,7 +211,7 @@ def nd_strip():
 HOME_TITLE = "Summer Camps 2027 in Atlanta & Cobb County — Prices, Ages & Deadlines"
 HOME_DESC = ("Compare 2027 summer camps in Atlanta and Cobb County (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Roswell): "
              "published prices, ages, session weeks and registration dates, each linked to the camp’s own page.")
-HOME_H1 = "Summer camps 2027 in Atlanta &amp; Cobb"
+HOME_H1 = "Summer camps 2027 across metro Atlanta"
 HOME_LEDE = ("Real prices, ages and sign-up dates from each camp’s own site, "
              "so you can plan summer before the good weeks fill up.")
 HOME_ART = (
@@ -273,14 +273,14 @@ def home_find_bar():
 def home_hero():
     return (
         '<!--hero--><section class="hero"><div class="wrap hero-in"><div>'
-        '<p class="eyebrow">Atlanta Kids Camps · Cobb first, then nearby Atlanta</p>'
+        '<p class="eyebrow">GREATER METRO ATLANTA · COBB, NORTH FULTON, IN-TOWN ATLANTA &amp; DECATUR</p>'
         f'<h1>{HOME_H1}</h1>'
         f'<p class="lede">{e(HOME_LEDE)}</p>'
         + home_find_bar() +
         '<div class="cta"><a class="btn" href="planner/">Plan summer 2027 →</a>'
         '<a class="btn ghost" href="#camps">Browse camps</a>'
         '<a class="btn ghost" href="classes/">Browse classes</a></div>'
-        '<p class="small hero-note">Cobb County first, plus North Fulton and Atlanta/DeKalb. '
+        '<p class="small hero-note">Cobb, North Fulton, in-town Atlanta and Decatur. '
         'We don’t hold spots; register with the camp.</p>'
         '</div>' + HOME_ART + '</div></section><!--/hero-->'
     )
