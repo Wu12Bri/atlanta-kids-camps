@@ -2,13 +2,13 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 11 (9 camps, 2 classes)
 - 2027 registration open: 6
-- 2027 dates or sessions published: 9
+- 2027 dates or sessions published: 10
 - Numeric starting prices on file: $100 to $500 across 7 listings (4 have no numeric starting price)
 
 ## 2027 registration open or dates announced
@@ -22,6 +22,7 @@
 - [Snapology of Kennesaw STEM & Robotics Camps](https://atlantakidscamps.com/camps/snapology-of-kennesaw-stem-and-robotics-camps/): Summer weeks (half and full day) plus school-break workshops. February Break Camp (ages 4–12): February…
 - [Southern Museum Model Train Summer Camp](https://atlantakidscamps.com/camps/southern-museum-model-train-summer-camp/): Published sessions: Jun 8–11, 2027
 - [Cobb PARKS Youth Tennis Lessons & Clinics](https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/): The official Winter 2026/2027 Activity Guide lists winter youth, tots (ages 4–6), and child tennis classes…
+- [The Art Station – Big Shanty Youth & Teen Art Classes](https://atlantakidscamps.com/camps/the-art-station-big-shanty-youth-and-teen-art-classes/): Visual arts classes and workshops during fall, winter and spring, plus summer art camps. The official Winter…
 
 ## All programs
 
@@ -53,8 +54,8 @@
 - Price: $150 per week (2027)
 - Hours / location: Camp day 9am–2pm; before/after-care not listed (2027 hours). Location: Acworth
 - 2027 dates / status: 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
-- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page.
-- Checked: 2026-12-29
+- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/
 - Official provider: https://www.handhoofheart.org/summercamps
 
@@ -124,6 +125,17 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-parks-youth-tennis-lessons-and-clinics/
 - Official provider: https://www.cobbcounty.gov/parks/centers-facilities/tennis
 
+### The Art Station – Big Shanty Youth & Teen Art Classes
+- Type: Class
+- Ages: Youth and teen (see current catalog)
+- Price: See current Cobb PARKS catalog
+- Hours / location: Hours: not announced yet. Location: 2050 Kennesaw Due West Rd, Kennesaw, GA 30152
+- 2027 dates / status: Visual arts classes and workshops during fall, winter and spring, plus summer art camps. The official Winter…
+- Sign-up: The official Winter 2026/2027 Activity Guide lists winter class registration starting Dec. 7, 2026. Art Station youth clay windows in the guide include Dec. 7–Jan. 2 (the guide does not print the year on that end…
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-station-big-shanty-youth-and-teen-art-classes/
+- Official provider: https://www.cobbcounty.gov/art-station-big-shanty
+
 ### Kennesaw Camp Venture Summer Day Camp
 - Type: Camp
 - Ages: Ages 6–12
@@ -134,17 +146,6 @@
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/kennesaw-camp-venture-summer-day-camp/
 - Official provider: https://www.kennesaw-ga.gov/parks-and-recreation/summer-day-camp/
-
-### The Art Station – Big Shanty Youth & Teen Art Classes
-- Type: Class
-- Ages: Youth and teen (see current catalog)
-- Price: See current Cobb PARKS catalog
-- Hours / location: Hours: not announced yet. Location: 2050 Kennesaw Due West Rd, Kennesaw, GA 30152
-- 2027 dates / status: Visual arts classes and workshops during fall, winter and spring. See the current Rec1 catalog for the open…
-- Sign-up: The official Winter 2026/2027 Activity Guide lists winter class registration starting Dec. 7, 2026 (end dates vary by class, often through late December or early January). Register through the Cobb PARKS Rec1 catalog…
-- Checked: 2026-12-28
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/the-art-station-big-shanty-youth-and-teen-art-classes/
-- Official provider: https://www.cobbcounty.gov/art-station-big-shanty
 
 ## Source
 - Hub page: https://atlantakidscamps.com/kennesaw-acworth-summer-camps/

@@ -7,7 +7,7 @@
 
 ## Summary
 - Listings: 11 (11 camps, 0 classes)
-- 2027 registration open: 5
+- 2027 registration open: 4
 - 2027 dates or sessions published: 9
 - Numeric starting prices on file: $140 to $945 across 6 listings (5 have no numeric starting price)
 
@@ -32,7 +32,7 @@
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Woods-Wilkins Campus, 353 Lemon St NE, Marietta (and MCAA, 311 Aviation Rd)
 - 2027 dates / status: 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
 - Sign-up: Official Cobb County camps page: Returning Camper Priority Registration January 12–18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale January 19, 2027 (Early Access Week…
-- Checked: 2026-12-29
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/
 - Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-cobb/
 
@@ -75,8 +75,8 @@
 - Price: $310–$350 per week (early bird / regular); Musical Theatre Boot Camp $140–$180
 - Hours / location: Hours as listed in the dates line. Location: Earl and Rachel Smith Strand Theatre, 117 North Park Square, Marietta Square
 - 2027 dates / status: Published sessions: Jun 21–25, 2027; Jul 5–9, 2027; Jul 19–23, 2027
-- Sign-up: Registration opens January 2027 (exact date not announced yet).
-- Checked: 2026-12-28
+- Sign-up: The official Strand Academy page lists Summer 2027 camps and tuition and says registration is completed online, with each program’s registration link in its section. The page does not print a 2027 camp…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/strand-academy-summer-theatre-camps-marietta-square/
 - Official provider: https://earlsmithstrand.org/strand-academy/
 
@@ -97,8 +97,8 @@
 - Price: 2027: $945/week day camp; $1,645/week overnight camp
 - Hours / location: Hours: not announced yet. Location: Emory University (Evans Hall), Atlanta
 - 2027 dates / status: Published sessions: Jun 13–18, 2027; Jun 20–25, 2027; Jul 11–16, 2027
-- Sign-up: 2027 registration is linked from https://campflix.com/ and https://campflix.com/sessions/ (checked Tue Dec 29, 2026).
-- Checked: 2026-12-29
+- Sign-up: 2027 registration is linked from https://campflix.com/ and https://campflix.com/sessions/ (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-flix-filmmaking-camp-emory/
 - Official provider: https://campflix.com/
 
@@ -108,8 +108,8 @@
 - Price: 2027 price not announced
 - Hours / location: Hours: not announced yet. Location: Midtown Atlanta (1404 Spring St. NW at 18th St.)
 - 2027 dates / status: Published sessions: Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
-- Sign-up: The official page says “Puppet Camp 2027: Registration is Now Open” (checked Tue Dec 29, 2026). Register on the official Puppet Camp page. Price is still not shown on that page.
-- Checked: 2026-12-29
+- Sign-up: The official page says “Puppet Camp 2027: Registration is Now Open” (checked Fri Jan 1, 2027). Register on the official Puppet Camp page. Price is still not shown on that page.
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/center-for-puppetry-arts-puppet-camp/
 - Official provider: https://puppet.org/puppet-camp/
 
@@ -119,8 +119,8 @@
 - Price: $475 member / $555 community per week (traditional camp)
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: MJCCA Zaban Park, 5342 Tilly Mill Rd, Dunwoody (some camps at The Weber School, 6751 Roswell Rd NE); camp buses from East Cobb, Alpharetta, Roswell, Brookhaven, Johns Creek and more
 - 2027 dates / status: Extra 2027 week added: Aug 16–20, 2027 · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027 (+6 more)
-- Sign-up: Registration opens Sun Jan 10, 2027 at 10am for returning families and MJCCA members, and Thu Jan 14, 2027 at 10am for everyone (CampInTouch).
-- Checked: 2026-12-28
+- Sign-up: Registration opens Sun Jan 10, 2027 at 10am for returning families and MJCCA members, and Thu Jan 14, 2027 at 10am for everyone (CampInTouch). Official registration page, checked Fri Jan 1, 2027: “Registration opens…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mjcca-day-camps-dunwoody/
 - Official provider: https://www.mjccadaycamps.org/wp-content/uploads/2026/11/SDC27_Catalog_111126_LowResComp.pdf
 

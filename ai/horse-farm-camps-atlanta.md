@@ -2,25 +2,38 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/horse-farm-camps-atlanta/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 10 (10 camps, 0 classes)
-- 2027 registration open: 3
-- 2027 dates or sessions published: 6
+- 2027 registration open: 4
+- 2027 dates or sessions published: 8
 - Numeric starting prices on file: $150 to $900 across 7 listings (3 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
+- [East Cobb Stables Summer Horse Camp](https://atlantakidscamps.com/camps/east-cobb-stables-summer-horse-camp/): Last season (2026): sold out. 2027 not announced yet · 2026 weeks May 25–July 24 (official page still headed “Summer Camp 2026 [FULL]”; 2027 dates not announced)
 - [Hand, Hoof and Heart Summer Farm & Horse Camps](https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/): 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
+- [Camp Autrey Mill (nature, history & live animals)](https://atlantakidscamps.com/camps/camp-autrey-mill-nature-history-and-live-animals/): 2026 ran May 26 – July 31 (follows Fulton County Schools calendar); 2027 dates not yet announced (page still…
 - [Camp Kingfisher at the Chattahoochee Nature Center](https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/): Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - [EK's Art Barn Summer Art and Pottery Camps](https://atlantakidscamps.com/camps/eks-art-barn-summer-art-and-pottery-camps/): 2027 dates not announced yet. The official camp page lists June 8–12, June 22–26, July 6–10, and July 20–24…
 - [The Art Barn Art & Animal Summer Camp](https://atlantakidscamps.com/camps/the-art-barn-art-and-animal-summer-camp/): 2027 session dates not announced yet · 2027 camp is announced, but session dates are listed as TBD. Hours: 9:30am–3:00pm, Monday–Friday.
 - [Zoo Atlanta Spring Break Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-spring-break-safari-camp/): 2027 spring break registration linked · Published sessions: Apr 5–9, 2027
-- [Zoo Atlanta Summer Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/): Published sessions: Jun 1 – Jul 30, 2027
+- [Zoo Atlanta Summer Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
 
 ## All programs
+
+### East Cobb Stables Summer Horse Camp
+- Type: Camp
+- Ages: Ages 5–18
+- Price: $350 ($300 siblings)
+- Hours / location: Camp day 8:30am–1pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: East Cobb
+- 2027 dates / status: Last season (2026): sold out. 2027 not announced yet · 2026 weeks May 25–July 24 (official page still headed “Summer Camp 2026 [FULL]”; 2027 dates not announced)
+- Sign-up: 2026: every listed week showed no spots available as of May 7, 2026. 2027 registration not announced.
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/east-cobb-stables-summer-horse-camp/
+- Official provider: https://eastcobbstables.com/summer-camp/
 
 ### Hand, Hoof and Heart Summer Farm & Horse Camps
 - Type: Camp
@@ -28,10 +41,21 @@
 - Price: $150 per week (2027)
 - Hours / location: Camp day 9am–2pm; before/after-care not listed (2027 hours). Location: Acworth
 - 2027 dates / status: 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
-- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page.
-- Checked: 2026-12-29
+- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/
 - Official provider: https://www.handhoofheart.org/summercamps
+
+### Camp Autrey Mill (nature, history & live animals)
+- Type: Camp
+- Ages: Ages 5–11 (Junior Counselor 12–13)
+- Price: $385/week non-member; $365 member (2026)
+- Hours / location: Hours: not announced yet. Location: 9770 Autrey Mill Rd, Johns Creek
+- 2027 dates / status: 2026 ran May 26 – July 31 (follows Fulton County Schools calendar); 2027 dates not yet announced (page still…
+- Sign-up: 2027 not yet announced. Official page still describes 2026 registration through Cogran.
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-autrey-mill-nature-history-and-live-animals/
+- Official provider: https://autreymill.org/programs/summer-camp/
 
 ### Camp Kingfisher at the Chattahoochee Nature Center
 - Type: Camp
@@ -82,22 +106,11 @@
 - Ages: Ages 5–14 (Junior Rangers 5–7, Trek 8–11, Quest 12–14)
 - Price: See Zoo Atlanta camp page
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Grant Park, Atlanta (Education Conservation Gate, Cherokee Ave lot)
-- 2027 dates / status: Published sessions: Jun 1 – Jul 30, 2027
-- Sign-up: Opens Fri Jan 22, 2027 (Zoo Atlanta camp page)
-- Checked: 2026-12-28
+- 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
+- Sign-up: Opens Fri Jan 22, 2027 (Zoo Atlanta camp page: “Registration for 2027 Summer Safari Camp will open Friday, January 22, 2027.”)
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/
 - Official provider: https://zooatlanta.org/program/summer-camp/
-
-### East Cobb Stables Summer Horse Camp
-- Type: Camp
-- Ages: Ages 5–18
-- Price: $350 ($300 siblings)
-- Hours / location: Camp day 8:30am–1pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: East Cobb
-- 2027 dates / status: Last season (2026): sold out. 2027 not announced yet · 2026 weeks May 25–July 24
-- Sign-up: 2026: every week FULL as of May 7, 2026
-- Checked: 2026-12-29
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/east-cobb-stables-summer-horse-camp/
-- Official provider: https://eastcobbstables.com/summer-camp/
 
 ### Shenanigan's Farm Summer Horse Camps
 - Type: Camp
@@ -109,17 +122,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/shenanigans-farm-summer-horse-camps/
 - Official provider: https://shenanigansfarmga.com/camps
-
-### Camp Autrey Mill (nature, history & live animals)
-- Type: Camp
-- Ages: Ages 5–11 (Junior Counselor 12–13)
-- Price: $385/week non-member; $365 member (2026)
-- Hours / location: Hours: not announced yet. Location: 9770 Autrey Mill Rd, Johns Creek
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: 2027 not yet announced
-- Checked: 2026-12-29
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-autrey-mill-nature-history-and-live-animals/
-- Official provider: https://autreymill.org/programs/summer-camp/
 
 ### Chastain Horse Park Horseback Basics Summer Camp
 - Type: Camp

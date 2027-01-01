@@ -6,11 +6,11 @@
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 10 (6 camps, 4 classes)
+- Listings: 11 (6 camps, 5 classes)
 - 2027 registration open: 2
-- 2027 dates or sessions published: 6
-- Numeric starting prices on file: Free to $390 across 8 listings (2 have no numeric starting price)
-- Free or library listings: 1 (Cobb Library Family Storytime (Vinings))
+- 2027 dates or sessions published: 7
+- Numeric starting prices on file: Free to $390 across 9 listings (2 have no numeric starting price)
+- Free or library listings: 2 (Cobb Library Family Storytime (Vinings) and Smyrna Public Library LEGO Club)
 
 ## 2027 registration open or dates announced
 
@@ -20,6 +20,7 @@
 - [Nike Golf Camp at Legacy Golf Links (Smyrna)](https://atlantakidscamps.com/camps/nike-golf-camp-at-legacy-golf-links-smyrna/): Published sessions: May 24–28, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 26–30, 2027
 - [Vinings School of Art Camps (Smyrna)](https://atlantakidscamps.com/camps/vinings-school-of-art-camps-smyrna/): Summer 2026 weeks June 1–July 17 (9:15am–2:30pm); school-break camps during the year; 2027 summer dates not…
 - [Cobb Library Family Storytime (Vinings)](https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/): Wed Jan 20, 2027, 10:30–11:30 AM
+- [Smyrna Public Library LEGO Club](https://atlantakidscamps.com/camps/smyrna-public-library-lego-club/): January 11, 2027, 3:00–5:00 PM. The December 14, 2026 session was canceled for library renovations; the city…
 
 ## All programs
 
@@ -29,8 +30,8 @@
 - Price: $250 per camper (Winter Break Camp 2027 and Spring Break Camp 2027)
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 29, 2026). Each line links to the City of…
-- Checked: 2026-12-29
+- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Fri Jan 1, 2027). Each line links to the City of…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/camps
 
@@ -88,6 +89,17 @@
 - Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-20family-storytime
+
+### Smyrna Public Library LEGO Club
+- Type: Class
+- Ages: Ages 5–10 (DUPLO bricks for kids 4 and under)
+- Price: Free
+- Hours / location: Hours as listed in the dates line. Location: Smyrna Public Library, 100 Village Green Circle SE, Smyrna, GA 30080
+- 2027 dates / status: January 11, 2027, 3:00–5:00 PM. The December 14, 2026 session was canceled for library renovations; the city…
+- Sign-up: No registration required. Free drop-in. See the official City of Smyrna library calendar event.
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/smyrna-public-library-lego-club/
+- Official provider: https://www.smyrnaga.gov/Home/Components/Calendar/Event/27770/646?curm=1&cury=2027
 
 ### Bricks 4 Kidz Marietta–Smyrna LEGO Robotics STEAM Camps
 - Type: Camp

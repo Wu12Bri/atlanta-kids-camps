@@ -6,21 +6,22 @@
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 19 (12 camps, 7 classes)
+- Listings: 20 (12 camps, 8 classes)
 - 2027 registration open: 8
-- 2027 dates or sessions published: 16
-- Numeric starting prices on file: Free to $250 across 15 listings (4 have no numeric starting price)
-- Free or library listings: 8 (Cobb Library Baby Storytime (Mountain View), Cobb Library Family Storytime (Vinings), Cobb Library LEGO Club (Powder Springs), Cobb Library LEGO Club (Sewell Mill), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library “The Basics” Storytime, Decatur Makers Youth Programs and Salvation Army of Cobb After School Program)
+- 2027 dates or sessions published: 17
+- Numeric starting prices on file: Free to $250 across 16 listings (4 have no numeric starting price)
+- Free or library listings: 9 (Cobb Library Baby Storytime (Mountain View), Cobb Library Family Storytime (Vinings), Cobb Library LEGO Club (Powder Springs), Cobb Library LEGO Club (Sewell Mill), Cobb Library Prek Bilingual Storytime (Sibley), Cobb Library “The Basics” Storytime, Decatur Makers Youth Programs, Salvation Army of Cobb After School Program and Smyrna Public Library LEGO Club)
 
 ## 2027 registration open or dates announced
 
 - [Cobb Library Baby Storytime (Mountain View)](https://atlantakidscamps.com/camps/cobb-library-baby-storytime-mountain-view/): Wed Jan 27, 2027, 10:30–11:00 AM
 - [Cobb Library Family Storytime (Vinings)](https://atlantakidscamps.com/camps/cobb-library-family-storytime-vinings/): Wed Jan 20, 2027, 10:30–11:30 AM
 - [Cobb Library LEGO Club (Powder Springs)](https://atlantakidscamps.com/camps/cobb-library-lego-club-powder-springs/): 1st and 3rd Tuesday of every month, Jan–Apr 2027, 4:00–5:00 p.m. (e.g., Tue Jan 5, Tue Jan 19, Tue Feb 2…
-- [Cobb Library LEGO Club (Sewell Mill)](https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/): Tuesdays 4–5 p.m. The latest Sewell Mill LEGO Club session posted on the county events calendar is Tuesday…
+- [Cobb Library LEGO Club (Sewell Mill)](https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/): Tuesdays 4–5 p.m. Official county event pages list Sewell Mill LEGO Club on Tuesday, January 19, 2027, and…
 - [Cobb Library Prek Bilingual Storytime (Sibley)](https://atlantakidscamps.com/camps/cobb-library-prek-bilingual-storytime-sibley/): Wed Jan 27, 2027, 10:30–11:15 AM
-- [Cobb Library “The Basics” Storytime](https://atlantakidscamps.com/camps/cobb-library-the-basics-storytime/): Tue Mar 9, 2027 (announced on county events calendar)
+- [Cobb Library “The Basics” Storytime](https://atlantakidscamps.com/camps/cobb-library-the-basics-storytime/): Tue Mar 9, 2027, 10:30–11:15 AM, Mountain View Regional Library (announced on county events calendar)
 - [Decatur Makers Youth Programs](https://atlantakidscamps.com/camps/decatur-makers-youth-programs/): Ongoing youth clubs; 2027 summer camp dates are not announced on this official page.
+- [Smyrna Public Library LEGO Club](https://atlantakidscamps.com/camps/smyrna-public-library-lego-club/): January 11, 2027, 3:00–5:00 PM. The December 14, 2026 session was canceled for library renovations; the city…
 - [AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)](https://atlantakidscamps.com/camps/aytef-community-summer-tennis-camp-fair-oaks-tennis-center/): 2027 summer dates posted; registration opens March 2027 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027
 - [Camp Acworth Summer Day Camp](https://atlantakidscamps.com/camps/camp-acworth-summer-day-camp/): 2027 summer session dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027 (+2 more)
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
@@ -40,7 +41,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Mountain View Regional Library, 3320 Sandy Plains Road, Marietta
 - 2027 dates / status: Wed Jan 27, 2027, 10:30–11:00 AM
 - Sign-up: No registration required
-- Checked: 2026-12-29
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-baby-storytime-mountain-view/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-27baby-storytime
 
@@ -62,7 +63,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Powder Springs Library, 4181 Atlanta St, Powder Springs
 - 2027 dates / status: 1st and 3rd Tuesday of every month, Jan–Apr 2027, 4:00–5:00 p.m. (e.g., Tue Jan 5, Tue Jan 19, Tue Feb 2…
 - Sign-up: Free; see event page
-- Checked: 2026-12-29
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-lego-club-powder-springs/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-05lego-club
 
@@ -71,11 +72,11 @@
 - Ages: Ages 5–12
 - Price: Free
 - Hours / location: Hours as listed in the dates line. Location: Sewell Mill Library, 2051 Lower Roswell Rd, Marietta (East Cobb)
-- 2027 dates / status: Tuesdays 4–5 p.m. The latest Sewell Mill LEGO Club session posted on the county events calendar is Tuesday…
-- Sign-up: Drop in; registration is not required
-- Checked: 2026-12-29
+- 2027 dates / status: Tuesdays 4–5 p.m. Official county event pages list Sewell Mill LEGO Club on Tuesday, January 19, 2027, and…
+- Sign-up: Drop in; registration is not required. Free.
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-lego-club-sewell-mill/
-- Official provider: https://www.cobbcounty.gov/events/2026-12-15lego-club-0
+- Official provider: https://www.cobbcounty.gov/events/2027-01-19lego-club-0
 
 ### Cobb Library Prek Bilingual Storytime (Sibley)
 - Type: Class
@@ -84,7 +85,7 @@
 - Hours / location: Hours as listed in the dates line. Location: Sibley Library, 1539 South Cobb Drive, Marietta
 - 2027 dates / status: Wed Jan 27, 2027, 10:30–11:15 AM
 - Sign-up: See county event page
-- Checked: 2026-12-29
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-prek-bilingual-storytime-sibley/
 - Official provider: https://www.cobbcounty.gov/events/2027-01-27prek-bilingual-storytime
 
@@ -92,10 +93,10 @@
 - Type: Class
 - Ages: Ages 0–5
 - Price: Free
-- Hours / location: Hours: not announced yet. Location: Marietta (Mountain View Regional Library)
-- 2027 dates / status: Tue Mar 9, 2027 (announced on county events calendar)
+- Hours / location: Hours as listed in the dates line. Location: Marietta (Mountain View Regional Library)
+- 2027 dates / status: Tue Mar 9, 2027, 10:30–11:15 AM, Mountain View Regional Library (announced on county events calendar)
 - Sign-up: See county event page for details
-- Checked: 2026-12-29
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-library-the-basics-storytime/
 - Official provider: https://www.cobbcounty.gov/events/2027-03-09basics-storytime-series-presented-cobb-collaborative-0
 
@@ -109,6 +110,17 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/decatur-makers-youth-programs/
 - Official provider: https://www.decaturmakers.org/youth-programs
+
+### Smyrna Public Library LEGO Club
+- Type: Class
+- Ages: Ages 5–10 (DUPLO bricks for kids 4 and under)
+- Price: Free
+- Hours / location: Hours as listed in the dates line. Location: Smyrna Public Library, 100 Village Green Circle SE, Smyrna, GA 30080
+- 2027 dates / status: January 11, 2027, 3:00–5:00 PM. The December 14, 2026 session was canceled for library renovations; the city…
+- Sign-up: No registration required. Free drop-in. See the official City of Smyrna library calendar event.
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/smyrna-public-library-lego-club/
+- Official provider: https://www.smyrnaga.gov/Home/Components/Calendar/Event/27770/646?curm=1&cury=2027
 
 ### AYTEF Community Summer Tennis Camp (Fair Oaks Tennis Center)
 - Type: Camp
@@ -138,8 +150,8 @@
 - Price: $250 per camper (Winter Break Camp 2027 and Spring Break Camp 2027)
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 29, 2026). Each line links to the City of…
-- Checked: 2026-12-29
+- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Fri Jan 1, 2027). Each line links to the City of…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/camps
 
@@ -149,8 +161,8 @@
 - Price: See YMCA registration
 - Hours / location: Camp day 9am–4pm; before-care from 7am, after-care to 6:30pm (2027 hours). Location: Cherokee Outdoor YMCA, Canton (Lake Allatoona)
 - 2027 dates / status: 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 29, 2026). The overview page says “register today, either online or in person at…
-- Checked: 2026-12-29
+- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” (checked Fri Jan 1, 2027). The overview page lists 2027 weeks and specialty camps. No 2027 on-sale date is printed. Financial…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/
 - Official provider: https://www.ymcaatlanta.org/cherokee-outdoor-y-camp-overview
 
@@ -182,8 +194,8 @@
 - Price: $150 per week (2027)
 - Hours / location: Camp day 9am–2pm; before/after-care not listed (2027 hours). Location: Acworth
 - 2027 dates / status: 2027 dates announced; registration opens January 15, 2027. Last season (2026): all weeks filled. · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 5–9, 2027
-- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page.
-- Checked: 2026-12-29
+- Sign-up: 2027 registration opens January 15, 2027. Until then, a pre-registration/waitlist form is open on the official page (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/hand-hoof-and-heart-summer-farm-and-horse-camps/
 - Official provider: https://www.handhoofheart.org/summercamps
 

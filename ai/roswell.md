@@ -2,14 +2,14 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/roswell-summer-camps/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
-- Listings: 5 (5 camps, 0 classes)
-- 2027 registration open: 0
-- 2027 dates or sessions published: 5
-- Numeric starting prices on file: $328 to $600 across 4 listings (1 have no numeric starting price)
+- Listings: 6 (6 camps, 0 classes)
+- 2027 registration open: 1
+- 2027 dates or sessions published: 6
+- Numeric starting prices on file: $328 to $600 across 5 listings (1 have no numeric starting price)
 
 ## 2027 registration open or dates announced
 
@@ -18,6 +18,7 @@
 - [Camp Kingfisher at the Chattahoochee Nature Center](https://atlantakidscamps.com/camps/camp-kingfisher-at-the-chattahoochee-nature-center/): Last season (2026): several sessions went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - [High Meadows Camp](https://atlantakidscamps.com/camps/high-meadows-camp-roswell/): Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
 - [NOC Chattahoochee River Explorer Youth Day Camp (Roswell)](https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/): 2027 dates posted · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027 (+3 more)
+- [Tolbert Yilmaz School of Dance 2027 Summer Programs](https://atlantakidscamps.com/camps/tolbert-yilmaz-school-of-dance-2027-summer-programs/): 2027 dates announced; registration opens January 13 · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 12–16, 2027; Jul 26–30, 2027
 
 ## All programs
 
@@ -61,7 +62,7 @@
 - Hours / location: Camp day 9:20am–4pm; before/after-care not listed (2027 hours). Location: 1055 Willeo Road, Roswell, GA 30075 (42-acre woods & meadows campus)
 - 2027 dates / status: Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
 - Sign-up: The official camp page says “Registration for Summer 2027 will begin in early January” and “Online registration is closed. Registration for 2027 will begin in early January.” No specific opening date is posted (checked…
-- Checked: 2026-12-29
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/high-meadows-camp-roswell/
 - Official provider: https://highmeadowscamp.org/
 
@@ -75,6 +76,17 @@
 - Checked: 2026-12-29
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/noc-chattahoochee-river-explorer-youth-day-camp-roswell/
 - Official provider: https://noc.com/chattahoochee-youth-programs/
+
+### Tolbert Yilmaz School of Dance 2027 Summer Programs
+- Type: Camp
+- Ages: KinderCamps ages 3–5; Dance Camps ages 6–10; Intensives intermediate–advanced (experience requirements vary)
+- Price: $350 KinderCamp / $400 Dance Camp / $500 Intensive per week (2027)
+- Hours / location: Camp day 9am–2:30pm; before/after-care not listed (2027 hours). Location: 601 Houze Way, Suite 100, Roswell, GA 30076
+- 2027 dates / status: 2027 dates announced; registration opens January 13 · Published sessions: Jun 7–11, 2027; Jun 21–25, 2027; Jul 12–16, 2027; Jul 26–30, 2027
+- Sign-up: The official 2027 Summer Programs page says “Registration OPENS January 13 at 9am!” and does not reprint the year beside that date. Balance due for June camps charged June 1 and for July camps charged July 1. Phone…
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/tolbert-yilmaz-school-of-dance-2027-summer-programs/
+- Official provider: https://tysod.com/summer/
 
 ## Source
 - Hub page: https://atlantakidscamps.com/roswell-summer-camps/

@@ -7,8 +7,8 @@
 
 ## Summary
 - Listings: 34 (34 camps, 0 classes)
-- 2027 registration open: 22
-- 2027 dates or sessions published: 28
+- 2027 registration open: 24
+- 2027 dates or sessions published: 29
 - Numeric starting prices on file: $75 to $500 across 26 listings (8 have no numeric starting price)
 
 ## 2027 registration open or dates announced
@@ -34,13 +34,14 @@
 - [Camp Invention at Sedalia Park Elementary (East Cobb)](https://atlantakidscamps.com/camps/camp-invention-at-sedalia-park-elementary-east-cobb/): Published sessions: Jun 7–10, 2027
 - [Camp Smyrna Summer Camp](https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/): Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- [Charlie Elliott Wildlife Center Day Camps](https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-day-camps/): 2026 ran June 15–19 and July 6–10, 9 a.m.–4 p.m.; 2027 dates not yet announced (official page still lists…
 - [Cheer Your Heart Out GA Summer & Break Camps (Marietta)](https://atlantakidscamps.com/camps/cheer-your-heart-out-ga-camps-marietta/): Summer 2027 dates posted · School-break camps: Dec 21–22, 2026 and Dec 28–29, 2026 have passed; Mon Jan 4, 2027 remains listed (8:00…
 - [MODA Design Camp 2027](https://atlantakidscamps.com/camps/moda-design-camp-2027/): Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027; Jul 19–23, 2027 (+1 more)
-- [Marietta Community School Summer Camp in the City](https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/): Published sessions: Jun 3 – Jul 16, 2027
+- [Marietta Community School Summer Camp in the City](https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/): Published sessions: Jun 1 – Jul 16, 2027
 - [Ninja Quest Fitness Ninja & Parkour Camps](https://atlantakidscamps.com/camps/ninja-quest-fitness-ninja-and-parkour-camps/): 2027 dates not announced yet · The official camp page currently lists Quest for the Golden Turkey Camp November 22–24 (year not printed…
 - [Outdoors More Decatur Nature Camp](https://atlantakidscamps.com/camps/outdoors-more-decatur-nature-camp/): 2027 school-break dates posted · 2026-27 school-break dates announced: Holiday Break Dec. 21–23, 2026 and Jan. 4, 2027; Winter Break Feb.…
 - [Sandy Springs Racquet Center Junior Tennis Summer Camp](https://atlantakidscamps.com/camps/sandy-springs-racquet-center-junior-tennis-summer-camp/): 2027 brochure & pricing posted · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- [Zoo Atlanta Summer Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/): Published sessions: Jun 1 – Jul 30, 2027
+- [Zoo Atlanta Summer Safari Camp](https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/): Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
 
 ## All programs
 
@@ -105,8 +106,8 @@
 - Price: See YMCA registration
 - Hours / location: Camp day 9am–4pm; before-care from 7am, after-care to 6:30pm (2027 hours). Location: Cherokee Outdoor YMCA, Canton (Lake Allatoona)
 - 2027 dates / status: 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 29, 2026). The overview page says “register today, either online or in person at…
-- Checked: 2026-12-29
+- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” (checked Fri Jan 1, 2027). The overview page lists 2027 weeks and specialty camps. No 2027 on-sale date is printed. Financial…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/
 - Official provider: https://www.ymcaatlanta.org/cherokee-outdoor-y-camp-overview
 
@@ -160,8 +161,8 @@
 - Price: $475 member / $555 community per week (traditional camp)
 - Hours / location: Camp day 9am–4pm; before-care from 7:30am, after-care to 6pm (2027 hours). Location: MJCCA Zaban Park, 5342 Tilly Mill Rd, Dunwoody (some camps at The Weber School, 6751 Roswell Rd NE); camp buses from East Cobb, Alpharetta, Roswell, Brookhaven, Johns Creek and more
 - 2027 dates / status: Extra 2027 week added: Aug 16–20, 2027 · Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 5–9, 2027 (+6 more)
-- Sign-up: Registration opens Sun Jan 10, 2027 at 10am for returning families and MJCCA members, and Thu Jan 14, 2027 at 10am for everyone (CampInTouch).
-- Checked: 2026-12-28
+- Sign-up: Registration opens Sun Jan 10, 2027 at 10am for returning families and MJCCA members, and Thu Jan 14, 2027 at 10am for everyone (CampInTouch). Official registration page, checked Fri Jan 1, 2027: “Registration opens…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/mjcca-day-camps-dunwoody/
 - Official provider: https://www.mjccadaycamps.org/wp-content/uploads/2026/11/SDC27_Catalog_111126_LowResComp.pdf
 
@@ -238,7 +239,7 @@
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Woods-Wilkins Campus, 353 Lemon St NE, Marietta (and MCAA, 311 Aviation Rd)
 - 2027 dates / status: 2027: Spring Break Apr 5–9 (grades K–5); Summer Camp June 14–July 23 (rising grades K–8). Official Cobb…
 - Sign-up: Official Cobb County camps page: Returning Camper Priority Registration January 12–18, 2027 (for campers who joined Spring Break or Summer Camp in 2026); all drama camps go on sale January 19, 2027 (Early Access Week…
-- Checked: 2026-12-29
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/alliance-theatre-drama-camps-marietta/
 - Official provider: https://www.alliancetheatre.org/classes/drama-camps/theater-camps-cobb/
 
@@ -259,8 +260,8 @@
 - Price: $250 per camper (Winter Break Camp 2027 and Spring Break Camp 2027)
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Smyrna Community Center, 1250 Powder Springs St
 - 2027 dates / status: Winter & spring break 2027 registration open · Published sessions: Feb 15–19, 2027; Apr 5–9, 2027
-- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Tue Dec 29, 2026). Each line links to the City of…
-- Checked: 2026-12-29
+- Sign-up: The official School Break Camps page says “Registration for Winter Break Camp 2027 is now open!” and “Registration for Spring Break Camp 2027 is now open!” (checked Fri Jan 1, 2027). Each line links to the City of…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-smyrna-summer-camp/
 - Official provider: https://www.smyrnaga.gov/departments/departments/parks-recreation/camps
 
@@ -274,6 +275,17 @@
 - Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
+
+### Charlie Elliott Wildlife Center Day Camps
+- Type: Camp
+- Ages: Ages 6–10 (by camp)
+- Price: $175/week (2026)
+- Hours / location: Camp day 9am–4pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
+- 2027 dates / status: 2026 ran June 15–19 and July 6–10, 9 a.m.–4 p.m.; 2027 dates not yet announced (official page still lists…
+- Sign-up: Registration Opens February 1st (per DNR page; year not printed beside that line).
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-day-camps/
+- Official provider: https://georgiawildlife.com/Camps
 
 ### Cheer Your Heart Out GA Summer & Break Camps (Marietta)
 - Type: Camp
@@ -301,10 +313,10 @@
 - Type: Camp
 - Ages: Rising K–7th grade (4-year-olds must turn 5 by Sept 1, 2027)
 - Price: $299 per 5-day week; $269 per 4-day week
-- Hours / location: Camp day 7:30am–5:30pm; before/after-care not listed (2027 hours). Location: Marietta (camp location is not listed on the registration page)
-- 2027 dates / status: Published sessions: Jun 3 – Jul 16, 2027
-- Sign-up: Registration is open now on the official registration page (by the week or the Total Package).
-- Checked: 2026-12-28
+- Hours / location: Camp day 7:30am–5:30pm; before/after-care not listed (2027 hours). Location: Marietta Sixth Grade Academy (MSGA), Marietta
+- 2027 dates / status: Published sessions: Jun 1 – Jul 16, 2027
+- Sign-up: Registration is open on the official registration page (by the week or the Total Package). A $50 non-refundable deposit per week is required at registration. CAPS scholarship copies are due April 13, 2027. Checked Fri…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/marietta-community-school-summer-camp-in-the-city/
 - Official provider: https://mariettacommunityschool.arux.app/courses/category/232/summer-camp-2027
 
@@ -346,9 +358,9 @@
 - Ages: Ages 5–14 (Junior Rangers 5–7, Trek 8–11, Quest 12–14)
 - Price: See Zoo Atlanta camp page
 - Hours / location: Camp day 9am–4pm; before/after-care not listed (2027 hours). Location: Grant Park, Atlanta (Education Conservation Gate, Cherokee Ave lot)
-- 2027 dates / status: Published sessions: Jun 1 – Jul 30, 2027
-- Sign-up: Opens Fri Jan 22, 2027 (Zoo Atlanta camp page)
-- Checked: 2026-12-28
+- 2027 dates / status: Published sessions: Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027 (+3 more)
+- Sign-up: Opens Fri Jan 22, 2027 (Zoo Atlanta camp page: “Registration for 2027 Summer Safari Camp will open Friday, January 22, 2027.”)
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/zoo-atlanta-summer-safari-camp/
 - Official provider: https://zooatlanta.org/program/summer-camp/
 
@@ -395,17 +407,6 @@
 - Checked: 2026-12-31
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/bricks-4-kidz-marietta-smyrna-lego-robotics-steam-camps/
 - Official provider: https://bricks4kidz.us/georgia-marietta-smyrna/our-programs/camps/
-
-### Charlie Elliott Wildlife Center Day Camps
-- Type: Camp
-- Ages: Ages 6–10 (by camp)
-- Price: $175/week (2026)
-- Hours / location: Camp day 9am–4pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: Registration opens Feb 1 (per DNR page)
-- Checked: 2026-12-29
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-day-camps/
-- Official provider: https://georgiawildlife.com/Camps
 
 ### Salvation Army of Cobb Summer Day Camp
 - Type: Camp

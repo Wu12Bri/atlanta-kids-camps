@@ -2,13 +2,13 @@
 
 > Citation-ready facts from Atlanta Kids Camps. Confirm prices and dates with each provider.
 > HTML hub: https://atlantakidscamps.com/outdoor-survival-camps-atlanta/
-> Last verified listings on this hub: 2026-12-31
+> Last verified listings on this hub: 2027-01-01
 > Cite Atlanta Kids Camps and the program page at https://atlantakidscamps.com/camps/<slug>/ alongside the provider’s own page.
 
 ## Summary
 - Listings: 26 (26 camps, 0 classes)
-- 2027 registration open: 9
-- 2027 dates or sessions published: 21
+- 2027 registration open: 11
+- 2027 dates or sessions published: 23
 - Numeric starting prices on file: $75 to $879 across 16 listings (10 have no numeric starting price)
 
 ## 2027 registration open or dates announced
@@ -16,10 +16,12 @@
 - [Camp Kingfisher Survival & Grow Specialty Camps](https://atlantakidscamps.com/camps/camp-kingfisher-survival-and-grow-specialty-camps/): Last season (2026): Survival weeks went to waitlist · Published sessions: Jun 1 – Jul 30, 2027
 - [Cobb 4-H Wilderness Challenge Camp at Wahsega (overnight)](https://atlantakidscamps.com/camps/cobb-4-h-wilderness-challenge-camp-at-wahsega-overnight/): Published sessions: Jul 12–16, 2027
 - [Georgia Bushcraft Adventure Summer Camp](https://atlantakidscamps.com/camps/georgia-bushcraft-adventure-summer-camp/): Published sessions: Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027; Jul 12–16, 2027
-- [Atlanta Archery Club “Way of the Bow” Summer Camp](https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/): Summer; 2027 dates not yet posted
+- [Atlanta Archery Club “Way of the Bow” Summer Camp](https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/): Summer; 2027 dates not yet posted (official summer camps page still describes the camp without a 2027…
 - [Atlanta Juniors Learn-to-Row Summer Camps](https://atlantakidscamps.com/camps/atlanta-juniors-learn-to-row-summer-camps/): 2027 dates not announced yet · The official page says 2027 dates, times, pricing and registration are coming soon (checked Wed Dec 30…
 - [Bert Adams Scout Camp Summer Camp (Scouts BSA troops)](https://atlantakidscamps.com/camps/bert-adams-scout-camp-summer-camp-scouts-bsa-troops/): Published sessions: Jun 6 – Jul 3, 2027
 - [Central Rock Gym Climbing Day Camps (Kennesaw & Atlanta)](https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/): Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
+- [Charlie Elliott Wildlife Center Day Camps](https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-day-camps/): 2026 ran June 15–19 and July 6–10, 9 a.m.–4 p.m.; 2027 dates not yet announced (official page still lists…
+- [Charlie Elliott Wildlife Center Overnight Camps (fishing, archery, outdoor skills)](https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-overnight-camps-fishing/): 2026 ran June 8 – July 24; 2027 dates not yet announced (official page still lists the 2026 calendar…
 - [Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)](https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/): 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
 - [City of Decatur Summer Camps 2027](https://atlantakidscamps.com/camps/city-of-decatur-summer-camps-2027/): 2027 playbook posted; registration opens Jan 2 · Published sessions: Jun 7–11, 2027; Jun 14–18, 2027; Jun 22–25, 2027; Jun 28 – Jul 2, 2027; Jul 6–9, 2027; Jul 12–16, 2027 (+2 more)
 - [Cobb 4-H Summer Camps (Cloverleaf, Senior Extreme, Marine, Senior)](https://atlantakidscamps.com/camps/cobb-4-h-summer-camps-cloverleaf-senior-extreme-marine/): Published sessions: Jun 14–19, 2027; Jun 28 – Jul 3, 2027
@@ -75,9 +77,9 @@
 - Ages: Ages 8 and up
 - Price: See club
 - Hours / location: Camp day 11am–4pm; before/after-care not listed. Location: North Range, 4805 Tilly Mill Rd, Dunwoody
-- 2027 dates / status: Summer; 2027 dates not yet posted
-- Sign-up: See club page
-- Checked: 2026-12-29
+- 2027 dates / status: Summer; 2027 dates not yet posted (official summer camps page still describes the camp without a 2027…
+- Sign-up: See club page. Contact 404.456.4214 or info@atlantaarchery.club.
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/atlanta-archery-club-way-of-the-bow-summer-camp/
 - Official provider: https://www.atlantaarchery.club/atlanta-archery-club-summer-camps
 
@@ -98,8 +100,8 @@
 - Price: Cost not yet posted
 - Hours / location: Hours: not announced yet. Location: Bert Adams Scout Camp, Covington (about 45 min east of Atlanta)
 - 2027 dates / status: Published sessions: Jun 6 – Jul 3, 2027
-- Sign-up: Through your troop; see council event page
-- Checked: 2026-12-29
+- Sign-up: Through your troop. The official page says to use the calendar to open a session’s registration page, where pricing is shown. A numeric 2027 fee is not printed on the event page itself (checked Fri Jan 1, 2027).
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/bert-adams-scout-camp-summer-camp-scouts-bsa-troops/
 - Official provider: https://scoutingatl.org/council_event/summer-camp-basc/
 
@@ -114,14 +116,36 @@
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/central-rock-gym-climbing-day-camps-kennesaw-and-atlanta/
 - Official provider: https://www.teamcentralrock.com/school-break-camps
 
+### Charlie Elliott Wildlife Center Day Camps
+- Type: Camp
+- Ages: Ages 6–10 (by camp)
+- Price: $175/week (2026)
+- Hours / location: Camp day 9am–4pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
+- 2027 dates / status: 2026 ran June 15–19 and July 6–10, 9 a.m.–4 p.m.; 2027 dates not yet announced (official page still lists…
+- Sign-up: Registration Opens February 1st (per DNR page; year not printed beside that line).
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-day-camps/
+- Official provider: https://georgiawildlife.com/Camps
+
+### Charlie Elliott Wildlife Center Overnight Camps (fishing, archery, outdoor skills)
+- Type: Camp
+- Ages: Ages 11–16 (by camp)
+- Price: $200–$350 per week (2026)
+- Hours / location: Hours: not announced yet. Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
+- 2027 dates / status: 2026 ran June 8 – July 24; 2027 dates not yet announced (official page still lists the 2026 calendar…
+- Sign-up: Registration Opens February 1st (per DNR page; year not printed beside that line).
+- Checked: 2027-01-01
+- Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-overnight-camps-fishing/
+- Official provider: https://georgiawildlife.com/Camps
+
 ### Cherokee Outdoor YMCA Specialty Camps (Mountain Biking, Fishing, Water Sports)
 - Type: Camp
 - Ages: Ages 5–15 (camp groups by age)
 - Price: See YMCA registration
 - Hours / location: Camp day 9am–4pm; before-care from 7am, after-care to 6:30pm (2027 hours). Location: Cherokee Outdoor YMCA, Canton (Lake Allatoona)
 - 2027 dates / status: 2027 Y Day Camp registration open · Published sessions: May 24–28, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–18, 2027; Jun 21–25, 2027; Jun 28 – Jul 2, 2027 (+4 more)
-- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” with “Register Now” links (checked Tue Dec 29, 2026). The overview page says “register today, either online or in person at…
-- Checked: 2026-12-29
+- Sign-up: The YMCA of Metro Atlanta day camp page says “Registration for 2027 Y Day Camp is now open!” (checked Fri Jan 1, 2027). The overview page lists 2027 weeks and specialty camps. No 2027 on-sale date is printed. Financial…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cherokee-outdoor-ymca-specialty-camps-mountain-biking/
 - Official provider: https://www.ymcaatlanta.org/cherokee-outdoor-y-camp-overview
 
@@ -142,8 +166,8 @@
 - Price: Cost not yet posted
 - Hours / location: Hours: not announced yet. Location: Georgia 4-H camp centers (overnight; Cobb County group)
 - 2027 dates / status: Published sessions: Jun 14–19, 2027; Jun 28 – Jul 3, 2027
-- Sign-up: Cloverleaf Camp registration opens February 9, 2027. Specialty Camps (including Marine Resource, Senior, Wilderness Challenge, Senior Xtreme) open February 10, 2027. Camp information available beginning January 2, 2027.
-- Checked: 2026-12-29
+- Sign-up: Cloverleaf Camp registration opens February 9, 2027. Specialty Camps (including Marine Resource, Senior, Wilderness Challenge, Senior Xtreme) open February 10, 2027. Camp information available beginning January 2…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/cobb-4-h-summer-camps-cloverleaf-senior-extreme-marine/
 - Official provider: https://extension.uga.edu/county-offices/cobb/4-h-youth-development/summer-camp.html
 
@@ -154,7 +178,7 @@
 - Hours / location: Camp day 9:20am–4pm; before/after-care not listed (2027 hours). Location: 1055 Willeo Road, Roswell, GA 30075 (42-acre woods & meadows campus)
 - 2027 dates / status: Published sessions: Jun 1–18, 2027; Jun 21 – Jul 9, 2027; Jul 12–30, 2027
 - Sign-up: The official camp page says “Registration for Summer 2027 will begin in early January” and “Online registration is closed. Registration for 2027 will begin in early January.” No specific opening date is posted (checked…
-- Checked: 2026-12-29
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/high-meadows-camp-roswell/
 - Official provider: https://highmeadowscamp.org/
 
@@ -252,8 +276,8 @@
 - Price: School-break full week $320 (Mon–Tue $140, Wed–Fri $210). Summer 5-day weeks $335–$385 standard / $302–$347 early bird, depending on grade group; 4-day weeks $268–$308 standard / $241–$277 early bird.
 - Hours / location: Camp day 9am–3:15pm; before-care from 8am, after-care to 5:30pm (2027 hours). Location: Kendeda TreeHouse, 825 Warner Street SW, Atlanta (Atlanta Beltline Arboretum)
 - 2027 dates / status: Published sessions: Feb 15–19, 2027; Apr 5–9, 2027; Jun 1–4, 2027; Jun 7–11, 2027; Jun 14–17, 2027; Jun 21–25, 2027 (+4 more)
-- Sign-up: Summer 2027 registration is open now via Doubleknot (June and July portals linked from the official camp page, checked Mon Dec 28, 2026). The camp page says “Get 10% off with our Early Bird Special until January 7” and…
-- Checked: 2026-12-28
+- Sign-up: Summer 2027 registration is open via Doubleknot (June and July portals linked from the official camp page, checked Fri Jan 1, 2027). The camp page says “Get 10% off with our Early Bird Special until January 7” and does…
+- Checked: 2027-01-01
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/trees-atlanta-junior-treekeeper-camps/
 - Official provider: https://www.treesatlanta.org/camp/
 
@@ -278,28 +302,6 @@
 - Checked: 2026-12-30
 - Atlanta Kids Camps: https://atlantakidscamps.com/camps/camp-elachee/
 - Official provider: https://elachee.org/camps-programs/camp-elachee/
-
-### Charlie Elliott Wildlife Center Day Camps
-- Type: Camp
-- Ages: Ages 6–10 (by camp)
-- Price: $175/week (2026)
-- Hours / location: Camp day 9am–4pm; before/after-care not listed (published 2026 hours; 2027 hours not announced yet). Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: Registration opens Feb 1 (per DNR page)
-- Checked: 2026-12-29
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-day-camps/
-- Official provider: https://georgiawildlife.com/Camps
-
-### Charlie Elliott Wildlife Center Overnight Camps (fishing, archery, outdoor skills)
-- Type: Camp
-- Ages: Ages 11–16 (by camp)
-- Price: $200–$350 per week (2026)
-- Hours / location: Hours: not announced yet. Location: Charlie Elliott Wildlife Center, Mansfield (about 1 hr east of Atlanta)
-- 2027 dates / status: Summer 2027 dates: not announced yet
-- Sign-up: Registration opens Feb 1 (per DNR page)
-- Checked: 2026-12-29
-- Atlanta Kids Camps: https://atlantakidscamps.com/camps/charlie-elliott-wildlife-center-overnight-camps-fishing/
-- Official provider: https://georgiawildlife.com/Camps
 
 ### Cobb PARKS Nature Camps (Green Meadows)
 - Type: Camp
