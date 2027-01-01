@@ -205,12 +205,142 @@ def nd_strip():
             f'<li data-date="{d}"><time datetime="{d}">{dt.strftime("%a %b ")}{dt.day}</time>'
             f'<a href="{e(it["href"])}">{e(it["title"])}</a><span>{e(it["label"])}</span></li>')
     return ('<!--nextdl--><section class="wrap nextdl" aria-labelledby="nd-h"><div class="nd-head"><h2 id="nd-h">Next sign-up dates</h2>'
-            '<a href="#deadlines">All deadlines</a></div><ol class="nd-list">' + "".join(li) + '</ol>'
+            '<p class="nd-links"><a href="#alerts">Deadline alerts</a> · <a href="#deadlines">All deadlines</a></p></div><ol class="nd-list">' + "".join(li) + '</ol>'
             '<p class="small">Dates as published by each camp. We don’t hold spots; register with the camp.</p></section><!--/nextdl-->')
 
 HOME_TITLE = "Summer Camps 2027 in Atlanta & Cobb County — Prices, Ages & Deadlines"
 HOME_DESC = ("Compare 2027 summer camps in Atlanta and Cobb County (Marietta, East Cobb, Smyrna, Kennesaw, Acworth, Roswell): "
              "published prices, ages, session weeks and registration dates, each linked to the camp’s own page.")
+HOME_H1 = "Summer camps 2027 in Atlanta &amp; Cobb"
+HOME_LEDE = ("Real prices, ages and sign-up dates from each camp’s own site, "
+             "so you can plan summer before the good weeks fill up.")
+HOME_ART = (
+    '<div class="art-frame"><svg class="art" viewBox="0 0 420 300" aria-hidden="true">'
+    '<defs>'
+    '<linearGradient id="akcSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe6c2"/><stop offset="58%" stop-color="#fff6ea"/><stop offset="100%" stop-color="#f3e4cf"/></linearGradient>'
+    '<linearGradient id="akcFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a9d4be"/><stop offset="100%" stop-color="#7eb89f"/></linearGradient>'
+    '<linearGradient id="akcMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8d7e"/><stop offset="100%" stop-color="#2a7066"/></linearGradient>'
+    '<linearGradient id="akcNear" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1f5f5b"/><stop offset="100%" stop-color="#143e3b"/></linearGradient>'
+    '</defs>'
+    '<rect width="420" height="300" rx="22" fill="url(#akcSky)"/>'
+    '<circle cx="318" cy="72" r="48" fill="#f2a541" opacity=".16"/>'
+    '<circle cx="318" cy="72" r="28" fill="#f2a541"/>'
+    '<circle cx="328" cy="64" r="8" fill="#ffe6bc" opacity=".75"/>'
+    '<g fill="#fff" opacity=".9"><ellipse cx="86" cy="58" rx="28" ry="13"/><ellipse cx="108" cy="52" rx="18" ry="12"/><ellipse cx="66" cy="56" rx="16" ry="10"/></g>'
+    '<path d="M0 168C72 138 118 160 176 132C238 102 278 148 348 118C386 100 408 112 420 106V300H0Z" fill="url(#akcFar)"/>'
+    '<g fill="#24685f"><path d="M46 152 64 110 82 152Z"/><path d="M68 158 90 104 112 158Z"/><path d="M248 146 264 112 280 146Z"/></g>'
+    '<path d="M0 200C86 166 136 214 208 176C276 140 324 188 420 158V300H0Z" fill="url(#akcMid)"/>'
+    '<g><rect x="166" y="166" width="76" height="48" rx="2" fill="#f0c09a"/><path d="M154 170 204 132 254 170Z" fill="#c4553b"/>'
+    '<rect x="196" y="186" width="16" height="28" rx="1" fill="#6b3f2a"/><rect x="176" y="178" width="14" height="12" rx="1" fill="#fff8ee"/>'
+    '<rect x="220" y="178" width="14" height="12" rx="1" fill="#fff8ee"/><rect x="178" y="180" width="5" height="8" fill="#f2a541" opacity=".55"/></g>'
+    '<g><path d="M104 198 126 142 148 198Z" fill="#174a46"/><path d="M116 188 136 142 156 188Z" fill="#1d5c54"/>'
+    '<rect x="128" y="198" width="6" height="16" fill="#6b3f2a"/><path d="M302 190 320 144 338 190Z" fill="#174a46"/>'
+    '<rect x="316" y="190" width="5" height="14" fill="#6b3f2a"/></g>'
+    '<path d="M0 238C96 208 156 252 246 224C318 202 366 230 420 214V300H0Z" fill="url(#akcNear)"/>'
+    '<path d="M204 214C216 230 232 226 248 244C262 258 284 252 304 266" fill="none" stroke="#f3d7a6" stroke-width="5" stroke-linecap="round"/>'
+    '<g><circle cx="84" cy="250" r="3.5" fill="#e76f51"/><circle cx="96" cy="256" r="3" fill="#f2a541"/><circle cx="74" cy="258" r="2.5" fill="#fff"/>'
+    '<circle cx="342" cy="248" r="3" fill="#f2a541"/><circle cx="354" cy="254" r="2.5" fill="#e76f51"/></g>'
+    '</svg></div>'
+)
+
+def landing_page(slug):
+    return next(p for p in _bl0.PAGES if p["slug"] == slug)
+
+def landing_counts(slug):
+    p = landing_page(slug)
+    items = [c for c in C if p["filter"](c) and not _offering.hide_from_browse(c)]
+    items2 = [c for c in C if p.get("second") and p["second"]["filter"](c) and not _offering.hide_from_browse(c)] if p.get("second") else []
+    return items, items2
+
+def count_label(n, extra=None):
+    if extra:
+        return f"{n} verified listings + {extra} low-cost/aid"
+    return f"{n} verified listing" + ("" if n == 1 else "s")
+
+def home_find_bar():
+    ages = '<option value="">Any age</option><option value="0">Under 1</option>' + "".join(f'<option value="{i}">{i}</option>' for i in range(1, 19))
+    area = '<option value="all">All areas</option>' + "".join(f'<option value="{k}">{e(v)}</option>' for k, v in COUNTY.items() if k != "metro")
+    season = ('<option value="all">All seasons</option><option value="summer">Summer 2027</option>'
+              '<option value="feb">February / Winter Break</option><option value="spring">Spring Break</option>'
+              '<option value="year">Year-round / Classes</option>')
+    return ('<form class="find-bar" id="find-bar" action="#camps" method="get">'
+            '<p class="find-kicker">Find a camp</p>'
+            f'<label>Child’s age<select id="find-age">{ages}</select></label>'
+            f'<label>Week / season<select id="find-season">{season}</select></label>'
+            f'<label>Area<select id="find-area">{area}</select></label>'
+            '<button type="submit" class="btn">Show camps</button></form>')
+
+def home_hero():
+    return (
+        '<!--hero--><section class="hero"><div class="wrap hero-in"><div>'
+        '<p class="eyebrow">Atlanta Kids Camps · Cobb first, then nearby Atlanta</p>'
+        f'<h1>{HOME_H1}</h1>'
+        f'<p class="lede">{e(HOME_LEDE)}</p>'
+        + home_find_bar() +
+        '<div class="cta"><a class="btn" href="planner/">Plan summer 2027 →</a>'
+        '<a class="btn ghost" href="#camps">Browse camps</a>'
+        '<a class="btn ghost" href="classes/">Browse classes</a></div>'
+        '<p class="small hero-note">Cobb County first, plus North Fulton and Atlanta/DeKalb. '
+        'We don’t hold spots; register with the camp.</p>'
+        '</div>' + HOME_ART + '</div></section><!--/hero-->'
+    )
+
+def dig_card(href, title, line, count=None, extra=""):
+    cnt = f'<span class="dig-count">{e(count)}</span>' if count else ""
+    more = f'<p class="dig-extra">{extra}</p>' if extra else ""
+    return (f'<article class="dig-card"><a class="dig-main" href="{e(href)}"><strong>{e(title)}</strong>'
+            f'<span class="dig-line">{e(line)}</span>{cnt}</a>{more}</article>')
+
+def home_dig():
+    feb, _ = landing_counts("february-break-camps-cobb")
+    farm, _ = landing_counts("horse-farm-camps-atlanta")
+    tennis, _ = landing_counts("tennis-camps-atlanta")
+    free, free2 = landing_counts("free-kids-programs-cobb")
+    swim_n = sum(1 for c in home_items if "swim" in (c.get("interests") or []))
+    class_n = sum(1 for c in home_items if c.get("type") == "class")
+    cards = [
+        dig_card("planner/", "Summer 2027 planner",
+                 "See which weeks you still need covered, then pick camps that fit."),
+        dig_card("february-break-camps-cobb/", "School-break camps",
+                 "February and winter-break weeks in Cobb, from each camp’s own page.",
+                 count_label(len(feb))),
+        dig_card("horse-farm-camps-atlanta/", "Farm, horse & offbeat",
+                 "Barns, riding, animals, and the camps that don’t fit a usual list.",
+                 count_label(len(farm)),
+                 extra='<a href="?interest=unusual#camps" data-interest="unusual">Farm, horse &amp; offbeat camps</a><a href="unique-camps-atlanta/">Unique and offbeat camps</a>'),
+        dig_card("tennis-camps-atlanta/", "Sports & tennis",
+                 "Tennis camps, lessons, and clinics around Atlanta and Cobb.",
+                 count_label(len(tennis)),
+                 extra='<a href="?interest=tennis#camps" data-interest="tennis">Tennis</a>'),
+        dig_card("?interest=swim#camps", "Swim lessons",
+                 "Swim lessons and water programs from the full camp list.",
+                 f"{swim_n} program" + ("" if swim_n == 1 else "s")),
+        dig_card("free-kids-programs-cobb/", "Free & low-cost",
+                 "Library programs, free clubs, and camps that list financial aid.",
+                 count_label(len(free), len(free2) or None),
+                 extra='<a href="#free">Free &amp; low-cost</a>'),
+        dig_card("classes/", "Year-round classes",
+                 "Year-round classes for the weeks that aren’t summer camp.",
+                 f"{class_n} program" + ("" if class_n == 1 else "s")),
+    ]
+    return ('<!--dig--><section class="wrap dig-into" aria-labelledby="dig-h">'
+            '<div class="sec-head"><h2 id="dig-h">Dig into camps</h2>'
+            '<p>Start with the kind of week you need. Each list uses the same verified listings.</p></div>'
+            '<div class="dig-grid">' + "".join(cards) + '</div></section><!--/dig-->')
+
+def upsert_home_hero(s):
+    block = home_hero()
+    if "<!--hero-->" in s and "<!--/hero-->" in s:
+        return re.sub(r"<!--hero-->.*?<!--/hero-->", lambda m: block, s, count=1, flags=re.S)
+    return re.sub(r'<section class="hero">.*?</section>', lambda m: block, s, count=1, flags=re.S)
+
+def upsert_home_dig(s):
+    block = home_dig()
+    if "<!--dig-->" in s and "<!--/dig-->" in s:
+        return re.sub(r"<!--dig-->.*?<!--/dig-->", lambda m: block, s, count=1, flags=re.S)
+    if "<!--/hero-->" in s:
+        return s.replace("<!--/hero-->", "<!--/hero-->" + block, 1)
+    return s.replace("<!--discover-->", block + "<!--discover-->", 1)
 
 # ---- home
 p = f"{R}/index.html"; s = open(p).read()
@@ -218,7 +348,10 @@ s = re.sub(r'<title>[^<]*</title>', f'<title>{e(HOME_TITLE)}</title>', s, count=
 s = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + e(HOME_DESC) + m.group(2), s, count=1)
 s = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + e(HOME_TITLE) + m.group(2), s, count=1)
 s = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + e(HOME_DESC) + m.group(2), s, count=1)
-s = s.replace('<h1>Find Atlanta kids’ camps by price, age &amp; deadline</h1>', '<h1>Atlanta &amp; Cobb summer camps 2027: compare price, age &amp; deadline</h1>')
+s = upsert_home_hero(s)
+s = upsert_home_dig(s)
+s = s.replace('<h1>Find Atlanta kids’ camps by price, age &amp; deadline</h1>', f'<h1>{HOME_H1}</h1>')
+s = s.replace('<h1>Atlanta &amp; Cobb summer camps 2027: compare price, age &amp; deadline</h1>', f'<h1>{HOME_H1}</h1>')
 if "<!--nextdl-->" in s: s = re.sub(r"<!--nextdl-->.*?<!--/nextdl-->", lambda m: nd_strip(), s, flags=re.S)
 else: s = s.replace('<section id="camps"', nd_strip() + '<section id="camps"', 1)
 s = re.sub(r'<section class="wrap planner-promo"[\s\S]*?</section>', '', s, count=1)

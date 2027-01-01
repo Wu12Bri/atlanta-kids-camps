@@ -242,10 +242,10 @@ def events_page(rows):
     return page_shell(title, desc, "/events/", "events", {"@context": "https://schema.org", "@graph": graph}, body)
 
 def discover(prefix):
-    return (f'<!--discover--><section class="wrap section" style="padding-top:10px;padding-bottom:0"><p class="small">'
-            f'<a href="{prefix}events/">Kids events</a> — New Year’s Eve 2026, winter family days, and spring 2027, from each organizer’s page. '
-            f'<a href="{prefix}parties/">Birthday party venues</a> — verified prices in Marietta, Smyrna, East Cobb, Roswell, Dunwoody and Decatur.'
-            f'</p></section><!--/discover-->')
+    return (f'<!--discover--><section class="wrap section discover" style="padding-top:10px;padding-bottom:0">'
+            f'<a class="discover-card" href="{prefix}events/"><strong>Kids events</strong><span>New Year’s Eve 2026, winter family days, and spring 2027, from each organizer’s page.</span></a>'
+            f'<a class="discover-card" href="{prefix}parties/"><strong>Birthday party venues</strong><span>Verified prices in Marietta, Smyrna, East Cobb, Roswell, Dunwoody and Decatur.</span></a>'
+            f'</section><!--/discover-->')
 
 def upsert_discover(path, prefix):
     if not os.path.exists(path):

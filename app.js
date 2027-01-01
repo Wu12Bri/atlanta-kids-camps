@@ -150,4 +150,12 @@ function update(){render();syncUrl()}
 function reset(){q.value="";cat.value="all";age.value="";if(area)area.value="all";if(typ)typ.value="all";if(season)season.value="all";sort.value="soon";low.checked=false;if(openF)openF.checked=false;if(careF)careF.checked=false;update()}
 q.addEventListener("input",update);[cat,age,sort,low,area,typ,season,openF,careF].forEach(function(e){if(e)e.addEventListener("change",update)});$("reset").onclick=reset;document.querySelectorAll(".chip").forEach(function(ch){ch.onclick=function(){cat.value=ch.getAttribute("data-cat")===cat.value?"all":ch.getAttribute("data-cat");update()}});
 document.querySelectorAll("a[data-interest]").forEach(function(a){a.addEventListener("click",function(ev){ev.preventDefault();cat.value=a.getAttribute("data-interest");update();if(sec&&sec.scrollIntoView)sec.scrollIntoView({behavior:"smooth"})})});
+(function(){var bar=$("find-bar"),fa=$("find-age"),fs=$("find-season"),fr=$("find-area");if(!bar)return;
+function pull(){if(fa&&age)fa.value=age.value;if(fs&&season)fs.value=season.value;if(fr&&area)fr.value=area.value}
+function push(go){if(fa&&age)age.value=fa.value;if(fs&&season)season.value=fs.value;if(fr&&area)area.value=fr.value;update();if(go&&sec&&sec.scrollIntoView)sec.scrollIntoView({behavior:"smooth"})}
+pull();bar.addEventListener("submit",function(ev){ev.preventDefault();push(true)});
+[fa,fs,fr].forEach(function(el){if(el)el.addEventListener("change",function(){push(false)})});
+[age,season,area].forEach(function(el){if(el)el.addEventListener("change",pull)});
+if($("reset")){var oldReset=$("reset").onclick;$("reset").onclick=function(){if(oldReset)oldReset();pull()}}
+})();
 render()})();
